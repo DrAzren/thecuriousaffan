@@ -167,7 +167,7 @@ createEpisode({
     a.root.position.copy(A_PK);
     a.pose({ yaw: 0.15, headPitch: -0.45, lookY: 0.6, smile: 1, brow: 0.6, wow: 0.3, armR: { reach: [-0.45, 1.7, 0.45], pole: [-1, -0.4, -0.3], point: 1 } });
     a.root.updateMatrixWorld(true);
-    K.lookCam(V(A_PK.x + 1.4, 0.7, A_PK.z + 3.6), V(A_PK.x - 0.3, 5.5, A_PK.z - 8), 58);
+    K.lookCam(V(A_PK.x + 0.5, 1.3, A_PK.z + 4.6), V(A_PK.x + 0.1, 2.15, A_PK.z), 56);
     return { world: park, badge: 'EPISOD 73', title: 'KENAPA LANGIT', title2: 'WARNA BIRU?', style2: BUB.sky, y: 300 };
   },
 });
