@@ -1,0 +1,45 @@
+// Caption chunks for Episode 074, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.14, ["Affan", 0.0], ["selalu", 0.52], ["tanya", 1.12], ["papa.", 1.42]],
+  [3.22, ["Papa!", 2.2]],
+  [5.12, ["Bila", 3.28], ["Affan", 3.5], ["tengok", 3.8], ["papa", 4.06], ["menguap,", 4.34]],
+  [6.94, ["Affan", 5.18], ["pun", 5.66], ["terus", 5.88], ["menguap!", 6.1]],
+  [8.48, ["Kenapa", 7.0], ["kita", 7.42], ["menguap?", 7.68]],
+  [10.42, ["Jom", 8.54], ["ikut", 8.82], ["Affan", 9.06], ["cari", 9.34], ["jawapan!", 9.56]],
+  [11.78, ["Bila", 10.48], ["kita", 10.78], ["menguap,", 11.06]],
+  [13.25, ["mulut", 11.84], ["terbuka", 12.2], ["luas", 12.74]],
+  [15.82, ["dan", 13.3], ["kita", 13.54], ["sedut", 13.86], ["banyak", 14.4], ["udara.", 14.94]],
+  [16.89, ["Saintis", 15.88], ["percaya,", 16.2]],
+  [19.38, ["menguap", 16.94], ["bantu", 17.64], ["sejukkan", 18.18], ["otak,", 18.7]],
+  [20.35, ["macam", 19.44], ["kipas", 19.56], ["kecil,", 19.88]],
+  [22.32, ["supaya", 20.4], ["kita", 20.98], ["lebih", 21.3], ["segar!", 21.56]],
+  [24.52, ["Menguap", 22.38], ["juga", 22.88], ["berjangkit!", 23.22]],
+  [26.36, ["Bila", 24.58], ["nampak", 24.82], ["orang", 25.14], ["lain", 25.44], ["menguap,", 25.58]],
+  [28.13, ["otak", 26.42], ["kita", 26.66], ["rasa", 27.02], ["nak", 27.28], ["ikut", 27.48], ["sama.", 27.76]],
+  [29.74, ["Tahu", 28.18], ["tak?", 28.96]],
+  [30.93, ["Bayi", 29.8], ["dalam", 30.02], ["perut", 30.28], ["ibu", 30.6]],
+  [32.96, ["pun", 30.98], ["dah", 31.26], ["pandai", 31.46], ["menguap!", 31.94]],
+  [33.62, ["Waaah,", 33.02]],
+  [34.67, ["rupanya", 33.68], ["menguap", 34.24]],
+  [36.54, ["bantu", 34.72], ["otak", 35.22], ["kita", 35.52], ["segar!", 35.74]],
+  [37.77, ["Tapi", 36.6], ["tutup", 37.04], ["mulut", 37.5]],
+  [39.14, ["bila", 37.82], ["menguap,", 38.02], ["ya.", 38.5]],
+  [41.31, ["Apa", 39.2], ["lagi", 39.36], ["kita", 39.64], ["nak", 39.88], ["belajar", 40.04], ["lepas", 40.38], ["ni?", 40.76]],
+];
+
+export const KEYWORDS = {
+  'menguap': '#ffcf33',
+  'mulut': '#ff9ab8',
+  'udara': '#c9e8ff',
+  'otak': '#ff9ab8',
+  'sejukkan': '#6cc6ff',
+  'kipas': '#6cc6ff',
+  'segar': '#5fe08a',
+  'berjangkit': '#ff8a3d',
+  'bayi': '#ff9ab8',
+  'ibu': '#ff9ab8',
+  'tutup': '#5fe08a',
+  papa: '#6cc6ff',
+};
