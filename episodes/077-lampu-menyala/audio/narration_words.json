@@ -1,0 +1,492 @@
+[
+{
+"text": "Affan",
+"start": 0.0,
+"end": 0.54
+},
+{
+"text": "selalu",
+"start": 0.54,
+"end": 1.12
+},
+{
+"text": "tanya",
+"start": 1.12,
+"end": 1.4
+},
+{
+"text": "papa.",
+"start": 1.4,
+"end": 1.9
+},
+{
+"text": "Papa!",
+"start": 2.18,
+"end": 2.58
+},
+{
+"text": "Affan",
+"start": 3.1,
+"end": 3.4
+},
+{
+"text": "tekan",
+"start": 3.4,
+"end": 3.76
+},
+{
+"text": "suis,",
+"start": 3.76,
+"end": 4.12
+},
+{
+"text": "lampu",
+"start": 4.36,
+"end": 4.7
+},
+{
+"text": "terus",
+"start": 4.7,
+"end": 5.18
+},
+{
+"text": "menyala!",
+"start": 5.18,
+"end": 5.7
+},
+{
+"text": "Macam",
+"start": 6.12,
+"end": 6.4
+},
+{
+"text": "mana",
+"start": 6.4,
+"end": 6.62
+},
+{
+"text": "lampu",
+"start": 6.62,
+"end": 7.0
+},
+{
+"text": "boleh",
+"start": 7.0,
+"end": 7.2
+},
+{
+"text": "menyala?",
+"start": 7.2,
+"end": 7.66
+},
+{
+"text": "Jom",
+"start": 8.04,
+"end": 8.3
+},
+{
+"text": "ikut",
+"start": 8.3,
+"end": 8.5
+},
+{
+"text": "Affan",
+"start": 8.5,
+"end": 8.76
+},
+{
+"text": "cari",
+"start": 8.76,
+"end": 9.0
+},
+{
+"text": "jawapan!",
+"start": 9.0,
+"end": 9.48
+},
+{
+"text": "Elektrik",
+"start": 9.96,
+"end": 10.42
+},
+{
+"text": "dihasilkan",
+"start": 10.42,
+"end": 11.2
+},
+{
+"text": "di",
+"start": 11.2,
+"end": 11.44
+},
+{
+"text": "stesen",
+"start": 11.44,
+"end": 11.8
+},
+{
+"text": "janakuasa,",
+"start": 11.8,
+"end": 12.68
+},
+{
+"text": "kemudian",
+"start": 12.84,
+"end": 13.46
+},
+{
+"text": "mengalir",
+"start": 13.46,
+"end": 14.12
+},
+{
+"text": "melalui",
+"start": 14.12,
+"end": 14.66
+},
+{
+"text": "wayar",
+"start": 14.66,
+"end": 15.02
+},
+{
+"text": "panjang",
+"start": 15.02,
+"end": 15.48
+},
+{
+"text": "sampai",
+"start": 15.48,
+"end": 16.12
+},
+{
+"text": "ke",
+"start": 16.12,
+"end": 16.34
+},
+{
+"text": "rumah",
+"start": 16.34,
+"end": 16.54
+},
+{
+"text": "kita.",
+"start": 16.54,
+"end": 16.9
+},
+{
+"text": "Bila",
+"start": 17.24,
+"end": 17.5
+},
+{
+"text": "kita",
+"start": 17.5,
+"end": 17.74
+},
+{
+"text": "tekan",
+"start": 17.74,
+"end": 18.02
+},
+{
+"text": "suis,",
+"start": 18.02,
+"end": 18.44
+},
+{
+"text": "jalan",
+"start": 18.72,
+"end": 19.04
+},
+{
+"text": "elektrik",
+"start": 19.04,
+"end": 19.48
+},
+{
+"text": "bersambung.",
+"start": 19.48,
+"end": 20.22
+},
+{
+"text": "Elektrik",
+"start": 20.52,
+"end": 21.02
+},
+{
+"text": "pun",
+"start": 21.02,
+"end": 21.28
+},
+{
+"text": "mengalir",
+"start": 21.28,
+"end": 21.74
+},
+{
+"text": "ke",
+"start": 21.74,
+"end": 21.88
+},
+{
+"text": "dalam",
+"start": 21.88,
+"end": 22.08
+},
+{
+"text": "mentol!",
+"start": 22.08,
+"end": 22.6
+},
+{
+"text": "Dalam",
+"start": 22.9,
+"end": 23.24
+},
+{
+"text": "mentol",
+"start": 23.24,
+"end": 23.74
+},
+{
+"text": "LED,",
+"start": 23.74,
+"end": 24.32
+},
+{
+"text": "ada",
+"start": 24.72,
+"end": 24.92
+},
+{
+"text": "cip",
+"start": 24.92,
+"end": 25.2
+},
+{
+"text": "kecil",
+"start": 25.2,
+"end": 25.72
+},
+{
+"text": "yang",
+"start": 25.72,
+"end": 25.98
+},
+{
+"text": "tukar",
+"start": 25.98,
+"end": 26.48
+},
+{
+"text": "tenaga",
+"start": 26.48,
+"end": 26.86
+},
+{
+"text": "elektrik",
+"start": 26.86,
+"end": 27.42
+},
+{
+"text": "jadi",
+"start": 27.42,
+"end": 27.72
+},
+{
+"text": "cahaya",
+"start": 27.72,
+"end": 28.1
+},
+{
+"text": "terang!",
+"start": 28.1,
+"end": 28.62
+},
+{
+"text": "Tahu",
+"start": 28.62,
+"end": 29.24
+},
+{
+"text": "tak?",
+"start": 29.24,
+"end": 29.66
+},
+{
+"text": "Bila",
+"start": 29.9,
+"end": 30.22
+},
+{
+"text": "suis",
+"start": 30.22,
+"end": 30.5
+},
+{
+"text": "ditutup,",
+"start": 30.5,
+"end": 31.38
+},
+{
+"text": "jalan",
+"start": 31.64,
+"end": 31.78
+},
+{
+"text": "elektrik",
+"start": 31.78,
+"end": 32.24
+},
+{
+"text": "terputus,",
+"start": 32.24,
+"end": 33.08
+},
+{
+"text": "dan",
+"start": 33.08,
+"end": 33.4
+},
+{
+"text": "lampu",
+"start": 33.4,
+"end": 33.9
+},
+{
+"text": "terus",
+"start": 33.9,
+"end": 34.38
+},
+{
+"text": "padam.",
+"start": 34.38,
+"end": 34.98
+},
+{
+"text": "Waaah,",
+"start": 35.32,
+"end": 35.56
+},
+{
+"text": "rupanya",
+"start": 36.12,
+"end": 36.6
+},
+{
+"text": "lampu",
+"start": 36.6,
+"end": 37.04
+},
+{
+"text": "menyala",
+"start": 37.04,
+"end": 37.64
+},
+{
+"text": "sebab",
+"start": 37.64,
+"end": 38.04
+},
+{
+"text": "elektrik",
+"start": 38.04,
+"end": 38.54
+},
+{
+"text": "mengalir!",
+"start": 38.54,
+"end": 39.3
+},
+{
+"text": "Jangan",
+"start": 39.64,
+"end": 39.88
+},
+{
+"text": "sentuh",
+"start": 39.88,
+"end": 40.3
+},
+{
+"text": "soket",
+"start": 40.3,
+"end": 40.56
+},
+{
+"text": "elektrik,",
+"start": 40.56,
+"end": 41.3
+},
+{
+"text": "dan",
+"start": 41.3,
+"end": 41.68
+},
+{
+"text": "tutup",
+"start": 41.68,
+"end": 42.06
+},
+{
+"text": "lampu",
+"start": 42.06,
+"end": 42.5
+},
+{
+"text": "bila",
+"start": 42.5,
+"end": 42.7
+},
+{
+"text": "tak",
+"start": 42.7,
+"end": 42.9
+},
+{
+"text": "guna,",
+"start": 42.9,
+"end": 43.32
+},
+{
+"text": "ya.",
+"start": 43.32,
+"end": 43.5
+},
+{
+"text": "Apa",
+"start": 43.9,
+"end": 44.06
+},
+{
+"text": "lagi",
+"start": 44.06,
+"end": 44.34
+},
+{
+"text": "kita",
+"start": 44.34,
+"end": 44.6
+},
+{
+"text": "nak",
+"start": 44.6,
+"end": 44.76
+},
+{
+"text": "belajar",
+"start": 44.76,
+"end": 45.06
+},
+{
+"text": "lepas",
+"start": 45.06,
+"end": 45.4
+},
+{
+"text": "ni?",
+"start": 45.4,
+"end": 45.6
+}
+]
