@@ -160,7 +160,7 @@ createEpisode({
       }],
       // S10 — "Jangan tenung matahari, nanti mata sakit, ya."
       [38.54, 41.96, (t) => {
-        parkAff(t, { smile: 0.3, brow: -0.4, blink: 0.65, headYaw: -0.35, armR: { reach: [-0.35, 2.45, 0.8], pole: [-1, -0.5, -0.2] } });
+        parkAff(t, { smile: 0.3, brow: -0.4, blink: 0.65, headYaw: -0.35, armR: { reach: [-0.6, 1.55, 0.6], pole: [-1, -0.5, -0.4] } });
         close(3.6);
         K.tagAt('tenung', 'JANGAN TENUNG MATAHARI!', K.W / 2, 360, t, 38.58, 41.94, COL.RED);
         return park;
