@@ -56,6 +56,27 @@ time and can be re-timed to new narration.
 | 070 | Kenapa Remote Boleh On TV dari Jauh? | [`episodes/070-remote-tv`](episodes/070-remote-tv) | `output/TheCuriousAffan_E070_Kenapa_Remote_Boleh_On_TV.mp4` |
 | 071 | Berapa Ramai Bayi Lahir di Malaysia? | [`episodes/071-kelahiran-bayi`](episodes/071-kelahiran-bayi) | `output/TheCuriousAffan_E071_Berapa_Ramai_Bayi_Lahir.mp4` |
 | 072 | Haiwan Paling Besar dan Paling Kecil di Dunia? | [`episodes/072-haiwan-terbesar-terkecil`](episodes/072-haiwan-terbesar-terkecil) | `output/TheCuriousAffan_E072_Haiwan_Paling_Besar_dan_Kecil.mp4` |
+| 073 | Kenapa Langit Berwarna Biru? | [`episodes/073-langit-biru`](episodes/073-langit-biru) | `output/TheCuriousAffan_E073_Kenapa_Langit_Biru.mp4` |
+| 074 | Kenapa Kita Menguap? | [`episodes/074-menguap`](episodes/074-menguap) | `output/TheCuriousAffan_E074_Kenapa_Kita_Menguap.mp4` |
+| 075 | Kenapa Guruh Berbunyi? | [`episodes/075-guruh`](episodes/075-guruh) | `output/TheCuriousAffan_E075_Kenapa_Guruh_Berbunyi.mp4` |
+| 076 | Kenapa Zirafah Berleher Panjang? | [`episodes/076-zirafah`](episodes/076-zirafah) | `output/TheCuriousAffan_E076_Kenapa_Zirafah_Berleher_Panjang.mp4` |
+| 077 | Macam Mana Lampu Boleh Menyala? | [`episodes/077-lampu-menyala`](episodes/077-lampu-menyala) | `output/TheCuriousAffan_E077_Macam_Mana_Lampu_Menyala.mp4` |
+| 078 | Kenapa Air Laut Masin? | [`episodes/078-air-laut-masin`](episodes/078-air-laut-masin) | `output/TheCuriousAffan_E078_Kenapa_Air_Laut_Masin.mp4` |
+| 079 | Kenapa Kita Perlu Tidur? | [`episodes/079-kenapa-tidur`](episodes/079-kenapa-tidur) | `output/TheCuriousAffan_E079_Kenapa_Kita_Perlu_Tidur.mp4` |
+| 080 | Belalai Gajah Tu Sebenarnya Apa? | [`episodes/080-belalai-gajah`](episodes/080-belalai-gajah) | `output/TheCuriousAffan_E080_Belalai_Gajah.mp4` |
+| 081 | Kenapa Durian Berbau Kuat? | [`episodes/081-durian-berbau`](episodes/081-durian-berbau) | `output/TheCuriousAffan_E081_Kenapa_Durian_Berbau_Kuat.mp4` |
+| 082 | Kenapa Kita Ada Cap Jari? | [`episodes/082-cap-jari`](episodes/082-cap-jari) | `output/TheCuriousAffan_E082_Kenapa_Kita_Ada_Cap_Jari.mp4` |
+| 083 | Air Hujan Datang dari Mana? | [`episodes/083-hujan`](episodes/083-hujan) | `output/TheCuriousAffan_E083_Air_Hujan_Datang_dari_Mana.mp4` |
+| 084 | Kenapa Sotong Pancut Dakwat? | [`episodes/084-dakwat-sotong`](episodes/084-dakwat-sotong) | `output/TheCuriousAffan_E084_Kenapa_Sotong_Pancut_Dakwat.mp4` |
+| 085 | Macam Mana Kapal Boleh Terapung? | [`episodes/085-kapal-terapung`](episodes/085-kapal-terapung) | `output/TheCuriousAffan_E085_Macam_Mana_Kapal_Boleh_Terapung.mp4` |
+| 086 | Macam Mana Kelip-Kelip Menyala? | [`episodes/086-kelip-kelip`](episodes/086-kelip-kelip) | `output/TheCuriousAffan_E086_Macam_Mana_Kelip_Kelip_Menyala.mp4` |
+| 087 | Kenapa Perut Berbunyi Bila Lapar? | [`episodes/087-perut-berbunyi`](episodes/087-perut-berbunyi) | `output/TheCuriousAffan_E087_Kenapa_Perut_Berbunyi_Bila_Lapar.mp4` |
+| 088 | Berapa Jauh Matahari dari Bumi? | [`episodes/088-jarak-matahari`](episodes/088-jarak-matahari) | `output/TheCuriousAffan_E088_Berapa_Jauh_Matahari_dari_Bumi.mp4` |
+| 089 | Kenapa Harimau Berbelang? | [`episodes/089-harimau-belang`](episodes/089-harimau-belang) | `output/TheCuriousAffan_E089_Kenapa_Harimau_Berbelang.mp4` |
+| 090 | Macam Mana Pokok Minum Air? | [`episodes/090-pokok-minum`](episodes/090-pokok-minum) | `output/TheCuriousAffan_E090_Macam_Mana_Pokok_Minum_Air.mp4` |
+| 091 | Kenapa Kena Basuh Tangan dengan Sabun? | [`episodes/091-sabun-kuman`](episodes/091-sabun-kuman) | `output/TheCuriousAffan_E091_Kenapa_Kena_Basuh_Tangan_dengan_Sabun.mp4` |
+| 092 | Kenapa Kita Kena Gosok Gigi? | [`episodes/092-gosok-gigi`](episodes/092-gosok-gigi) | `output/TheCuriousAffan_E092_Kenapa_Kita_Kena_Gosok_Gigi.mp4` |
+| 093 | Kenapa Belon Boleh Terbang? | [`episodes/093-belon-helium`](episodes/093-belon-helium) | `output/TheCuriousAffan_E093_Kenapa_Belon_Boleh_Terbang.mp4` |
 
 ## Build
 
@@ -1373,5 +1394,409 @@ episode stays consistent.
   soundtrack reuses the Episode 005 instruments and adds page turns, an underwater ambience
   with bubbles and whale song, bus horns, a heavy balance and an elephant
   trumpet, shrew squeaks, a coin clink, frog ribbits and a meow.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 073 at a glance
+
+- **Science.** Sunlight looks white but is a mix of all the rainbow colours.
+  When it enters the air it bumps into tiny air particles, and blue scatters
+  most easily across the whole sky, so wherever we look we see blue. At sunset
+  the light crosses much more air, the blue is used up and orange and red are
+  left.
+- **Picture.** The Episode 053 park under a blue sky and an orange sunset; a
+  light lab where sunlight passes a prism; an air box where blue "photons"
+  bounce off air particles while red, yellow and green pass straight through;
+  a sky diagram comparing noon and sunset light paths.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds birdsong in the park,
+  a shimmering beam and a prism sparkle, soft pings as blue light bounces off
+  the air, a slow evening wash for the sunset.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 074 at a glance
+
+- **Science.** When we yawn the mouth opens wide and we breathe in a lot of
+  air; scientists think yawning helps cool the brain, like a little fan, so we
+  feel fresher. Yawning is catching, and babies already yawn in the womb.
+- **Picture.** An evening living room where Affan sees Papa yawn and yawns
+  too; a close-up of air swirling in; a warm pink brain cooled by a breeze and
+  a little fan; Affan, Kakak, Mama and a friend yawning one after another; a
+  baby yawning in the womb bubble.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds soft yawns, a
+  whirring fan and cool air for the brain, a chain of yawns for the contagious
+  line, and a gentle heartbeat in the womb bubble.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 075 at a glance
+
+- **Science.** Lightning is a giant spark of electricity, hotter than the
+  surface of the Sun. It heats the air so fast that the air expands with a
+  bang: thunder. Light is faster than sound, so we see the flash first; every
+  three seconds between flash and boom is about one kilometre.
+- **Picture.** A stormy night in the living room; a storm stage with dark
+  clouds, rain and a lightning bolt; thermometers for lightning (±30,000 °C)
+  and the Sun (±5,500 °C); glowing, expanding air; a race between light and
+  sound; a 1-2-3 count and a 1 km line.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds steady rain,
+  lightning cracks and deep rolling thunder, the sizzle of hot air, ticks for
+  counting the seconds.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 076 at a glance
+
+- **Science.** The giraffe is the tallest animal in the world, and its neck
+  alone can be about two metres long, which lets it eat leaves at the tops of
+  trees that other animals cannot reach. It has only seven neck bones, the
+  same as us, each one very long; its tongue is dark purple and nearly half a
+  metre long.
+- **Picture.** A zoo with flat-topped acacia trees, a fence, a "do not feed
+  the animals" sign and a little deer; height and neck rulers; the giraffe
+  reaching the treetop with its tongue; an X-ray view of seven numbered neck
+  bones beside ours; the purple tongue with a ruler.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds zoo birdsong, leaves
+  rustling and munching as the giraffe eats, an X-ray hum with ticks for the
+  seven neck bones, and a slurpy tongue stretch.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 077 at a glance
+
+- **Science.** Electricity is made at a power station and flows along long
+  wires to our homes. Pressing the switch joins the path, electricity flows
+  into the bulb, and in an LED bulb a small chip turns it into bright light;
+  switching off breaks the path and the light goes out.
+- **Picture.** An evening living room where Affan presses the switch; a
+  journey from a power station through a substation and long wires of glowing
+  dots; a circuit with a lever switch and a bulb; a see-through LED bulb with
+  its glowing chip; a warning not to touch sockets.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds switch clicks, a warm
+  hum when the lamp lights, a buzzing current along the power lines and the
+  circuit, a bright ping as the LED chip glows, and a soft click-off.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 078 at a glance
+
+- **Science.** Rain flows over rocks and soil and carries very fine salt into
+  rivers, and rivers carry it to the sea. The sun turns sea water into vapour
+  but the salt stays behind, so over a long time the sea gets saltier: a litre
+  of sea water holds about 35 g of salt.
+- **Picture.** The Episode 069 beach where Affan tastes the sea; a rocky
+  mountain with a rain cloud and a river carrying white salt grains to the
+  sea; a sea cross-section where vapour rises and salt stays; a 1 L jug of sea
+  water beside 35 g of salt on a scale.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds surf and gulls at the
+  beach, a "bleh" for the salty sip, rain on the mountain, a babbling river,
+  tinkling salt grains, a warm shimmer for the evaporating sea, and a pouring
+  jug.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 079 at a glance
+
+- **Science.** While we sleep the brain sorts out everything we learned that
+  day, like tidying a cupboard, and the body grows and repairs itself.
+  Children need nine to twelve hours of sleep a night; without enough sleep we
+  get grumpy and find it hard to focus.
+- **Picture.** The Episode 043 bedroom at night with Affan on a tablet; the
+  mind stage where memory boxes are shelved; a height chart and a plaster that
+  vanishes; Affan asleep with a "9 – 12 JAM" clock; a sleepy morning with a
+  grey cloud; the tablet put away.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds tablet game blips, a
+  soft lullaby for sleep, memory boxes popping onto the shelf, growth
+  sparkles, a grumpy rumble for the tired morning, and a drawer click for
+  putting the tablet away.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 080 at a glance
+
+- **Science.** An elephant's trunk is its nose and upper lip joined together,
+  with tens of thousands of muscles, strong enough to lift heavy logs and
+  gentle enough to pick a small fruit. It sucks up water and sprays it into
+  the mouth to drink or over the body to bathe; an Asian elephant can suck up
+  more than eight litres at once.
+- **Picture.** An elephant sanctuary with a pool and an Asian elephant whose
+  bendy trunk is a chain of spheres; water filling the trunk and spraying out;
+  "nose" and "upper lip" labels and glowing muscle rings; lifting a log,
+  picking a fruit, drinking and bathing; eight one-litre bottles.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds forest birdsong,
+  slurpy sucking, splashy sprays, an elephant trumpet, a wooden log thud and a
+  fruit pop.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 081 at a glance
+
+- **Science.** Durian flesh releases many small chemicals that float into the
+  air; scientists have found dozens of different smells, some like onion, some
+  like cheese and some sweet and fruity. The strong smell calls animals from
+  far away in the forest; they eat the fruit and carry the seeds to grow
+  elsewhere. Some hotels and public transport ban durians.
+- **Picture.** The Episode 038 kitchen with Mama splitting a durian and green
+  smell lines filling the house; a giant durian pod giving off coloured smell
+  particles with an onion, cheese and fruit; a forest where an elephant (from
+  Episode 080) follows the smell and a seed grows; no-durian signs on a hotel
+  and a bus.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a husk cracking open,
+  a whiffy "pong" for the smell, bubbly molecules, forest birds, elephant
+  footsteps and a sprouting sparkle, a bus horn, and a glass of water.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 082 at a glance
+
+- **Science.** Fingerprints form while we are babies in the womb and the
+  pattern stays for life. The little ridges help fingers grip things without
+  slipping, and no two people have the same prints, not even identical twins,
+  so phones and doors can use them as secret keys.
+- **Picture.** Affan studying his fingertip with a magnifying glass; a giant
+  fingertip with a whorl print; the Episode 074 womb bubble; a finger gripping
+  a ball; look-alike twins with different print cards; a phone whose
+  fingerprint sensor unlocks it.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a magnifying-glass
+  shimmer, a soft heartbeat in the womb bubble, a squeaky grip, twin "boop"
+  notes, a phone unlock chime and splashy hand washing.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 083 at a glance
+
+- **Science.** The sun warms water in seas, rivers and lakes into vapour that
+  rises. Higher up the air is cold, the vapour forms tiny droplets that gather
+  into clouds; droplets merge until they are too heavy and fall as rain, which
+  flows back to the sea: the water cycle.
+- **Picture.** A rainy park; a water-cycle diorama with sun, sea, river, lake,
+  rising vapour and a forming cloud; droplets merging into a big drop; rain
+  from a dark cloud; cycle arrows; Affan with an umbrella.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds soft rain in the
+  park, a warm sun shimmer, rising vapour sparkles, droplets plinking
+  together, a rain shower from the cloud and a gentle river.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 084 at a glance
+
+- **Science.** When a predator comes, a squid squirts black ink that spreads
+  into a dark cloud, so the predator is confused while the squid escapes. Some
+  squid squirt a squid-shaped blob of ink as a decoy. Squid ink is edible and
+  colours rice and noodles black.
+- **Picture.** The Episode 047 aquarium with a little squid; the open sea with
+  a squid, an angry-browed predator fish, an ink cloud and an ink decoy;
+  plates of black rice and black noodles.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds aquarium bubbles, a
+  menacing low note for the predator, inky "whoomph" puffs, a zippy getaway,
+  and a tasty plate chime.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 085 at a glance
+
+- **Science.** A ship is shaped like a big bowl full of air. That shape pushes
+  a lot of water aside, and the water pushes back up; when the weight of the
+  pushed-aside water equals the ship's weight, it floats. A clay ball sinks,
+  but the same clay shaped into a boat floats.
+- **Picture.** The Episode 069 beach with a cargo ship; a water tank where a
+  nail sinks and a toy ship floats; a bowl-shaped hull with air inside and a
+  rising water level; a balance; clay ball and clay boat; Affan in a life
+  jacket.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds sea waves, a nail
+  plopping into the tank, a deep ship horn, water sloshing as the hull goes
+  in, a balancing "ding" and a squishy clay boat.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 086 at a glance
+
+- **Science.** At the end of a firefly's body is a special chemical that gives
+  off light when it mixes with oxygen; the light is cool, not hot. Fireflies
+  flash to talk to each other, and at Kuala Selangor thousands flash together
+  on berembang trees.
+- **Picture.** A riverside at night with a boardwalk, berembang trees, moon
+  and blinking fireflies; a giant firefly whose lantern glows as chemical and
+  oxygen dots mix; a cool thermometer; two fireflies flashing messages; trees
+  flashing in sync.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a night riverside
+  with crickets and soft water, twinkly firefly blinks, a bright "ping" when
+  the chemical meets oxygen, call-and-answer blinks, and a big synchronised
+  shimmer.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 087 at a glance
+
+- **Science.** The stomach and intestines have muscles that keep squeezing to
+  push food along. When the stomach is empty they still squeeze, moving air
+  and liquid around, which makes the rumble; it is louder when hungry because
+  there is no food to muffle it.
+- **Picture.** The Episode 031 living room with Affan holding his tummy; a
+  see-through body with a J-shaped stomach and coiled intestine squeezing in
+  waves; air bubbles and water sloshing; loudness meters for hungry and full.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a wobbly tummy
+  "krruuuk" growl (a low square wave with a tremolo), gentle squishy squeezes,
+  sloshing bubbles, a quiet growl after eating and a yummy plate chime.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 088 at a glance
+
+- **Science.** The Sun is about 150 million km away. Flying there non-stop in
+  a plane would take almost 20 years, and even sunlight takes about 8 minutes
+  to reach us. More than a million Earths could fit inside the Sun; never
+  stare at it.
+- **Picture.** The Episode 053 park with a bright sun; space with the Earth,
+  the Sun and a 150 million km measuring line; a plane with a year counter; a
+  light pulse with a minute counter; a see-through Sun full of tiny Earths.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a warm sunny shimmer,
+  a long space whoosh, a ruler "zip" for 150 million km, a little propeller
+  drone, a light "zing", ticking counters and a bubbly sea of tiny Earths.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 089 at a glance
+
+- **Science.** Stripes help a tiger hide among tree shadows and tall grass.
+  Deer and wild boar cannot see orange the way we do, so to them a tiger looks
+  green like the forest. Every tiger's stripes are different, like
+  fingerprints; fewer than 150 Malayan tigers remain in the wild.
+- **Picture.** Affan with a picture book; a jungle with tall grass, tree
+  trunks and light shafts, a striped tiger (shared cat rig) and a deer; a
+  deer's-eye view where the tiger turns olive green; three different stripe
+  cards.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a page turn, jungle
+  birds and rustling grass, soft tiger footsteps, a dreamy shimmer for the
+  deer's-eye view, card pops and a gentle, caring ending.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 090 at a glance
+
+- **Science.** Plants drink through their roots: fine root hairs soak up water
+  from the soil, which rises through tiny tubes in the stem, like a very thin
+  straw, up to the leaves. Tiny pores in the leaves let water vapour out, and
+  that pulls more water up. A celery stalk in coloured water turns its leaves
+  coloured.
+- **Picture.** The Episode 053 park with a watering can and potted plant; a
+  cutaway of soil, roots and root hairs, a see-through stem with water tubes
+  and leaves; leaf pores releasing vapour; celery in red water.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a watering-can
+  sprinkle, soft soil drips, little "sip" blips rising up the stem, airy leaf
+  breaths, and a celery colour shimmer.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 091 at a glance
+
+- **Science.** Germs hide in oil and dirt on our hands, and water alone cannot
+  remove oil. Soap particles have a water-loving head and an oil-loving tail;
+  the tails poke into germs and break them apart, then water rinses everything
+  away. Scrub for at least 20 seconds.
+- **Picture.** The Episode 038 kitchen with Mama, a basin and soap; the
+  Episode 032 giant hand with germs hiding in oily patches; a big soap
+  particle; a germ surrounded and popped by soap particles; foamy hand washing
+  with a 20-second timer.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds running tap water,
+  giggly germ wobbles, water drops sliding off oil, a soap "bloop", tiny
+  pokes, a big germ POP, a rinsing swoosh, foamy scrubbing and a little
+  birthday-song music-box melody.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 092 at a glance
+
+- **Science.** Bacteria in the mouth eat leftover sugar and make acid that
+  wears holes in teeth. Fluoride toothpaste strengthens the outer layer and
+  brushing removes food bits. Enamel is the hardest material in the body;
+  brush twice a day for two minutes.
+- **Picture.** A bathroom at bedtime; a giant tooth (Episode 057 model) with
+  sugar crumbs, cute bacteria, acid puffs and a growing hole; a fluoride
+  shield and a sweeping toothbrush; shiny enamel; Affan brushing.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds a sleepy bedtime yawn
+  note, giggly bacteria, crunchy sugar munching, fizzy acid, an "ouch" for the
+  hole, a minty shimmer for fluoride, brisk brushing and a sparkling clean
+  enamel ting.
+
+  The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episode 093 at a glance
+
+- **Science.** A party balloon is filled with helium, much lighter than the
+  air around us, so the heavier air pushes it up, like water pushing a beach
+  ball to the surface. A balloon blown up by mouth is full of ordinary air and
+  does not float. Helium is the second-lightest gas; never release balloons.
+- **Picture.** The Episode 053 park with a red balloon that slips away; a
+  see-through balloon with helium atoms among heavier air particles and upward
+  arrows; the Episode 085 tank with a beach ball; a blown-up balloon that
+  falls; rank cards for hydrogen and helium.
+- **Audio.** The narration is in Affan's voice, made with ElevenLabs
+  (`eleven_v4`, a single take to save credits). Captions use word timings
+  measured locally with faster-whisper (`audio/narration_words.json`). The
+  soundtrack reuses the Episode 005 instruments and adds park birds, a rising
+  "whee" as the balloon floats away, bouncy helium plinks, gentle air whooshes
+  pushing up, a beach-ball "bloop" in water, puffs of blowing and a soft thud
+  as the blown balloon falls.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
