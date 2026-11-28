@@ -83,7 +83,7 @@ export function lonLat(lon, lat, r) {
   const th = ((90 - lat) / 180) * Math.PI;
   return V3(-Math.cos(phi) * Math.sin(th) * r, Math.cos(th) * r, Math.sin(phi) * Math.sin(th) * r);
 }
-function earthTex() {
+export function earthTex() {
   const c = document.createElement('canvas');
   c.width = 1024;
   c.height = 512;
