@@ -10,7 +10,8 @@
   (Owner's instruction, Episode 016 onward; reconfirmed at Episode 017 and
   again at Episode 018 for every video posted from now on.) The same short text goes to every
   network.
-- Networks: Facebook Reel, Instagram Reel, TikTok, YouTube Short.
+- Networks: Facebook Reel, TikTok, YouTube Short only. Instagram is disabled
+  (owner's instruction, from the Episode 070–072 batch onward); do not add it.
 - Titles (Facebook / YouTube): `<TAJUK DALAM HURUF BESAR> | THE CURIOUS AFFAN`.
   TikTok title: the short question with one or two emoji.
 - YouTube: type `short`, category `EDUCATION`, `madeForKids: false`, tags
