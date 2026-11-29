@@ -56,26 +56,26 @@ time and can be re-timed to new narration.
 | 070 | Kenapa Remote Boleh On TV dari Jauh? | [`episodes/070-remote-tv`](episodes/070-remote-tv) | `output/TheCuriousAffan_E070_Kenapa_Remote_Boleh_On_TV.mp4` |
 | 071 | Berapa Ramai Bayi Lahir di Malaysia? | [`episodes/071-kelahiran-bayi`](episodes/071-kelahiran-bayi) | `output/TheCuriousAffan_E071_Berapa_Ramai_Bayi_Lahir.mp4` |
 | 072 | Haiwan Paling Besar dan Paling Kecil di Dunia? | [`episodes/072-haiwan-terbesar-terkecil`](episodes/072-haiwan-terbesar-terkecil) | `output/TheCuriousAffan_E072_Haiwan_Paling_Besar_dan_Kecil.mp4` |
-| 073 | Kenapa Langit Berwarna Biru? | [`episodes/073-langit-biru`](episodes/073-langit-biru) | `output/TheCuriousAffan_E073_Kenapa_Langit_Biru.mp4` |
-| 074 | Kenapa Kita Menguap? | [`episodes/074-menguap`](episodes/074-menguap) | `output/TheCuriousAffan_E074_Kenapa_Kita_Menguap.mp4` |
-| 075 | Kenapa Guruh Berbunyi? | [`episodes/075-guruh`](episodes/075-guruh) | `output/TheCuriousAffan_E075_Kenapa_Guruh_Berbunyi.mp4` |
+| 073 | Kenapa Cili Pedas? | [`episodes/073-cili-pedas`](episodes/073-cili-pedas) | `output/TheCuriousAffan_E073_Kenapa_Cili_Pedas.mp4` |
+| 074 | Macam Mana Telur Jadi Anak Ayam? | [`episodes/074-telur-ayam`](episodes/074-telur-ayam) | `output/TheCuriousAffan_E074_Macam_Mana_Telur_Jadi_Anak_Ayam.mp4` |
+| 075 | Kenapa Ais Krim Cepat Cair? | [`episodes/075-ais-krim-cair`](episodes/075-ais-krim-cair) | `output/TheCuriousAffan_E075_Kenapa_Ais_Krim_Cepat_Cair.mp4` |
 | 076 | Kenapa Zirafah Berleher Panjang? | [`episodes/076-zirafah`](episodes/076-zirafah) | `output/TheCuriousAffan_E076_Kenapa_Zirafah_Berleher_Panjang.mp4` |
 | 077 | Macam Mana Lampu Boleh Menyala? | [`episodes/077-lampu-menyala`](episodes/077-lampu-menyala) | `output/TheCuriousAffan_E077_Macam_Mana_Lampu_Menyala.mp4` |
-| 078 | Kenapa Air Laut Masin? | [`episodes/078-air-laut-masin`](episodes/078-air-laut-masin) | `output/TheCuriousAffan_E078_Kenapa_Air_Laut_Masin.mp4` |
+| 078 | Kenapa Cermin Terbalikkan Kiri dan Kanan? | [`episodes/078-cermin`](episodes/078-cermin) | `output/TheCuriousAffan_E078_Kenapa_Cermin_Terbalikkan_Kiri_dan_Kanan.mp4` |
 | 079 | Kenapa Kita Perlu Tidur? | [`episodes/079-kenapa-tidur`](episodes/079-kenapa-tidur) | `output/TheCuriousAffan_E079_Kenapa_Kita_Perlu_Tidur.mp4` |
 | 080 | Belalai Gajah Tu Sebenarnya Apa? | [`episodes/080-belalai-gajah`](episodes/080-belalai-gajah) | `output/TheCuriousAffan_E080_Belalai_Gajah.mp4` |
 | 081 | Kenapa Durian Berbau Kuat? | [`episodes/081-durian-berbau`](episodes/081-durian-berbau) | `output/TheCuriousAffan_E081_Kenapa_Durian_Berbau_Kuat.mp4` |
 | 082 | Kenapa Kita Ada Cap Jari? | [`episodes/082-cap-jari`](episodes/082-cap-jari) | `output/TheCuriousAffan_E082_Kenapa_Kita_Ada_Cap_Jari.mp4` |
 | 083 | Air Hujan Datang dari Mana? | [`episodes/083-hujan`](episodes/083-hujan) | `output/TheCuriousAffan_E083_Air_Hujan_Datang_dari_Mana.mp4` |
 | 084 | Kenapa Sotong Pancut Dakwat? | [`episodes/084-dakwat-sotong`](episodes/084-dakwat-sotong) | `output/TheCuriousAffan_E084_Kenapa_Sotong_Pancut_Dakwat.mp4` |
-| 085 | Macam Mana Kapal Boleh Terapung? | [`episodes/085-kapal-terapung`](episodes/085-kapal-terapung) | `output/TheCuriousAffan_E085_Macam_Mana_Kapal_Boleh_Terapung.mp4` |
+| 085 | Kenapa Suara Boleh Bergema? | [`episodes/085-gema`](episodes/085-gema) | `output/TheCuriousAffan_E085_Kenapa_Suara_Boleh_Bergema.mp4` |
 | 086 | Macam Mana Kelip-Kelip Menyala? | [`episodes/086-kelip-kelip`](episodes/086-kelip-kelip) | `output/TheCuriousAffan_E086_Macam_Mana_Kelip_Kelip_Menyala.mp4` |
-| 087 | Kenapa Perut Berbunyi Bila Lapar? | [`episodes/087-perut-berbunyi`](episodes/087-perut-berbunyi) | `output/TheCuriousAffan_E087_Kenapa_Perut_Berbunyi_Bila_Lapar.mp4` |
+| 087 | Macam Mana Orang Utan Buat Sarang? | [`episodes/087-orang-utan`](episodes/087-orang-utan) | `output/TheCuriousAffan_E087_Macam_Mana_Orang_Utan_Buat_Sarang.mp4` |
 | 088 | Berapa Jauh Matahari dari Bumi? | [`episodes/088-jarak-matahari`](episodes/088-jarak-matahari) | `output/TheCuriousAffan_E088_Berapa_Jauh_Matahari_dari_Bumi.mp4` |
 | 089 | Kenapa Harimau Berbelang? | [`episodes/089-harimau-belang`](episodes/089-harimau-belang) | `output/TheCuriousAffan_E089_Kenapa_Harimau_Berbelang.mp4` |
 | 090 | Macam Mana Pokok Minum Air? | [`episodes/090-pokok-minum`](episodes/090-pokok-minum) | `output/TheCuriousAffan_E090_Macam_Mana_Pokok_Minum_Air.mp4` |
-| 091 | Kenapa Kena Basuh Tangan dengan Sabun? | [`episodes/091-sabun-kuman`](episodes/091-sabun-kuman) | `output/TheCuriousAffan_E091_Kenapa_Kena_Basuh_Tangan_dengan_Sabun.mp4` |
-| 092 | Kenapa Kita Kena Gosok Gigi? | [`episodes/092-gosok-gigi`](episodes/092-gosok-gigi) | `output/TheCuriousAffan_E092_Kenapa_Kita_Kena_Gosok_Gigi.mp4` |
+| 091 | Kenapa Siput Ada Cangkerang? | [`episodes/091-siput`](episodes/091-siput) | `output/TheCuriousAffan_E091_Kenapa_Siput_Ada_Cangkerang.mp4` |
+| 092 | Kenapa Kita Ada Pusat? | [`episodes/092-pusat`](episodes/092-pusat) | `output/TheCuriousAffan_E092_Kenapa_Kita_Ada_Pusat.mp4` |
 | 093 | Kenapa Belon Boleh Terbang? | [`episodes/093-belon-helium`](episodes/093-belon-helium) | `output/TheCuriousAffan_E093_Kenapa_Belon_Boleh_Terbang.mp4` |
 
 ## Build
@@ -1399,58 +1399,59 @@ episode stays consistent.
 
 ## Episode 073 at a glance
 
-- **Science.** Sunlight looks white but is a mix of all the rainbow colours.
-  When it enters the air it bumps into tiny air particles, and blue scatters
-  most easily across the whole sky, so wherever we look we see blue. At sunset
-  the light crosses much more air, the blue is used up and orange and red are
-  left.
-- **Picture.** The Episode 053 park under a blue sky and an orange sunset; a
-  light lab where sunlight passes a prism; an air box where blue "photons"
-  bounce off air particles while red, yellow and green pass straight through;
-  a sky diagram comparing noon and sunset light paths.
+- **Science.** Chillies contain capsaicin, mostly in the white pith around
+  the seeds. It switches on the heat sensors on the tongue, so the brain
+  thinks the mouth is burning even when the chilli is cold. Capsaicin does
+  not dissolve in water, so milk helps more than water. Birds do not feel
+  the heat at all, eat chillies and spread their seeds.
+- **Picture.** The Episode 038 kitchen with Mama and Affan biting a chilli;
+  a giant chilli cut open with glowing capsaicin dots in the pith; a giant
+  tongue whose heat-sensor door the dots unlock, a water drop that slides
+  off and milk that carries the dots away; a chilli bush where a bird eats a
+  chilli and drops seeds.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds birdsong in the park,
-  a shimmering beam and a prism sparkle, soft pings as blue light bounces off
-  the air, a slow evening wash for the sunset.
+  soundtrack reuses the Episode 005 instruments and adds a crunchy bite and
+  a hot sizzle, fizzy capsaicin sparkles, a water splash and creamy milk,
+  and garden birds for the chilli bush.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
 ## Episode 074 at a glance
 
-- **Science.** When we yawn the mouth opens wide and we breathe in a lot of
-  air; scientists think yawning helps cool the brain, like a little fan, so we
-  feel fresher. Yawning is catching, and babies already yawn in the womb.
-- **Picture.** An evening living room where Affan sees Papa yawn and yawns
-  too; a close-up of air swirling in; a warm pink brain cooled by a breeze and
-  a little fan; Affan, Kakak, Mama and a friend yawning one after another; a
-  baby yawning in the womb bubble.
+- **Science.** A fertilised egg has a tiny embryo that grows using the yolk
+  for food. The hen sits on her eggs to keep them warm, and after about 21
+  days the chick pecks through the shell with a little egg tooth, which
+  falls off by itself a few days later.
+- **Picture.** A farmyard with a hen on her nest; a see-through egg where
+  the embryo grows into a chick as the yolk shrinks, warmed by the hen; the
+  chick cracking the shell with its egg tooth and stepping out.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds soft yawns, a
-  whirring fan and cool air for the brain, a chain of yawns for the contagious
-  line, and a gentle heartbeat in the womb bubble.
+  soundtrack reuses the Episode 005 instruments and adds farmyard clucks and
+  cheeps, a warm heartbeat inside the egg, tapping and cracking as the chick
+  pecks out, and a happy chirp when it is free.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
 ## Episode 075 at a glance
 
-- **Science.** Lightning is a giant spark of electricity, hotter than the
-  surface of the Sun. It heats the air so fast that the air expands with a
-  bang: thunder. Light is faster than sound, so we see the flash first; every
-  three seconds between flash and boom is about one kilometre.
-- **Picture.** A stormy night in the living room; a storm stage with dark
-  clouds, rain and a lightning bolt; thermometers for lightning (±30,000 °C)
-  and the Sun (±5,500 °C); glowing, expanding air; a race between light and
-  sound; a 1-2-3 count and a 1 km line.
+- **Science.** Ice cream is milk, sugar and water frozen in a freezer.
+  Outside, the warm air heats it and the tiny ice crystals inside melt; hot
+  days and sunshine melt it faster, a cool room more slowly. Ice cream is
+  full of tiny air bubbles, which is why it is soft and light.
+- **Picture.** The Episode 053 park on a hot day with Affan's cone dripping;
+  milk, sugar and water flying into a frosty freezer; ice crystals and air
+  bubbles inside ice cream melting in warm air; two cones side by side, one
+  in the sun and one in a cool room.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds steady rain,
-  lightning cracks and deep rolling thunder, the sizzle of hot air, ticks for
-  counting the seconds.
+  soundtrack reuses the Episode 005 instruments and adds park birds, gloopy
+  drips, a whooshing pour into the freezer, ice crystals tinkling as they
+  melt, a sizzling sun against a cool breeze, and soft bubble pops.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
@@ -1495,21 +1496,23 @@ episode stays consistent.
 
 ## Episode 078 at a glance
 
-- **Science.** Rain flows over rocks and soil and carries very fine salt into
-  rivers, and rivers carry it to the sea. The sun turns sea water into vapour
-  but the salt stays behind, so over a long time the sea gets saltier: a litre
-  of sea water holds about 35 g of salt.
-- **Picture.** The Episode 069 beach where Affan tastes the sea; a rocky
-  mountain with a rain cloud and a river carrying white salt grains to the
-  sea; a sea cross-section where vapour rises and salt stays; a 1 L jug of sea
-  water beside 35 g of salt on a scale.
+- **Science.** A mirror reflects the light from our body straight back to
+  our eyes. What it really flips is front and back: the reflection faces us,
+  so left looks like right. Writing held up to a mirror reads back to front,
+  which is why AMBULANS is written reversed on the front of the van, so
+  drivers ahead can read it in their mirrors.
+- **Picture.** The Episode 031 living room with a tall standing mirror
+  showing a real reflection (three.js Reflector); yellow light dots
+  travelling from Affan to the mirror and back to his eyes; a top view with
+  front and back arrows; a sheet saying AFFAN shown to the mirror; an
+  ambulance on the road with its reversed bonnet word and a rear-view mirror
+  inset.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds surf and gulls at the
-  beach, a "bleh" for the salty sip, rain on the mountain, a babbling river,
-  tinkling salt grains, a warm shimmer for the evaporating sea, and a pouring
-  jug.
+  soundtrack reuses the Episode 005 instruments and adds mirror shimmers,
+  twinkling light dots, paper rustles, and a siren on a quiet road with
+  birds.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
@@ -1581,7 +1584,8 @@ episode stays consistent.
   slipping, and no two people have the same prints, not even identical twins,
   so phones and doors can use them as secret keys.
 - **Picture.** Affan studying his fingertip with a magnifying glass; a giant
-  fingertip with a whorl print; the Episode 074 womb bubble; a finger gripping
+  fingertip with a whorl print; the womb bubble (from the old Episode 074
+  set, kept in `episodes/_lib`); a finger gripping
   a ball; look-alike twins with different print cards; a phone whose
   fingerprint sensor unlocks it.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
@@ -1631,20 +1635,22 @@ episode stays consistent.
 
 ## Episode 085 at a glance
 
-- **Science.** A ship is shaped like a big bowl full of air. That shape pushes
-  a lot of water aside, and the water pushes back up; when the weight of the
-  pushed-aside water equals the ship's weight, it floats. A clay ball sinks,
-  but the same clay shaped into a boat floats.
-- **Picture.** The Episode 069 beach with a cargo ship; a water tank where a
-  nail sinks and a toy ship floats; a bowl-shaped hull with air inside and a
-  rising water level; a balance; clay ball and clay boat; Affan in a life
-  jacket.
+- **Science.** Our voice is a sound wave that travels through the air. When
+  it hits a hard, far-away cave wall it bounces back to our ears: that is an
+  echo. If the wall is too close the echo comes back too quickly to hear as
+  a second voice. Bats make sounds and listen to the echoes to find their
+  way in the dark.
+- **Picture.** A big rocky cave with stalactites, glowing crystals and
+  lanterns; Affan shouting with yellow sound rings travelling to the far
+  wall and orange rings bouncing back; air dots jiggling as the waves pass;
+  a top view down the cave; a brick wall that sends the echo straight back;
+  a bat clicking rings at a rock pillar in the dark.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds sea waves, a nail
-  plopping into the tank, a deep ship horn, water sloshing as the hull goes
-  in, a balancing "ding" and a squishy clay boat.
+  soundtrack reuses the Episode 005 instruments and adds cave drips, a call
+  with fading echoes, soft wave pulses, a quick slap-back off the near wall,
+  and the high clicks of a bat.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
@@ -1670,19 +1676,23 @@ episode stays consistent.
 
 ## Episode 087 at a glance
 
-- **Science.** The stomach and intestines have muscles that keep squeezing to
-  push food along. When the stomach is empty they still squeeze, moving air
-  and liquid around, which makes the rumble; it is louder when hungry because
-  there is no food to muffle it.
-- **Picture.** The Episode 031 living room with Affan holding his tummy; a
-  see-through body with a J-shaped stomach and coiled intestine squeezing in
-  waves; air bubbles and water sloshing; loudness meters for hungry and full.
+- **Science.** Every evening an orangutan climbs a tall tree, bends the
+  branches down into a base, then weaves twigs and soft leaves into a
+  mattress; in the rain it adds a leaf roof. It makes a new nest almost
+  every day, and babies learn how from their mothers. Orangutans live only
+  in the forests of Borneo and Sumatra; the name means "person of the
+  forest".
+- **Picture.** A new orangutan model with long jointed arms; a rainforest at
+  dusk with a nest high in a very tall tree; the orangutan climbing the
+  trunk; the canopy nest close-up as branches bend, the mattress is woven
+  and a leaf roof goes up in the rain; more nests popping up in other trees;
+  a baby copying its mother; a map of Borneo and Sumatra.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds a wobbly tummy
-  "krruuuk" growl (a low square wave with a tremolo), gentle squishy squeezes,
-  sloshing bubbles, a quiet growl after eating and a yummy plate chime.
+  soundtrack reuses the Episode 005 instruments and adds an evening
+  rainforest with birds, climbing thumps, creaking branches, rustling
+  leaves, a rain shower on the leaf roof, and soft pops as new nests appear.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
@@ -1744,40 +1754,43 @@ episode stays consistent.
 
 ## Episode 091 at a glance
 
-- **Science.** Germs hide in oil and dirt on our hands, and water alone cannot
-  remove oil. Soap particles have a water-loving head and an oil-loving tail;
-  the tails poke into germs and break them apart, then water rinses everything
-  away. Scrub for at least 20 seconds.
-- **Picture.** The Episode 038 kitchen with Mama, a basin and soap; the
-  Episode 032 giant hand with germs hiding in oily patches; a big soap
-  particle; a germ surrounded and popped by soap particles; foamy hand washing
-  with a 20-second timer.
+- **Science.** A snail's shell is its home and its armour: when there is
+  danger it pulls itself inside. The shell is made by the snail's own body
+  and grows little by little with it. Snails glide slowly on slippery slime,
+  which also keeps their bodies from drying out. Their eyes are on the tips
+  of their upper tentacles and can be pulled in.
+- **Picture.** The Episode 052 park by the hibiscus bush with a little
+  snail; a new snail model with a coiled spiral shell; a macro garden where
+  a bird swoops and the snail hides; the snail and its shell growing
+  together as new coils are added; a shiny slime trail; eye tentacles
+  pulling in and out.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds running tap water,
-  giggly germ wobbles, water drops sliding off oil, a soap "bloop", tiny
-  pokes, a big germ POP, a rinsing swoosh, foamy scrubbing and a little
-  birthday-song music-box melody.
+  soundtrack reuses the Episode 005 instruments and adds garden birds, a
+  bird swooping in and the snail popping into its shell, little growth
+  chimes, a slow squishy slither, and a boing as the eyes come back out.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
 ## Episode 092 at a glance
 
-- **Science.** Bacteria in the mouth eat leftover sugar and make acid that
-  wears holes in teeth. Fluoride toothpaste strengthens the outer layer and
-  brushing removes food bits. Enamel is the hardest material in the body;
-  brush twice a day for two minutes.
-- **Picture.** A bathroom at bedtime; a giant tooth (Episode 057 model) with
-  sugar crumbs, cute bacteria, acid puffs and a growing hole; a fluoride
-  shield and a sweeping toothbrush; shiny enamel; Affan brushing.
+- **Science.** Inside the mother, a baby gets food and oxygen through the
+  umbilical cord, which connects the baby's tummy to the placenta like a
+  pipe. Once born, the baby breathes and feeds by itself, so the cord is
+  cut, which does not hurt at all, and what is left becomes the belly
+  button. Cats and dogs have one too, small and hidden under their fur.
+- **Picture.** The Episode 071 nursery with Affan, Mama and the baby; a womb
+  diagram with the baby, the placenta and the cord, yellow food and blue
+  oxygen dots flowing down it; after birth the bubble fades, the baby
+  breathes and drinks milk, scissors snip the cord and the stub becomes the
+  belly button; a cat and a dog (from Episode 066).
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
   measured locally with faster-whisper (`audio/narration_words.json`). The
-  soundtrack reuses the Episode 005 instruments and adds a sleepy bedtime yawn
-  note, giggly bacteria, crunchy sugar munching, fizzy acid, an "ouch" for the
-  hole, a minty shimmer for fluoride, brisk brushing and a sparkling clean
-  enamel ting.
+  soundtrack reuses the Episode 005 instruments and adds a soft heartbeat in
+  the womb, bubbly flow down the cord, a baby's first breaths, a tiny snip,
+  gentle chimes, and a purring cat.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
 
@@ -1789,7 +1802,8 @@ episode stays consistent.
   does not float. Helium is the second-lightest gas; never release balloons.
 - **Picture.** The Episode 053 park with a red balloon that slips away; a
   see-through balloon with helium atoms among heavier air particles and upward
-  arrows; the Episode 085 tank with a beach ball; a blown-up balloon that
+  arrows; the water tank with a beach ball (from the
+  old Episode 085 set, kept in `episodes/_lib`); a blown-up balloon that
   falls; rank cards for hydrogen and helium.
 - **Audio.** The narration is in Affan's voice, made with ElevenLabs
   (`eleven_v4`, a single take to save credits). Captions use word timings
