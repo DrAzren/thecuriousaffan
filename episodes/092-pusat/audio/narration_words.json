@@ -1,0 +1,517 @@
+[
+{
+"text": "Affan",
+"start": 0.0,
+"end": 0.52
+},
+{
+"text": "selalu",
+"start": 0.52,
+"end": 1.1
+},
+{
+"text": "tanya",
+"start": 1.1,
+"end": 1.38
+},
+{
+"text": "papa.",
+"start": 1.38,
+"end": 1.88
+},
+{
+"text": "Papa!",
+"start": 2.12,
+"end": 2.54
+},
+{
+"text": "Ada",
+"start": 3.02,
+"end": 3.22
+},
+{
+"text": "lubang",
+"start": 3.22,
+"end": 3.5
+},
+{
+"text": "kecil",
+"start": 3.5,
+"end": 3.98
+},
+{
+"text": "di",
+"start": 3.98,
+"end": 4.14
+},
+{
+"text": "tengah",
+"start": 4.14,
+"end": 4.32
+},
+{
+"text": "perut",
+"start": 4.32,
+"end": 4.5
+},
+{
+"text": "Affan!",
+"start": 4.5,
+"end": 5.08
+},
+{
+"text": "Kenapa",
+"start": 5.48,
+"end": 5.84
+},
+{
+"text": "kita",
+"start": 5.84,
+"end": 6.16
+},
+{
+"text": "ada",
+"start": 6.16,
+"end": 6.38
+},
+{
+"text": "pusat?",
+"start": 6.38,
+"end": 6.82
+},
+{
+"text": "Jom",
+"start": 7.12,
+"end": 7.4
+},
+{
+"text": "ikut",
+"start": 7.4,
+"end": 7.62
+},
+{
+"text": "Affan",
+"start": 7.62,
+"end": 7.88
+},
+{
+"text": "cari",
+"start": 7.88,
+"end": 8.08
+},
+{
+"text": "jawapan!",
+"start": 8.08,
+"end": 8.62
+},
+{
+"text": "Masa",
+"start": 8.96,
+"end": 9.36
+},
+{
+"text": "dalam",
+"start": 9.36,
+"end": 9.6
+},
+{
+"text": "perut",
+"start": 9.6,
+"end": 9.88
+},
+{
+"text": "ibu,",
+"start": 9.88,
+"end": 10.46
+},
+{
+"text": "bayi",
+"start": 10.82,
+"end": 10.94
+},
+{
+"text": "dapat",
+"start": 10.94,
+"end": 11.2
+},
+{
+"text": "makanan",
+"start": 11.2,
+"end": 11.8
+},
+{
+"text": "dan",
+"start": 11.8,
+"end": 12.0
+},
+{
+"text": "oksigen",
+"start": 12.0,
+"end": 12.62
+},
+{
+"text": "melalui",
+"start": 12.62,
+"end": 13.14
+},
+{
+"text": "tali",
+"start": 13.14,
+"end": 13.4
+},
+{
+"text": "pusat.",
+"start": 13.4,
+"end": 13.96
+},
+{
+"text": "Tali",
+"start": 14.18,
+"end": 14.4
+},
+{
+"text": "pusat",
+"start": 14.4,
+"end": 14.86
+},
+{
+"text": "bersambung",
+"start": 14.86,
+"end": 15.52
+},
+{
+"text": "dari",
+"start": 15.52,
+"end": 15.76
+},
+{
+"text": "perut",
+"start": 15.76,
+"end": 16.02
+},
+{
+"text": "bayi",
+"start": 16.02,
+"end": 16.48
+},
+{
+"text": "ke",
+"start": 16.48,
+"end": 16.62
+},
+{
+"text": "uri",
+"start": 16.62,
+"end": 16.82
+},
+{
+"text": "ibu,",
+"start": 16.82,
+"end": 17.38
+},
+{
+"text": "macam",
+"start": 17.62,
+"end": 17.92
+},
+{
+"text": "paip",
+"start": 17.92,
+"end": 18.2
+},
+{
+"text": "yang",
+"start": 18.2,
+"end": 18.4
+},
+{
+"text": "hantar",
+"start": 18.4,
+"end": 18.68
+},
+{
+"text": "makanan!",
+"start": 18.68,
+"end": 19.32
+},
+{
+"text": "Bila",
+"start": 19.64,
+"end": 19.9
+},
+{
+"text": "bayi",
+"start": 19.9,
+"end": 20.24
+},
+{
+"text": "lahir,",
+"start": 20.24,
+"end": 20.82
+},
+{
+"text": "bayi",
+"start": 20.98,
+"end": 21.28
+},
+{
+"text": "boleh",
+"start": 21.28,
+"end": 21.54
+},
+{
+"text": "bernafas",
+"start": 21.54,
+"end": 22.18
+},
+{
+"text": "dan",
+"start": 22.18,
+"end": 22.4
+},
+{
+"text": "menyusu",
+"start": 22.4,
+"end": 22.76
+},
+{
+"text": "sendiri.",
+"start": 22.76,
+"end": 23.34
+},
+{
+"text": "Tali",
+"start": 23.76,
+"end": 23.96
+},
+{
+"text": "pusat",
+"start": 23.96,
+"end": 24.4
+},
+{
+"text": "pun",
+"start": 24.4,
+"end": 24.62
+},
+{
+"text": "dipotong,",
+"start": 24.62,
+"end": 25.26
+},
+{
+"text": "tak",
+"start": 25.44,
+"end": 25.56
+},
+{
+"text": "sakit",
+"start": 25.56,
+"end": 25.86
+},
+{
+"text": "langsung,",
+"start": 25.86,
+"end": 26.4
+},
+{
+"text": "dan",
+"start": 26.7,
+"end": 26.88
+},
+{
+"text": "bakinya",
+"start": 26.88,
+"end": 27.48
+},
+{
+"text": "jadi",
+"start": 27.48,
+"end": 27.8
+},
+{
+"text": "pusat!",
+"start": 27.8,
+"end": 28.6
+},
+{
+"text": "Tahu",
+"start": 28.6,
+"end": 29.02
+},
+{
+"text": "tak?",
+"start": 29.02,
+"end": 29.48
+},
+{
+"text": "Kucing",
+"start": 29.8,
+"end": 30.06
+},
+{
+"text": "dan",
+"start": 30.06,
+"end": 30.28
+},
+{
+"text": "anjing",
+"start": 30.28,
+"end": 30.7
+},
+{
+"text": "pun",
+"start": 30.7,
+"end": 30.96
+},
+{
+"text": "ada",
+"start": 30.96,
+"end": 31.2
+},
+{
+"text": "pusat,",
+"start": 31.2,
+"end": 31.8
+},
+{
+"text": "cuma",
+"start": 32.06,
+"end": 32.26
+},
+{
+"text": "kecil",
+"start": 32.26,
+"end": 32.78
+},
+{
+"text": "dan",
+"start": 32.78,
+"end": 33.0
+},
+{
+"text": "tersorok",
+"start": 33.0,
+"end": 33.6
+},
+{
+"text": "di",
+"start": 33.6,
+"end": 33.74
+},
+{
+"text": "bawah",
+"start": 33.74,
+"end": 34.02
+},
+{
+"text": "bulu!",
+"start": 34.02,
+"end": 34.7
+},
+{
+"text": "Waaah,",
+"start": 34.96,
+"end": 35.44
+},
+{
+"text": "rupanya",
+"start": 35.9,
+"end": 36.5
+},
+{
+"text": "pusat",
+"start": 36.5,
+"end": 37.08
+},
+{
+"text": "ialah",
+"start": 37.08,
+"end": 37.36
+},
+{
+"text": "tanda",
+"start": 37.36,
+"end": 37.78
+},
+{
+"text": "kita",
+"start": 37.78,
+"end": 38.08
+},
+{
+"text": "pernah",
+"start": 38.08,
+"end": 38.36
+},
+{
+"text": "bersambung",
+"start": 38.36,
+"end": 38.98
+},
+{
+"text": "dengan",
+"start": 38.98,
+"end": 39.22
+},
+{
+"text": "ibu!",
+"start": 39.22,
+"end": 39.78
+},
+{
+"text": "Sayang",
+"start": 40.2,
+"end": 40.4
+},
+{
+"text": "ibu",
+"start": 40.4,
+"end": 40.72
+},
+{
+"text": "selalu,",
+"start": 40.72,
+"end": 41.3
+},
+{
+"text": "ya.",
+"start": 41.3,
+"end": 41.6
+},
+{
+"text": "Apa",
+"start": 41.96,
+"end": 42.16
+},
+{
+"text": "lagi",
+"start": 42.16,
+"end": 42.46
+},
+{
+"text": "kita",
+"start": 42.46,
+"end": 42.68
+},
+{
+"text": "nak",
+"start": 42.68,
+"end": 42.84
+},
+{
+"text": "belajar",
+"start": 42.84,
+"end": 43.18
+},
+{
+"text": "lepas",
+"start": 43.18,
+"end": 43.54
+},
+{
+"text": "ni?",
+"start": 43.54,
+"end": 43.7
+}
+]

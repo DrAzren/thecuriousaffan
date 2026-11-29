@@ -22,13 +22,14 @@ createEpisode({
     const affHead = () => park.aff.parts.head.getWorldPosition(V());
     const front = (d, side = 0.35) => affHead().add(V(side, 0.1, d));
     const HOLD = { armR: { reach: [-0.55, 1.0, 0.6], pole: [-1, -0.6, -0.2] } };
-    const parkAff = (t, p = {}, melt = 0, drip = false) => {
+    const HOLD_L = { armL: { reach: [0.55, 1.0, 0.6], pole: [1, -0.6, -0.2] } };
+    const parkAff = (t, p = {}, melt = 0, drip = false, left = false) => {
       park.setNight(t, 0);
       const a = park.aff;
       a.root.position.copy(A_PK);
-      a.pose({ yaw: 0.15, blink: blinkAt(t, 1), talk: K.talk(t), smile: 0.9, ...HOLD, ...p });
+      a.pose({ yaw: 0.15, blink: blinkAt(t, 1), talk: K.talk(t), smile: 0.9, ...HOLD, ...(left ? HOLD_L : {}), ...p });
       a.root.updateMatrixWorld(true);
-      const hand = a.parts.arms.R.hand.getWorldPosition(V());
+      const hand = a.parts.arms[left ? 'L' : 'R'].hand.getWorldPosition(V());
       park.cone.g.position.copy(hand).add(V(0, 0.02, 0.03));
       park.cone.melt(t, melt);
       park.handDrip.visible = drip;
@@ -64,7 +65,7 @@ createEpisode({
       }],
       // S3 — "Kenapa ais krim cepat cair?"
       [6.5, 8.48, (t) => {
-        parkAff(t, { ...POSES.thinkR, brow: -0.3, smile: 0.5 }, 0.95);
+        parkAff(t, { ...POSES.thinkR, brow: -0.3, smile: 0.5 }, 0.95, false, true);
         close(3.4);
         K.qm3(t, scr(affHead().add(V(0, 0.45, 0))), 6.52, 8.46);
         K.bubble('kenapa', 'KENAPA AIS KRIM\nCEPAT CAIR?', t, 6.56, 8.46, 430, 100, ICE);
@@ -138,7 +139,7 @@ createEpisode({
       // S10 — "Makan ais krim di tempat teduh, ya."
       [42.36, 44.7, (t) => {
         park.setNight(t, 0.12);
-        parkAff(t, { smile: 1, brow: 0.3, armR: { reach: [-0.08, 1.45, 0.7], pole: [-1, -0.6, -0.2] } }, 0.15);
+        parkAff(t, { smile: 1, brow: 0.3, armR: { reach: [-0.5, 1.05, 0.75], pole: [-1, -0.6, -0.2] } }, 0.15);
         park.setNight(t, 0.12);
         close(3.6);
         K.tagAt('teduh', 'MAKAN DI TEMPAT TEDUH!', K.W / 2, 360, t, 42.4, 44.68, COL.GREEN);
@@ -146,7 +147,7 @@ createEpisode({
       }],
       // S11 — "Apa lagi kita nak belajar lepas ni?"
       [44.7, OUTRO, (t) => {
-        parkAff(t, { ...POSES.thinkR, brow: -0.2, smile: 0.7 }, 0.2);
+        parkAff(t, { ...POSES.thinkR, brow: -0.2, smile: 0.7 }, 0.2, false, true);
         close(3.5);
         K.qmarks(t, scr(affHead().add(V(0, 0.45, 0))), 44.74, OUTRO - 0.05, [[44.8, -260, -100, '#ffcf33', -12], [45.1, 250, -160, '#3fa2ff', 10], [45.4, 300, 60, '#ffcf33', 14]]);
         return park;
