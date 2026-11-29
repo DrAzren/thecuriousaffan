@@ -10,7 +10,7 @@ import { rng } from '../../shared/core.js';
 import { add, glow } from '../../shared/props.js';
 import { std, makeStage, canvasTex } from '../../shared/epkit.js';
 import { buildPark53, A_PK } from '../053-siang-malam/worlds.js';
-import { buildTank, TANK } from '../085-kapal-terapung/worlds.js';
+import { buildTank, TANK } from '../_lib/sets-085-kapal-terapung.js';
 
 export { A_PK, TANK };
 const V = (x, y, z) => new THREE.Vector3(x, y, z);

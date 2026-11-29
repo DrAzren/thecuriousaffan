@@ -13,7 +13,7 @@ import { add, glow } from '../../shared/props.js';
 import { std, makeStage, canvasTex, recolor } from '../../shared/epkit.js';
 import { RoundedBoxGeometry } from '../005-bulan-ikut-kereta/worlds.js';
 import { buildLivingRoom } from '../031-geletek-diri-sendiri/worlds.js';
-import { buildWomb } from '../074-menguap/worlds.js';
+import { buildWomb } from '../_lib/sets-074-menguap.js';
 
 export { buildWomb };
 export const A_STAND = new THREE.Vector3(0.6, 0, 0.6);

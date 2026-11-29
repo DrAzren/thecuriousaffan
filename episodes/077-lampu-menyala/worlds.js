@@ -12,7 +12,7 @@ import { rng, clamp } from '../../shared/core.js';
 import { add, glow, makeHouse, makeTree } from '../../shared/props.js';
 import { std, gradientSky, makeStage, canvasTex } from '../../shared/epkit.js';
 import { RoundedBoxGeometry } from '../005-bulan-ikut-kereta/worlds.js';
-import { buildRoom as buildEveningRoom } from '../074-menguap/worlds.js';
+import { buildRoom as buildEveningRoom } from '../_lib/sets-074-menguap.js';
 
 export const A_SW = new THREE.Vector3(1.4, 0, -2.9);
 export const SWITCH_AT = new THREE.Vector3(2.4, 2.6, -4.12);
