@@ -1,0 +1,47 @@
+// Caption chunks for Episode 105, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.28, ["Affan", 0.0], ["selalu", 0.56], ["tanya", 1.1], ["papa.", 1.4]],
+  [3.06, ["Papa!", 2.34]],
+  [4.09, ["Sawah", 3.12], ["padi", 3.4], ["di", 3.62], ["kampung", 3.78]],
+  [5.68, ["atuk", 4.14], ["penuh", 4.46], ["air!", 4.84]],
+  [7.82, ["Kenapa", 5.74], ["padi", 6.12], ["ditanam", 6.44], ["dalam", 6.9], ["air?", 7.14]],
+  [9.80, ["Jom", 7.88], ["ikut", 8.16], ["Affan", 8.42], ["cari", 8.7], ["jawapan!", 8.96]],
+  [11.46, ["Padi", 9.86], ["suka", 10.24], ["air.", 10.58]],
+  [13.98, ["Batangnya", 11.52], ["ada", 12.2], ["saluran", 12.46], ["udara,", 12.88]],
+  [15.95, ["jadi", 14.04], ["akarnya", 14.32], ["boleh", 14.86], ["bernafas", 15.38]],
+  [17.56, ["walaupun", 16.0], ["dalam", 16.56], ["air.", 16.86]],
+  [19.93, ["Air", 17.62], ["dalam", 17.78], ["sawah", 18.12], ["halang", 18.58], ["rumpai", 18.92], ["tumbuh,", 19.28]],
+  [21.91, ["sebab", 19.98], ["kebanyakan", 20.62], ["rumpai", 21.14], ["tak", 21.64]],
+  [23.70, ["tahan", 21.96], ["air", 22.44], ["bertakung!", 22.68]],
+  [25.57, ["Air", 23.76], ["juga", 23.98], ["jaga", 24.4], ["suhu", 24.78], ["tanah,", 25.06]],
+  [26.95, ["dan", 25.62], ["bantu", 25.94], ["padi", 26.38], ["dapat", 26.7]],
+  [28.21, ["baja", 27.0], ["dengan", 27.36], ["mudah!", 27.64]],
+  [29.42, ["Tahu", 28.26], ["tak?", 28.72]],
+  [30.53, ["Nasi", 29.48], ["yang", 29.72], ["kita", 29.86], ["makan", 30.1]],
+  [31.91, ["ialah", 30.58], ["biji", 30.96], ["padi", 31.36], ["yang", 31.7]],
+  [33.46, ["dibuang", 31.96], ["kulitnya!", 32.42]],
+  [34.26, ["Waaah,", 33.52]],
+  [36.86, ["rupanya", 34.32], ["padi", 34.74], ["pandai", 35.12], ["hidup", 35.72], ["dalam", 36.02], ["air!", 36.28]],
+  [38.72, ["Jangan", 36.92], ["bazirkan", 37.24], ["nasi,", 37.76], ["ya.", 38.22]],
+  [40.85, ["Apa", 38.78], ["lagi", 38.94], ["kita", 39.24], ["nak", 39.5], ["belajar", 39.64], ["lepas", 39.96], ["ni?", 40.34]],
+];
+
+export const KEYWORDS = {
+  'padi': '#ffcf33',
+  'Padi': '#ffcf33',
+  'air!': '#6fd0ff',
+  'air?': '#6fd0ff',
+  'air.': '#6fd0ff',
+  'Air': '#6fd0ff',
+  'sawah': '#5fe08a',
+  'saluran': '#ff8a3d',
+  'udara,': '#ff8a3d',
+  'bernafas': '#ff8a3d',
+  'rumpai': '#9a7cff',
+  'baja': '#c98a4a',
+  'Nasi': '#ffcf33',
+  'nasi,': '#ffcf33',
+  papa: '#6cc6ff',
+};
