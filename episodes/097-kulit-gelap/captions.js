@@ -1,0 +1,48 @@
+// Caption chunks for Episode 097, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.12, ["Affan", 0.0], ["selalu", 0.56], ["tanya", 1.1], ["papa.", 1.38]],
+  [3.04, ["Papa!", 2.18]],
+  [4.48, ["Lepas", 3.1], ["main", 3.42], ["di", 3.58], ["pantai,", 3.76]],
+  [6.20, ["tangan", 4.54], ["Affan", 4.74], ["jadi", 5.02], ["gelap!", 5.3]],
+  [8.76, ["Kenapa", 6.26], ["kulit", 6.74], ["jadi", 7.02], ["gelap", 7.28], ["bila", 7.7], ["berjemur?", 7.9]],
+  [10.86, ["Jom", 8.82], ["ikut", 9.14], ["Affan", 9.38], ["cari", 9.66], ["jawapan!", 9.9]],
+  [12.57, ["Cahaya", 10.92], ["matahari", 11.22], ["ada", 11.9], ["sinar", 12.18]],
+  [14.00, ["yang", 12.62], ["kita", 12.78], ["tak", 13.02], ["nampak,", 13.2]],
+  [16.16, ["namanya", 14.06], ["sinar", 14.64], ["UV.", 15.3]],
+  [17.76, ["Bila", 16.22], ["kena", 16.5], ["sinar", 16.68], ["UV,", 17.06]],
+  [19.19, ["kulit", 17.82], ["buat", 18.2], ["lebih", 18.38], ["banyak", 18.78]],
+  [21.22, ["pewarna", 19.24], ["gelap", 19.62], ["bernama", 20.0], ["melanin,", 20.36]],
+  [23.52, ["macam", 21.28], ["payung", 21.56], ["kecil", 21.82], ["yang", 22.24], ["lindungi", 22.42], ["kulit!", 22.86]],
+  [25.48, ["Kalau", 23.58], ["berjemur", 23.88], ["terlalu", 24.34], ["lama,", 24.78]],
+  [27.12, ["kulit", 25.54], ["boleh", 25.86], ["terbakar,", 26.08]],
+  [28.69, ["jadi", 27.18], ["merah", 27.38], ["dan", 27.8], ["pedih!", 28.04]],
+  [30.22, ["Tahu", 28.74], ["tak?", 29.44]],
+  [32.98, ["Kulit", 30.28], ["yang", 30.54], ["ditutup", 30.7], ["baju", 31.06], ["tetap", 31.62], ["cerah,", 32.12]],
+  [34.25, ["sebab", 33.04], ["sinar", 33.34], ["UV", 33.72], ["tak", 34.06]],
+  [36.02, ["sampai", 34.3], ["ke", 34.8], ["situ!", 34.98]],
+  [36.84, ["Waaah,", 36.08]],
+  [38.57, ["rupanya", 36.9], ["kulit", 37.48], ["gelap", 37.86], ["ialah", 38.3]],
+  [40.56, ["perisai", 38.62], ["daripada", 39.32], ["matahari!", 39.68]],
+  [43.34, ["Pakai", 40.62], ["topi", 40.94], ["dan", 41.42], ["krim", 41.64], ["pelindung", 41.88], ["matahari,", 42.18], ["ya.", 42.92]],
+  [45.47, ["Apa", 43.4], ["lagi", 43.6], ["kita", 43.9], ["nak", 44.14], ["belajar", 44.3], ["lepas", 44.6], ["ni?", 44.94]],
+];
+
+export const KEYWORDS = {
+  'kulit': '#ffcf33',
+  'gelap': '#c98a4a',
+  'gelap!': '#c98a4a',
+  'UV.': '#9a7cff',
+  'UV,': '#9a7cff',
+  'UV': '#9a7cff',
+  'melanin,': '#c98a4a',
+  'payung': '#6fd0ff',
+  'terbakar,': '#ff6b6b',
+  'merah': '#ff6b6b',
+  'perisai': '#5fe08a',
+  'topi': '#ff8a3d',
+  'matahari': '#ffcf33',
+  'matahari!': '#ffcf33',
+  papa: '#6cc6ff',
+};
