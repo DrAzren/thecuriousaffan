@@ -1,0 +1,47 @@
+// Caption chunks for Episode 106, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.34, ["Affan", 0.0], ["selalu", 0.56], ["tanya", 1.12], ["papa.", 1.4]],
+  [3.10, ["Papa!", 2.4]],
+  [4.58, ["Kelapa", 3.16], ["hanyut", 3.4], ["di", 3.74], ["laut,", 3.94]],
+  [6.54, ["nanti", 4.64], ["tumbuh", 4.9], ["di", 5.28], ["pulau", 5.44], ["lain!", 5.66]],
+  [8.86, ["Macam", 6.6], ["mana", 6.9], ["kelapa", 7.08], ["boleh", 7.46], ["terapung", 7.74], ["jauh?", 8.14]],
+  [11.00, ["Jom", 8.92], ["ikut", 9.2], ["Affan", 9.38], ["cari", 9.72], ["jawapan!", 10.1]],
+  [13.12, ["Kelapa", 11.06], ["ada", 11.58], ["sabut", 11.82], ["yang", 12.16], ["tebal,", 12.44]],
+  [14.88, ["penuh", 13.18], ["dengan", 13.58], ["ruang", 13.84], ["udara.", 14.1]],
+  [16.15, ["Sabut", 14.94], ["tu", 15.34], ["buat", 15.62], ["kelapa", 15.8]],
+  [17.78, ["ringan", 16.2], ["dan", 16.68], ["terapung,", 16.84]],
+  [19.79, ["dan", 17.84], ["tempurung", 18.0], ["kerasnya", 18.58], ["halang", 19.36]],
+  [20.94, ["air", 19.84], ["laut", 20.04], ["masuk!", 20.18]],
+  [23.62, ["Kelapa", 21.0], ["boleh", 21.4], ["hanyut", 21.66], ["berbulan-bulan,", 22.0]],
+  [25.09, ["sampai", 23.68], ["terdampar", 23.76], ["di", 24.28], ["pantai,", 24.46]],
+  [26.35, ["lalu", 25.14], ["bercambah!", 25.46]],
+  [27.52, ["Tahu", 26.4], ["tak?", 26.8]],
+  [29.09, ["Sebab", 27.58], ["itulah", 27.96], ["banyak", 28.38], ["pokok", 28.82]],
+  [30.43, ["kelapa", 29.14], ["tumbuh", 29.54], ["di", 30.1], ["tepi", 30.28]],
+  [31.92, ["pantai", 30.48], ["pulau!", 30.9]],
+  [32.68, ["Waaah,", 31.98]],
+  [34.57, ["rupanya", 32.74], ["kelapa", 33.36], ["ialah", 33.88], ["kapal", 34.24]],
+  [36.42, ["kecil", 34.62], ["semula", 35.04], ["jadi!", 35.42]],
+  [39.36, ["Hati-hati", 36.48], ["bila", 37.08], ["lalu", 37.4], ["bawah", 37.64], ["pokok", 37.92], ["kelapa,", 38.24], ["ya.", 38.74]],
+  [41.47, ["Apa", 39.42], ["lagi", 39.6], ["kita", 39.88], ["nak", 40.12], ["belajar", 40.3], ["lepas", 40.6], ["ni?", 40.96]],
+];
+
+export const KEYWORDS = {
+  'kelapa': '#c98a4a',
+  'Kelapa': '#c98a4a',
+  'sabut': '#ffcf33',
+  'Sabut': '#ffcf33',
+  'udara.': '#6fd0ff',
+  'terapung,': '#6fd0ff',
+  'terapung': '#6fd0ff',
+  'tempurung': '#c98a4a',
+  'hanyut': '#6fd0ff',
+  'berbulan-bulan,': '#9a7cff',
+  'bercambah!': '#5fe08a',
+  'pantai': '#ffcf33',
+  'pulau!': '#5fe08a',
+  'kapal': '#ff8a3d',
+  papa: '#6cc6ff',
+};
