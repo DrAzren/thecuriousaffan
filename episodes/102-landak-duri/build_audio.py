@@ -17,7 +17,7 @@ DUR = OUTRO + 3.15
 
 
 def story(a, buf):
-    a.place(buf, a.birds(10.0, 102) * 0.05, 0.0)
+    a.birds(buf, 0.0, 10.0)
     a.place(buf, a.whoosh(0.6) * 0.05, 4.0)
     a.place(buf, a.tone(1.2, 300, 700) * 0.04, 11.8)
     a.place(buf, a.noise(2.4, 3000, 7000) * 0.035, 16.9)
@@ -27,7 +27,7 @@ def story(a, buf):
         a.place(buf, a.pop() * 0.04, 23.5 + i * 0.05)
     a.place(buf, a.boing() * 0.05, 23.9)
     a.place(buf, a.sparkle(1.4, 12, True, 102) * 0.05, 30.6)
-    a.place(buf, a.birds(8.0, 1020) * 0.04, 33.0)
+    a.birds(buf, 33.0, 40.0)
 
 
 def ui(a, buf):
