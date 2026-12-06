@@ -77,6 +77,27 @@ time and can be re-timed to new narration.
 | 091 | Kenapa Siput Ada Cangkerang? | [`episodes/091-siput`](episodes/091-siput) | `output/TheCuriousAffan_E091_Kenapa_Siput_Ada_Cangkerang.mp4` |
 | 092 | Kenapa Kita Ada Pusat? | [`episodes/092-pusat`](episodes/092-pusat) | `output/TheCuriousAffan_E092_Kenapa_Kita_Ada_Pusat.mp4` |
 | 093 | Kenapa Belon Boleh Terbang? | [`episodes/093-belon-helium`](episodes/093-belon-helium) | `output/TheCuriousAffan_E093_Kenapa_Belon_Boleh_Terbang.mp4` |
+| 094 | Kenapa Kita Ada Dua Mata? | [`episodes/094-dua-mata`](episodes/094-dua-mata) | `output/TheCuriousAffan_E094_Kenapa_Kita_Ada_Dua_Mata.mp4` |
+| 095 | Macam Mana Luka Boleh Sembuh Sendiri? | [`episodes/095-luka-sembuh`](episodes/095-luka-sembuh) | `output/TheCuriousAffan_E095_Macam_Mana_Luka_Boleh_Sembuh_Sendiri.mp4` |
+| 096 | Kenapa Darah Kita Warna Merah? | [`episodes/096-darah-merah`](episodes/096-darah-merah) | `output/TheCuriousAffan_E096_Kenapa_Darah_Kita_Warna_Merah.mp4` |
+| 097 | Kenapa Kulit Jadi Gelap Bila Berjemur? | [`episodes/097-kulit-gelap`](episodes/097-kulit-gelap) | `output/TheCuriousAffan_E097_Kenapa_Kulit_Jadi_Gelap_Bila_Berjemur.mp4` |
+| 098 | Kenapa Unta Ada Bonggol? | [`episodes/098-bonggol-unta`](episodes/098-bonggol-unta) | `output/TheCuriousAffan_E098_Kenapa_Unta_Ada_Bonggol.mp4` |
+| 099 | Kenapa Burung Hantu Boleh Pusing Kepala Jauh? | [`episodes/099-burung-hantu`](episodes/099-burung-hantu) | `output/TheCuriousAffan_E099_Kenapa_Burung_Hantu_Boleh_Pusing_Kepala_Jauh.mp4` |
+| 100 | Kenapa Ikan Buntal Boleh Kembung? | [`episodes/100-ikan-buntal`](episodes/100-ikan-buntal) | `output/TheCuriousAffan_E100_Kenapa_Ikan_Buntal_Boleh_Kembung.mp4` |
+| 101 | Kenapa Katak Berbunyi Bila Hujan? | [`episodes/101-katak-hujan`](episodes/101-katak-hujan) | `output/TheCuriousAffan_E101_Kenapa_Katak_Berbunyi_Bila_Hujan.mp4` |
+| 102 | Kenapa Landak Ada Duri? | [`episodes/102-landak-duri`](episodes/102-landak-duri) | `output/TheCuriousAffan_E102_Kenapa_Landak_Ada_Duri.mp4` |
+| 103 | Kenapa Ayam Berkokok Waktu Pagi? | [`episodes/103-ayam-berkokok`](episodes/103-ayam-berkokok) | `output/TheCuriousAffan_E103_Kenapa_Ayam_Berkokok_Waktu_Pagi.mp4` |
+| 104 | Macam Mana Biji Benih Jadi Pokok? | [`episodes/104-biji-benih`](episodes/104-biji-benih) | `output/TheCuriousAffan_E104_Macam_Mana_Biji_Benih_Jadi_Pokok.mp4` |
+| 105 | Kenapa Padi Ditanam Dalam Air? | [`episodes/105-padi-air`](episodes/105-padi-air) | `output/TheCuriousAffan_E105_Kenapa_Padi_Ditanam_Dalam_Air.mp4` |
+| 106 | Macam Mana Kelapa Boleh Terapung Jauh? | [`episodes/106-kelapa-terapung`](episodes/106-kelapa-terapung) | `output/TheCuriousAffan_E106_Macam_Mana_Kelapa_Boleh_Terapung_Jauh.mp4` |
+| 107 | Kenapa Buah Jadi Manis Bila Masak? | [`episodes/107-buah-masak`](episodes/107-buah-masak) | `output/TheCuriousAffan_E107_Kenapa_Buah_Jadi_Manis_Bila_Masak.mp4` |
+| 108 | Ke Mana Gula Pergi Bila Masuk Dalam Air? | [`episodes/108-gula-larut`](episodes/108-gula-larut) | `output/TheCuriousAffan_E108_Ke_Mana_Gula_Pergi_Bila_Masuk_Dalam_Air.mp4` |
+| 109 | Kenapa Gelembung Sabun Bentuk Bulat? | [`episodes/109-gelembung-sabun`](episodes/109-gelembung-sabun) | `output/TheCuriousAffan_E109_Kenapa_Gelembung_Sabun_Bentuk_Bulat.mp4` |
+| 110 | Macam Mana Peti Sejuk Sejukkan Makanan? | [`episodes/110-peti-sejuk`](episodes/110-peti-sejuk) | `output/TheCuriousAffan_E110_Macam_Mana_Peti_Sejuk_Sejukkan_Makanan.mp4` |
+| 111 | Kenapa Basikal Tak Jatuh Bila Dikayuh? | [`episodes/111-basikal`](episodes/111-basikal) | `output/TheCuriousAffan_E111_Kenapa_Basikal_Tak_Jatuh_Bila_Dikayuh.mp4` |
+| 112 | Macam Mana MRT Boleh Bergerak? | [`episodes/112-mrt`](episodes/112-mrt) | `output/TheCuriousAffan_E112_Macam_Mana_MRT_Boleh_Bergerak.mp4` |
+| 113 | Macam Mana Roket Boleh Pergi ke Angkasa? | [`episodes/113-roket`](episodes/113-roket) | `output/TheCuriousAffan_E113_Macam_Mana_Roket_Boleh_Pergi_ke_Angkasa.mp4` |
+| 114 | Kenapa Angkasawan Terapung di Angkasa? | [`episodes/114-angkasawan`](episodes/114-angkasawan) | `output/TheCuriousAffan_E114_Kenapa_Angkasawan_Terapung_di_Angkasa.mp4` |
 
 ## Build
 
@@ -1814,3 +1835,29 @@ episode stays consistent.
   as the blown balloon falls.
 
   The mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+## Episodes 094–114 at a glance
+
+All 21 use the original cast, a single ElevenLabs take each (voice "Affan Clone", `eleven_v4`) with faster-whisper word timings, the shared opening and closing shots in `episodes/_lib/b3kit.js` and the shared sets in `episodes/_lib/b3sets.js`. Each soundtrack reuses the Episode 005 instruments and adds the episode's own effects (listed in its `build_audio.py`); the mix is normalised to −14 LUFS with a peak limiter at −1.5 dB.
+
+- **094: Kenapa Kita Ada Dua Mata?** Each eye sees from a slightly different angle; the brain joins the two pictures into one and uses the difference to judge near and far. With one eye shut, catching a ball gets hard. Picture: Affan's ball game, two eye views merging, the finger-jump test.
+- **095: Macam Mana Luka Boleh Sembuh Sendiri?** Blood clots to close a cut, dries into a scab (a natural plaster) while new skin grows underneath, and white blood cells fight germs. Picking the scab slows healing. Picture: Affan's grazed knee after a bike fall, platelets and fibre mesh, new skin, white cells chasing germs.
+- **096: Kenapa Darah Kita Warna Merah?** Blood is full of red blood cells carrying haemoglobin with iron; carrying oxygen it turns bright red. Veins look blue but the blood is still red; octopus blood is blue because it uses copper. Picture: a finger prick, a stream of red cells, oxygen loading, the blue octopus.
+- **097: Kenapa Kulit Jadi Gelap Bila Berjemur?** Sunlight carries invisible UV rays; the skin makes more melanin, like tiny umbrellas, and gets darker. Too much sun burns. Skin under clothes stays light. Picture: the beach, UV arrows, melanin umbrellas in a skin slice, the tan line.
+- **098: Kenapa Unta Ada Bonggol?** A camel's hump stores fat, not water; when food is scarce the fat is used for energy and the hump shrinks. Camels drink a lot at once and last for days; long double eyelashes keep sand out. Picture: the zoo camel, a cut-away hump, the shrinking hump, sandstorm lashes.
+- **099: Kenapa Burung Hantu Boleh Pusing Kepala Jauh?** An owl's big eyes cannot move in their sockets, so it turns its head; 14 neck bones (twice ours) let it turn three-quarters of a circle. Soft, velvety feathers make its flight silent. Picture: the night forest owl, eye and neck cut-aways, the turning dial.
+- **100: Kenapa Ikan Buntal Boleh Kembung?** When scared, a pufferfish gulps lots of water so its stretchy stomach swells into a ball that predators can't swallow; some have spines. Pufferfish carry a strong poison, so never touch or eat them. Picture: the aquarium, an undersea scene with a hungry fish, the spiny puffer.
+- **101: Kenapa Katak Berbunyi Bila Hujan?** Male frogs call to attract females; rain leaves puddles where frogs lay eggs, so it's the best time. A vocal sac swells like a balloon to make the call loud. Frogs drink through their skin. Picture: the rainy village pond, swelling vocal sacs, eggs in the puddle.
+- **102: Kenapa Landak Ada Duri?** Porcupine quills are hairs that turned hard and sharp; facing an enemy it raises and rattles them. It can't shoot quills, but they come out easily and stick. Babies are born with soft quills that harden in hours. Picture: the forest porcupine, a hair turning into a quill, the wild cat, the baby.
+- **103: Kenapa Ayam Berkokok Waktu Pagi?** Roosters have a body clock that knows morning is coming; they crow to tell others whose patch it is, loudest at dawn, and the top rooster crows first. Picture: Atuk's farmyard at dawn, a body clock, sound rings marking the territory.
+- **104: Macam Mana Biji Benih Jadi Pokok?** A seed holds a sleeping baby plant and a food store; with water and warmth it swells, the coat splits, the root goes down first and the shoot climbs to the light. Lotus seeds can wait hundreds of years. Picture: Affan's bean pot, a cut-away seed, a time-lapse sprout.
+- **105: Kenapa Padi Ditanam Dalam Air?** Rice likes water: air channels in the stem let the roots breathe under water, standing water stops weeds and keeps the soil temperature steady and carries fertiliser. Rice grains are padi with the husk removed. Picture: Atuk's flooded padi field, stem air channels, weeds failing.
+- **106: Macam Mana Kelapa Boleh Terapung Jauh?** A coconut's thick husk is full of air spaces, so it floats; the hard shell keeps sea water out. It can drift for months, wash up on a beach and sprout, which is why islands are lined with palms. Picture: the beach, a cut-away husk, a test tank, an island landing.
+- **107: Kenapa Buah Jadi Manis Bila Masak?** Unripe fruit stores energy as starch, which is not sweet; as it ripens it gives off ethylene gas, starch turns into sugar and the fruit softens and changes colour. A ripe banana makes nearby fruit ripen faster. Picture: Mama's kitchen, a fruit cell turning starch to sugar, the fruit bowl.
+- **108: Ke Mana Gula Pergi Bila Masuk Dalam Air?** Sugar doesn't vanish: moving water particles knock sugar particles apart until they spread evenly (dissolving). Hot water particles move faster, so sugar dissolves sooner; let the water dry and sugar crystals come back. Picture: a glass of syrup, a molecule box, hot and cold glasses, a drying dish.
+- **109: Kenapa Gelembung Sabun Bentuk Bulat?** A bubble is air wrapped in a very thin soap film that always pulls itself as small as it can; the smallest shape around the air is a sphere, even from a square wand. The colours come from light reflecting off the film. Picture: the park, a studio bubble that wobbles and rounds off.
+- **110: Macam Mana Peti Sejuk Sejukkan Makanan?** Pipes in a fridge carry a special liquid; inside, it turns to gas and takes heat from the food, then the heat is carried out and released at the back, which feels warm. Sweat cools us the same way. Picture: Mama's fridge, a see-through fridge with flowing coolant and heat waves.
+- **111: Kenapa Basikal Tak Jatuh Bila Dikayuh?** On a moving bike we keep balance by making tiny steering corrections: lean left, steer slightly left and the wheels come back under us. Stopped, we can't steer back and the bike falls; a faster bike is easier to balance. Picture: the park, a rider rig with a balance marker on a track.
+- **112: Macam Mana MRT Boleh Bergerak?** The MRT runs on electricity sent along a special rail; it turns motors under the cars, which turn steel wheels on the track. A computer controls speed and opens the doors at the right spot; braking motors make electricity again. Picture: a station, a two-car train, a glowing power rail.
+- **113: Macam Mana Roket Boleh Pergi ke Angkasa?** A rocket burns its fuel very hard and hot gas shoots down; pushing gas down pushes the rocket up, like a balloon letting its air out. It needs over 28,000 km/h to stay in space and drops empty stages to get lighter. Picture: a launch site lift-off, a cut-away rocket, orbit and staging.
+- **114: Kenapa Angkasawan Terapung di Angkasa?** A space station is always falling around the Earth very fast; astronauts and everything inside fall together, so they feel weightless and water forms floating balls. Malaysia's first astronaut, Datuk Dr Sheikh Muszaphar Shukor, went to space in 2007. Picture: a station cabin with an astronaut, an orbit view, a flipped cup.
