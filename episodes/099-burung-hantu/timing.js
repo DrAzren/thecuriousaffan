@@ -1,0 +1,2 @@
+// Anchor times (seconds) taken from audio/narration_words.json.
+export const T = {"papa": [2.1, 2.6], "hook": [3.02, 5.98], "q": [6.14, 8.7], "jom": [8.96, 10.44], "s1": [10.82, 16.22], "s2": [16.46, 23.9], "s3": [24.32, 29.56], "tahu": [29.56, 36.3], "waah": 36.64, "sum": 38.14, "tip": 40.54, "apa": 43.66, "OUTRO": 45.83, "tapi": 12.88, "leher": 19.72, "empat": 20.5, "ganda": 22.58, "tiga": 26.5, "sakit": 28.38, "baldu": 35.52};

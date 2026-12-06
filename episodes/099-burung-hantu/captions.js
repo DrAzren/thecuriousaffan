@@ -1,0 +1,48 @@
+// Caption chunks for Episode 099, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.04, ["Affan", 0.0], ["selalu", 0.56], ["tanya", 1.1], ["papa.", 1.4]],
+  [2.96, ["Papa!", 2.1]],
+  [4.11, ["Burung", 3.02], ["hantu", 3.3], ["tu", 3.56], ["pusing", 3.8]],
+  [6.08, ["kepala", 4.16], ["sampai", 4.54], ["ke", 5.0], ["belakang!", 5.22]],
+  [7.37, ["Kenapa", 6.14], ["burung", 6.56], ["hantu", 6.88], ["boleh", 7.18]],
+  [8.90, ["pusing", 7.42], ["kepala", 7.8], ["jauh?", 8.2]],
+  [10.76, ["Jom", 8.96], ["ikut", 9.22], ["Affan", 9.44], ["cari", 9.72], ["jawapan!", 9.94]],
+  [12.82, ["Mata", 10.82], ["burung", 11.24], ["hantu", 11.54], ["besar,", 11.9]],
+  [14.09, ["tapi", 12.88], ["tak", 13.26], ["boleh", 13.48], ["bergerak", 13.7]],
+  [15.17, ["ke", 14.14], ["kiri", 14.38], ["dan", 14.62], ["kanan", 14.88]],
+  [16.40, ["macam", 15.22], ["mata", 15.48], ["kita.", 15.72]],
+  [19.66, ["Jadi", 16.46], ["ia", 16.98], ["pusing", 17.3], ["kepala", 17.82], ["untuk", 18.34], ["melihat.", 18.58]],
+  [21.96, ["Lehernya", 19.72], ["ada", 20.22], ["empat", 20.5], ["belas", 20.84], ["tulang,", 21.18]],
+  [24.26, ["dua", 22.02], ["kali", 22.34], ["ganda", 22.58], ["tulang", 22.9], ["leher", 23.24], ["kita!", 23.44]],
+  [25.17, ["Burung", 24.32], ["hantu", 24.6], ["boleh", 24.94]],
+  [26.45, ["pusing", 25.22], ["kepala", 25.56], ["sampai", 26.1]],
+  [28.32, ["tiga", 26.5], ["perempat", 27.0], ["bulatan,", 27.44]],
+  [29.51, ["tanpa", 28.38], ["rasa", 28.7], ["sakit!", 29.0]],
+  [31.00, ["Tahu", 29.56], ["tak?", 30.26]],
+  [33.58, ["Burung", 31.06], ["hantu", 31.28], ["terbang", 31.64], ["tanpa", 32.1], ["bunyi,", 32.58]],
+  [36.58, ["sebab", 33.64], ["bulu", 33.86], ["sayapnya", 34.22], ["lembut", 34.74], ["macam", 35.2], ["baldu!", 35.52]],
+  [37.58, ["Waaah,", 36.64]],
+  [40.48, ["rupanya", 37.64], ["leher", 38.06], ["burung", 38.36], ["hantu", 38.72], ["sangat", 39.0], ["lentur!", 39.62]],
+  [41.77, ["Jangan", 40.54], ["ganggu", 40.8], ["burung", 41.2], ["hantu", 41.58]],
+  [43.60, ["yang", 41.82], ["tidur", 42.04], ["waktu", 42.3], ["siang,", 42.58], ["ya.", 43.04]],
+  [45.73, ["Apa", 43.66], ["lagi", 43.84], ["kita", 44.1], ["nak", 44.36], ["belajar", 44.52], ["lepas", 44.84], ["ni?", 45.2]],
+];
+
+export const KEYWORDS = {
+  'burung': '#9a7cff',
+  'Burung': '#9a7cff',
+  'hantu': '#9a7cff',
+  'pusing': '#ff8a3d',
+  'kepala': '#ffcf33',
+  'Mata': '#6fd0ff',
+  'empat': '#5fe08a',
+  'belas': '#5fe08a',
+  'tulang,': '#5fe08a',
+  'tiga': '#ff7ab8',
+  'perempat': '#ff7ab8',
+  'bunyi,': '#6fd0ff',
+  'lentur!': '#ff8a3d',
+  papa: '#6cc6ff',
+};
