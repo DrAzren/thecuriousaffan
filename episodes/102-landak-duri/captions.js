@@ -1,0 +1,48 @@
+// Caption chunks for Episode 102, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.38, ["Affan", 0.0], ["selalu", 0.54], ["tanya", 1.12], ["papa.", 1.4]],
+  [3.14, ["Papa!", 2.44]],
+  [4.29, ["Landak", 3.2], ["dalam", 3.52], ["hutan", 3.78], ["tu", 4.06]],
+  [5.98, ["penuh", 4.34], ["duri", 4.78], ["tajam!", 5.1]],
+  [7.70, ["Kenapa", 6.04], ["landak", 6.42], ["ada", 6.78], ["duri?", 6.98]],
+  [9.60, ["Jom", 7.76], ["ikut", 8.0], ["Affan", 8.2], ["cari", 8.46], ["jawapan!", 8.7]],
+  [11.33, ["Duri", 9.66], ["landak", 9.84], ["sebenarnya", 10.34], ["ialah", 11.02]],
+  [12.85, ["bulu", 11.38], ["yang", 11.9], ["jadi", 12.1], ["keras", 12.44]],
+  [13.80, ["dan", 12.9], ["tajam.", 13.14]],
+  [15.08, ["Bila", 13.86], ["ada", 14.16], ["musuh,", 14.38]],
+  [16.83, ["landak", 15.14], ["tegakkan", 15.46], ["durinya", 16.12], ["dan", 16.48]],
+  [18.23, ["goncang", 16.88], ["sampai", 17.42], ["berbunyi,", 17.7]],
+  [19.86, ["untuk", 18.28], ["beri", 18.64], ["amaran!", 18.96]],
+  [22.04, ["Landak", 19.92], ["tak", 20.34], ["boleh", 20.56], ["tembak", 20.74], ["durinya,", 21.1]],
+  [23.05, ["tapi", 22.1], ["duri", 22.5], ["tu", 22.94]],
+  [24.27, ["mudah", 23.1], ["tercabut", 23.54], ["dan", 24.1]],
+  [25.82, ["tersangkut", 24.32], ["pada", 24.88], ["musuh!", 25.1]],
+  [26.90, ["Tahu", 25.88], ["tak?", 26.22]],
+  [28.45, ["Anak", 26.96], ["landak", 27.12], ["lahir", 27.76], ["dengan", 28.22]],
+  [29.41, ["duri", 28.5], ["yang", 28.86], ["lembut,", 28.98]],
+  [32.96, ["kemudian", 29.46], ["jadi", 30.4], ["keras", 30.72], ["selepas", 31.18], ["beberapa", 31.62], ["jam!", 32.16]],
+  [33.82, ["Waaah,", 33.02]],
+  [36.70, ["rupanya", 33.88], ["duri", 34.46], ["landak", 34.88], ["ialah", 35.26], ["perisai!", 35.56]],
+  [38.34, ["Jangan", 36.76], ["pegang", 37.02], ["landak,", 37.32], ["ya.", 37.84]],
+  [40.41, ["Apa", 38.4], ["lagi", 38.56], ["kita", 38.86], ["nak", 39.1], ["belajar", 39.26], ["lepas", 39.56], ["ni?", 39.9]],
+];
+
+export const KEYWORDS = {
+  'landak': '#c98a4a',
+  'Landak': '#c98a4a',
+  'duri': '#ff8a3d',
+  'duri?': '#ff8a3d',
+  'Duri': '#ff8a3d',
+  'durinya': '#ff8a3d',
+  'durinya,': '#ff8a3d',
+  'bulu': '#ffcf33',
+  'musuh,': '#ff6b6b',
+  'musuh!': '#ff6b6b',
+  'amaran!': '#ff6b6b',
+  'lembut,': '#5fe08a',
+  'keras': '#9a7cff',
+  'perisai!': '#6fd0ff',
+  papa: '#6cc6ff',
+};
