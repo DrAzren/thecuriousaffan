@@ -1,0 +1,48 @@
+// Caption chunks for Episode 098, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [1.98, ["Affan", 0.0], ["selalu", 0.46], ["tanya", 1.0], ["papa.", 1.3]],
+  [2.90, ["Papa!", 2.04]],
+  [3.95, ["Unta", 2.96], ["di", 3.28], ["zoo", 3.54], ["ada", 3.68]],
+  [6.12, ["bonggol", 4.0], ["besar", 4.36], ["atas", 4.88], ["belakang!", 5.22]],
+  [8.04, ["Kenapa", 6.18], ["unta", 6.72], ["ada", 7.04], ["bonggol?", 7.26]],
+  [9.94, ["Jom", 8.1], ["ikut", 8.4], ["Affan", 8.6], ["cari", 8.86], ["jawapan!", 9.1]],
+  [12.68, ["Ramai", 10.0], ["ingat", 10.42], ["bonggol", 10.82], ["unta", 11.2], ["penuh", 11.62], ["air,", 12.0]],
+  [16.00, ["tapi", 12.74], ["sebenarnya", 13.22], ["bonggol", 13.94], ["tu", 14.5], ["simpan", 14.72], ["lemak!", 15.18]],
+  [17.15, ["Bila", 16.06], ["tak", 16.34], ["jumpa", 16.5], ["makanan", 16.74]],
+  [18.38, ["di", 17.2], ["padang", 17.38], ["pasir,", 17.62]],
+  [19.65, ["unta", 18.44], ["guna", 18.78], ["lemak", 19.08], ["dalam", 19.44]],
+  [21.52, ["bonggol", 19.7], ["sebagai", 20.16], ["tenaga.", 20.52]],
+  [24.02, ["Bonggol", 21.58], ["pun", 22.0], ["jadi", 22.22], ["kecil", 22.48], ["dan", 22.98], ["lembik!", 23.24]],
+  [25.55, ["Unta", 24.08], ["boleh", 24.48], ["minum", 24.72], ["banyak", 25.08]],
+  [26.51, ["air", 25.6], ["sekali", 25.86], ["gus,", 26.21]],
+  [28.77, ["dan", 26.56], ["tahan", 26.94], ["tak", 27.4], ["minum", 27.62], ["berhari-hari!", 27.9]],
+  [30.30, ["Tahu", 28.82], ["tak?", 29.42]],
+  [31.41, ["Unta", 30.36], ["ada", 30.62], ["bulu", 30.92], ["mata", 31.22]],
+  [32.89, ["panjang", 31.46], ["yang", 32.08], ["berlapis,", 32.26]],
+  [35.76, ["untuk", 32.94], ["halang", 33.44], ["pasir", 33.8], ["masuk", 34.22], ["ke", 34.54], ["mata!", 34.72]],
+  [36.64, ["Waaah,", 35.82]],
+  [39.86, ["rupanya", 36.7], ["bonggol", 37.26], ["unta", 37.72], ["ialah", 38.12], ["bekal", 38.42], ["makanan!", 38.8]],
+  [41.53, ["Jangan", 39.92], ["bagi", 40.22], ["makanan", 40.56], ["sembarangan", 40.94]],
+  [43.18, ["pada", 41.58], ["haiwan", 41.86], ["di", 42.16], ["zoo,", 42.42], ["ya.", 42.58]],
+  [45.31, ["Apa", 43.24], ["lagi", 43.44], ["kita", 43.68], ["nak", 43.94], ["belajar", 44.1], ["lepas", 44.42], ["ni?", 44.78]],
+];
+
+export const KEYWORDS = {
+  'unta': '#c98a4a',
+  'Unta': '#c98a4a',
+  'bonggol': '#ff8a3d',
+  'bonggol?': '#ff8a3d',
+  'Bonggol': '#ff8a3d',
+  'lemak!': '#ffcf33',
+  'lemak': '#ffcf33',
+  'tenaga.': '#5fe08a',
+  'air,': '#6fd0ff',
+  'air': '#6fd0ff',
+  'berhari-hari!': '#9a7cff',
+  'bulu': '#ff7ab8',
+  'pasir': '#ffcf33',
+  'makanan!': '#5fe08a',
+  papa: '#6cc6ff',
+};
