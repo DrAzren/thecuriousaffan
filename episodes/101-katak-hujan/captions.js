@@ -1,0 +1,46 @@
+// Caption chunks for Episode 101, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.04, ["Affan", 0.0], ["selalu", 0.46], ["tanya", 1.02], ["papa.", 1.32]],
+  [3.06, ["Papa!", 2.1]],
+  [4.18, ["Lepas", 3.12], ["hujan,", 3.4]],
+  [6.42, ["bunyi", 4.24], ["katak", 4.42], ["riuh", 4.76], ["satu", 5.26], ["kampung!", 5.54]],
+  [8.54, ["Kenapa", 6.48], ["katak", 6.8], ["berbunyi", 7.16], ["bila", 7.62], ["hujan?", 7.84]],
+  [10.46, ["Jom", 8.6], ["ikut", 8.88], ["Affan", 9.1], ["cari", 9.4], ["jawapan!", 9.6]],
+  [12.25, ["Katak", 10.52], ["jantan", 10.84], ["berbunyi", 11.4], ["untuk", 12.0]],
+  [13.90, ["panggil", 12.3], ["katak", 12.76], ["betina.", 13.12]],
+  [15.26, ["Bila", 13.96], ["hujan,", 14.22]],
+  [16.82, ["banyak", 15.32], ["lopak", 15.48], ["air", 15.82], ["terbentuk.", 15.98]],
+  [18.64, ["Katak", 16.88], ["bertelur", 17.26], ["dalam", 17.7], ["air,", 17.98]],
+  [20.27, ["jadi", 18.7], ["hujan", 19.44], ["ialah", 19.72], ["masa", 19.98]],
+  [21.86, ["yang", 20.32], ["paling", 20.68], ["sesuai!", 21.04]],
+  [23.67, ["Katak", 21.92], ["kembungkan", 22.4], ["kantung", 22.96], ["suara", 23.3]],
+  [25.45, ["di", 23.72], ["lehernya", 23.92], ["macam", 24.42], ["belon,", 24.78]],
+  [27.17, ["supaya", 25.5], ["bunyinya", 26.02], ["kuat!", 26.44]],
+  [28.38, ["Tahu", 27.22], ["tak?", 27.64]],
+  [30.76, ["Katak", 28.44], ["minum", 28.68], ["air", 28.98], ["melalui", 29.32], ["kulitnya,", 29.84]],
+  [32.44, ["bukan", 30.82], ["dengan", 31.16], ["mulut!", 31.42]],
+  [33.12, ["Waaah,", 32.5]],
+  [36.02, ["rupanya", 33.18], ["katak", 33.66], ["menyanyi", 34.14], ["untuk", 34.78], ["cari", 34.96], ["kawan!", 35.28]],
+  [38.24, ["Jangan", 36.08], ["baling", 36.36], ["batu", 36.68], ["pada", 37.0], ["katak,", 37.22], ["ya.", 37.72]],
+  [40.37, ["Apa", 38.3], ["lagi", 38.48], ["kita", 38.76], ["nak", 39.0], ["belajar", 39.18], ["lepas", 39.48], ["ni?", 39.84]],
+];
+
+export const KEYWORDS = {
+  'katak': '#5fe08a',
+  'Katak': '#5fe08a',
+  'hujan,': '#6fd0ff',
+  'hujan?': '#6fd0ff',
+  'hujan': '#6fd0ff',
+  'berbunyi': '#ffcf33',
+  'betina.': '#ff7ab8',
+  'lopak': '#6fd0ff',
+  'bertelur': '#ffcf33',
+  'kantung': '#ff8a3d',
+  'belon,': '#ff8a3d',
+  'kulitnya,': '#9a7cff',
+  'menyanyi': '#ffcf33',
+  'kawan!': '#ff7ab8',
+  papa: '#6cc6ff',
+};
