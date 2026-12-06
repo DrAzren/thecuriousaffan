@@ -1,4 +1,4 @@
-# Episode 095: Kenapa Luka Boleh Sembuh Sendiri?
+# Episode 095: Macam Mana Luka Boleh Sembuh Sendiri?
 
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (42.4 s)
