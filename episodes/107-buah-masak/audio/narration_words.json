@@ -1,0 +1,482 @@
+[
+{
+"text": "Affan",
+"start": 0.0,
+"end": 0.5
+},
+{
+"text": "selalu",
+"start": 0.5,
+"end": 1.04
+},
+{
+"text": "tanya",
+"start": 1.04,
+"end": 1.32
+},
+{
+"text": "papa.",
+"start": 1.32,
+"end": 2.0
+},
+{
+"text": "Papa!",
+"start": 2.12,
+"end": 2.62
+},
+{
+"text": "Pisang",
+"start": 3.08,
+"end": 3.26
+},
+{
+"text": "hijau",
+"start": 3.26,
+"end": 3.64
+},
+{
+"text": "keras,",
+"start": 3.64,
+"end": 4.24
+},
+{
+"text": "tapi",
+"start": 4.48,
+"end": 4.84
+},
+{
+"text": "pisang",
+"start": 4.84,
+"end": 5.16
+},
+{
+"text": "kuning",
+"start": 5.16,
+"end": 5.48
+},
+{
+"text": "manis!",
+"start": 5.48,
+"end": 6.32
+},
+{
+"text": "Kenapa",
+"start": 6.52,
+"end": 6.94
+},
+{
+"text": "buah",
+"start": 6.94,
+"end": 7.16
+},
+{
+"text": "jadi",
+"start": 7.16,
+"end": 7.44
+},
+{
+"text": "manis",
+"start": 7.44,
+"end": 7.9
+},
+{
+"text": "bila",
+"start": 7.9,
+"end": 8.14
+},
+{
+"text": "masak?",
+"start": 8.14,
+"end": 8.54
+},
+{
+"text": "Jom",
+"start": 8.88,
+"end": 9.14
+},
+{
+"text": "ikut",
+"start": 9.14,
+"end": 9.34
+},
+{
+"text": "Affan",
+"start": 9.34,
+"end": 9.64
+},
+{
+"text": "cari",
+"start": 9.64,
+"end": 9.88
+},
+{
+"text": "jawapan!",
+"start": 9.88,
+"end": 10.48
+},
+{
+"text": "Buah",
+"start": 10.86,
+"end": 11.12
+},
+{
+"text": "muda",
+"start": 11.12,
+"end": 11.6
+},
+{
+"text": "simpan",
+"start": 11.6,
+"end": 12.04
+},
+{
+"text": "tenaga",
+"start": 12.04,
+"end": 12.56
+},
+{
+"text": "dalam",
+"start": 12.56,
+"end": 12.82
+},
+{
+"text": "bentuk",
+"start": 12.82,
+"end": 13.18
+},
+{
+"text": "kanji,",
+"start": 13.18,
+"end": 13.7
+},
+{
+"text": "yang",
+"start": 13.7,
+"end": 14.12
+},
+{
+"text": "tak",
+"start": 14.12,
+"end": 14.36
+},
+{
+"text": "manis.",
+"start": 14.36,
+"end": 15.06
+},
+{
+"text": "Bila",
+"start": 15.28,
+"end": 15.5
+},
+{
+"text": "buah",
+"start": 15.5,
+"end": 15.72
+},
+{
+"text": "masak,",
+"start": 15.72,
+"end": 16.34
+},
+{
+"text": "ia",
+"start": 16.44,
+"end": 16.64
+},
+{
+"text": "keluarkan",
+"start": 16.64,
+"end": 17.16
+},
+{
+"text": "gas",
+"start": 17.16,
+"end": 17.48
+},
+{
+"text": "bernama",
+"start": 17.48,
+"end": 17.98
+},
+{
+"text": "etilena.",
+"start": 17.98,
+"end": 18.74
+},
+{
+"text": "Kanji",
+"start": 19.16,
+"end": 19.64
+},
+{
+"text": "pun",
+"start": 19.64,
+"end": 19.86
+},
+{
+"text": "bertukar",
+"start": 19.86,
+"end": 20.3
+},
+{
+"text": "jadi",
+"start": 20.3,
+"end": 20.5
+},
+{
+"text": "gula,",
+"start": 20.5,
+"end": 21.02
+},
+{
+"text": "dan",
+"start": 21.02,
+"end": 21.38
+},
+{
+"text": "buah",
+"start": 21.38,
+"end": 21.72
+},
+{
+"text": "jadi",
+"start": 21.72,
+"end": 21.98
+},
+{
+"text": "lembut!",
+"start": 21.98,
+"end": 22.68
+},
+{
+"text": "Warnanya",
+"start": 23.0,
+"end": 23.36
+},
+{
+"text": "pun",
+"start": 23.36,
+"end": 23.6
+},
+{
+"text": "bertukar,",
+"start": 23.6,
+"end": 24.42
+},
+{
+"text": "dari",
+"start": 24.52,
+"end": 24.72
+},
+{
+"text": "hijau",
+"start": 24.72,
+"end": 25.22
+},
+{
+"text": "jadi",
+"start": 25.22,
+"end": 25.46
+},
+{
+"text": "kuning,",
+"start": 25.46,
+"end": 26.08
+},
+{
+"text": "merah",
+"start": 26.44,
+"end": 26.74
+},
+{
+"text": "atau",
+"start": 26.74,
+"end": 27.02
+},
+{
+"text": "oren,",
+"start": 27.02,
+"end": 27.5
+},
+{
+"text": "tanda",
+"start": 27.82,
+"end": 28.06
+},
+{
+"text": "buah",
+"start": 28.06,
+"end": 28.42
+},
+{
+"text": "sedia",
+"start": 28.42,
+"end": 28.8
+},
+{
+"text": "dimakan!",
+"start": 28.8,
+"end": 29.28
+},
+{
+"text": "Tahu",
+"start": 29.28,
+"end": 29.98
+},
+{
+"text": "tak?",
+"start": 29.98,
+"end": 30.36
+},
+{
+"text": "Kalau",
+"start": 30.64,
+"end": 30.86
+},
+{
+"text": "letak",
+"start": 30.86,
+"end": 31.22
+},
+{
+"text": "pisang",
+"start": 31.22,
+"end": 31.56
+},
+{
+"text": "masak",
+"start": 31.56,
+"end": 32.02
+},
+{
+"text": "dengan",
+"start": 32.02,
+"end": 32.28
+},
+{
+"text": "buah",
+"start": 32.28,
+"end": 32.48
+},
+{
+"text": "mentah,",
+"start": 32.48,
+"end": 33.08
+},
+{
+"text": "buah",
+"start": 33.28,
+"end": 33.46
+},
+{
+"text": "mentah",
+"start": 33.46,
+"end": 33.86
+},
+{
+"text": "tu",
+"start": 33.86,
+"end": 34.06
+},
+{
+"text": "cepat",
+"start": 34.06,
+"end": 34.42
+},
+{
+"text": "masak!",
+"start": 34.42,
+"end": 35.08
+},
+{
+"text": "Waaah,",
+"start": 35.46,
+"end": 35.8
+},
+{
+"text": "rupanya",
+"start": 36.28,
+"end": 36.76
+},
+{
+"text": "kanji",
+"start": 36.76,
+"end": 37.26
+},
+{
+"text": "bertukar",
+"start": 37.26,
+"end": 37.78
+},
+{
+"text": "jadi",
+"start": 37.78,
+"end": 37.98
+},
+{
+"text": "gula!",
+"start": 37.98,
+"end": 38.7
+},
+{
+"text": "Makan",
+"start": 39.18,
+"end": 39.4
+},
+{
+"text": "buah",
+"start": 39.4,
+"end": 39.66
+},
+{
+"text": "setiap",
+"start": 39.66,
+"end": 40.0
+},
+{
+"text": "hari,",
+"start": 40.0,
+"end": 40.32
+},
+{
+"text": "ya.",
+"start": 40.32,
+"end": 40.56
+},
+{
+"text": "Apa",
+"start": 40.96,
+"end": 41.12
+},
+{
+"text": "lagi",
+"start": 41.12,
+"end": 41.42
+},
+{
+"text": "kita",
+"start": 41.42,
+"end": 41.66
+},
+{
+"text": "nak",
+"start": 41.66,
+"end": 41.82
+},
+{
+"text": "belajar",
+"start": 41.82,
+"end": 42.12
+},
+{
+"text": "lepas",
+"start": 42.12,
+"end": 42.48
+},
+{
+"text": "ni?",
+"start": 42.48,
+"end": 42.66
+}
+]
