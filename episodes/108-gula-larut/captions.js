@@ -1,0 +1,47 @@
+// Caption chunks for Episode 108, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.22, ["Affan", 0.0], ["selalu", 0.56], ["tanya", 1.1], ["papa.", 1.38]],
+  [2.98, ["Papa!", 2.28]],
+  [5.54, ["Gula", 3.04], ["dalam", 3.34], ["air", 3.62], ["sirap", 3.82], ["tiba-tiba", 4.2], ["hilang!", 4.68]],
+  [6.67, ["Ke", 5.6], ["mana", 5.8], ["gula", 6.08], ["pergi", 6.36]],
+  [8.12, ["bila", 6.72], ["masuk", 6.94], ["dalam", 7.22], ["air?", 7.5]],
+  [10.06, ["Jom", 8.18], ["ikut", 8.48], ["Affan", 8.68], ["cari", 8.96], ["jawapan!", 9.18]],
+  [12.10, ["Gula", 10.12], ["sebenarnya", 10.48], ["tak", 11.12], ["hilang.", 11.26]],
+  [13.59, ["Ia", 12.16], ["pecah", 12.4], ["jadi", 12.96], ["zarah", 13.22]],
+  [15.20, ["yang", 13.64], ["sangat", 13.92], ["kecil.", 14.4]],
+  [17.73, ["Zarah", 15.26], ["air", 15.64], ["bergerak", 15.82], ["dan", 16.48], ["langgar", 16.72], ["gula,", 17.18]],
+  [19.43, ["sampai", 17.78], ["gula", 18.2], ["terpisah", 18.56], ["dan", 19.28]],
+  [21.80, ["bercampur", 19.48], ["sekata", 20.1], ["dalam", 20.68], ["air.", 20.98]],
+  [22.96, ["Itulah", 21.86], ["melarut!", 22.16]],
+  [24.38, ["Dalam", 23.02], ["air", 23.34], ["panas,", 23.54]],
+  [26.60, ["zarah", 24.44], ["air", 24.72], ["bergerak", 24.94], ["lebih", 25.44], ["laju,", 25.92]],
+  [28.51, ["jadi", 26.66], ["gula", 27.08], ["larut", 27.44], ["lebih", 27.76], ["cepat!", 28.06]],
+  [29.72, ["Tahu", 28.56], ["tak?", 29.12]],
+  [31.86, ["Kalau", 29.78], ["air", 30.04], ["tu", 30.36], ["dibiarkan", 30.58], ["kering,", 31.02]],
+  [34.44, ["kristal", 31.92], ["gula", 32.26], ["akan", 32.6], ["muncul", 32.94], ["semula!", 33.34]],
+  [35.26, ["Waaah,", 34.5]],
+  [37.18, ["rupanya", 35.32], ["gula", 35.78], ["masih", 36.12], ["ada,", 36.42]],
+  [39.46, ["cuma", 37.24], ["terlalu", 37.5], ["kecil", 37.9], ["untuk", 38.34], ["dilihat!", 38.6]],
+  [41.90, ["Jangan", 39.52], ["minum", 39.8], ["air", 40.14], ["manis", 40.3], ["banyak", 40.66], ["sangat,", 40.92], ["ya.", 41.38]],
+  [44.01, ["Apa", 41.96], ["lagi", 42.16], ["kita", 42.42], ["nak", 42.64], ["belajar", 42.82], ["lepas", 43.12], ["ni?", 43.48]],
+];
+
+export const KEYWORDS = {
+  'gula': '#ff7ab8',
+  'Gula': '#ff7ab8',
+  'gula,': '#ff7ab8',
+  'air': '#6fd0ff',
+  'air?': '#6fd0ff',
+  'air.': '#6fd0ff',
+  'zarah': '#ffcf33',
+  'Zarah': '#ffcf33',
+  'melarut!': '#5fe08a',
+  'larut': '#5fe08a',
+  'panas,': '#ff6b6b',
+  'kristal': '#9a7cff',
+  'hilang!': '#ff8a3d',
+  'hilang.': '#ff8a3d',
+  papa: '#6cc6ff',
+};
