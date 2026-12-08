@@ -659,7 +659,7 @@ createEpisode({
         camMove(t, 295.86, 302.76, [4.5, 3.2, 10.5], [0, 2.4, -2], [3.2, 2.9, 8.0], [0.2, 2.5, -1.8], 42);
         flashIn(t, 295.86);
         bubbleAt('waah', 'WAAAH!', 1400, 280, t, 295.9, 297.2, 150, BUB.orange, 5);
-        [['r1', '1 · LOTS OF RAIN', 298.46, 420, COL.BLUE], ['r2', '2 · THE GROUND GETS FULL', 299.92, W / 2, COL.BROWN], ['r3', '3 · THE RIVER OVERFLOWS', 301.3, 1500, COL.ORANGE]].forEach(([id, text, a, x, c]) => K.tagAt(id, text, x, 140, t, a, 302.74, c));
+        [['r1', '1 · LOTS OF RAIN', 298.46, 110, COL.BLUE], ['r2', '2 · THE GROUND GETS FULL', 299.92, 210, COL.BROWN], ['r3', '3 · THE RIVER OVERFLOWS', 301.3, 310, COL.ORANGE]].forEach(([id, text, a, y, c]) => K.tagAt(id, text, 430, y, t, a, 302.74, c));
         return kp;
       }],
       // "Little questions... big discoveries!"

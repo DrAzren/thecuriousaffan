@@ -176,7 +176,7 @@ export function createEpisode({ fps = 30, duration, outro: OUTRO, captions, keyw
     const k = easeOut(inv(OUTRO, OUTRO + 0.7, t));
     outroW.aff.root.position.set(0, 0, 0);
     outroW.aff.pose({ ...POSES.thinkR, smile: 1, blink: blinkAt(t, 9), headRoll: -0.08, lookX: 0.25, lookY: 0.15, headYaw: 0.08 });
-    if (LANDSCAPE) K.lookCam(V(-1.15, 2.45, lerp(8.2, 6.4, k)), V(-1.15, 2.1, 0), 34);
+    if (LANDSCAPE) K.lookCam(V(1.15, 2.45, lerp(8.2, 6.4, k)), V(1.15, 2.1, 0), 34);
     else K.lookCam(V(0, 2.6, lerp(7.5, 5.4, k)), V(0, 2.3, 0), 40);
     const hc = K.scr(V(0, 2.95, 0));
     ov.flash(1 - inv(OUTRO, OUTRO + 0.35, t));
