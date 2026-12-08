@@ -11,7 +11,7 @@
 // topTag, qmarks, hearts, measure, outro (the Episode 005 outro world) and the
 // easing helpers from core.js.
 import * as THREE from 'three';
-import { makeRenderer, loadEnvelope, toScreen, clamp, lerp, inv, easeOut, easeIn, easeInOut, backOut, keys, rng, W, H } from './core.js';
+import { makeRenderer, loadEnvelope, toScreen, clamp, lerp, inv, easeOut, easeIn, easeInOut, backOut, keys, rng, W, H, LANDSCAPE } from './core.js';
 import { POSES, blinkAt } from './affan.js';
 import { Overlay, pop, ICONS, drawLogo } from './overlay.js';
 import { buildOutro } from '../episodes/005-bulan-ikut-kereta/worlds.js';
@@ -38,7 +38,7 @@ export function createEpisode({ fps = 30, duration, outro: OUTRO, captions, keyw
   const V = (x, y, z) => new THREE.Vector3(x, y, z);
   const mix3 = (a, b, k) => a.map((v, i) => lerp(v, b[i], k));
   const K = {
-    THREE, cam, ov, W, H, V, mix3, POSES, blinkAt, ICONS, pop, clamp, lerp, inv, easeOut, easeIn, easeInOut, backOut, keys, rng,
+    THREE, cam, ov, W, H, LANDSCAPE, V, mix3, POSES, blinkAt, ICONS, pop, clamp, lerp, inv, easeOut, easeIn, easeInOut, backOut, keys, rng,
     talk: (t) => clamp(envRef.env.at(t) * 1.2),
     scr: (p) => toScreen(p, cam),
     sm: (a, b, t) => easeInOut(inv(a, b, t)),
@@ -57,13 +57,15 @@ export function createEpisode({ fps = 30, duration, outro: OUTRO, captions, keyw
   K.pinTag = (id, text, p, t, a, b, style, dy = -90) => {
     const q = pop(t, a, b);
     if (q.o <= 0 || !p.visible) return;
-    ov.tag(id, text, { x: clamp(p.x, 300, 780), y: clamp(p.y + dy, 300, 1380), o: q.o, s: q.s }, style);
+    const x = LANDSCAPE ? clamp(p.x, 280, W - 280) : clamp(p.x, 300, 780);
+    const y = LANDSCAPE ? clamp(p.y + dy, 130, 820) : clamp(p.y + dy, 300, 1380);
+    ov.tag(id, text, { x, y, o: q.o, s: q.s }, style);
   };
   K.bubble = (id, text, t, a, b, y = 430, size = 120, style = {}, r = -2) => {
     const q = pop(t, a, b, { from: 2 });
     if (q.o > 0) ov.bubble(id, text, { x: W / 2, y, o: q.o, s: q.s, r }, { size, ...style });
   };
-  K.topTag = (id, text, t, a, b, bg, y = 330) => {
+  K.topTag = (id, text, t, a, b, bg, y = LANDSCAPE ? 120 : 330) => {
     const q = pop(t, a, b);
     if (q.o > 0) ov.tag(id, text, { x: W / 2, y, o: q.o, s: q.s }, { bg, small: true });
   };
@@ -162,7 +164,7 @@ export function createEpisode({ fps = 30, duration, outro: OUTRO, captions, keyw
   K.flash = (k, c) => ov.flash(k, c);
   K.epTag = (t, n) => {
     const q = pop(t, 0.4, 2.15);
-    ov.tag('ep', 'EPISOD ' + n, { x: W / 2, y: 268, o: q.o, s: q.s }, { bg: '#2f7bff', small: true });
+    ov.tag('ep', (LANDSCAPE ? 'EPISODE ' : 'EPISOD ') + n, { x: W / 2, y: LANDSCAPE ? 80 : 268, o: q.o, s: q.s }, { bg: '#2f7bff', small: true });
   };
   K.papa = (t, a, b, x = 800, y = 470) => {
     const pp = pop(t, a, b, { from: 2 });
@@ -174,7 +176,8 @@ export function createEpisode({ fps = 30, duration, outro: OUTRO, captions, keyw
     const k = easeOut(inv(OUTRO, OUTRO + 0.7, t));
     outroW.aff.root.position.set(0, 0, 0);
     outroW.aff.pose({ ...POSES.thinkR, smile: 1, blink: blinkAt(t, 9), headRoll: -0.08, lookX: 0.25, lookY: 0.15, headYaw: 0.08 });
-    K.lookCam(V(0, 2.6, lerp(7.5, 5.4, k)), V(0, 2.3, 0), 40);
+    if (LANDSCAPE) K.lookCam(V(-1.15, 2.45, lerp(8.2, 6.4, k)), V(-1.15, 2.1, 0), 34);
+    else K.lookCam(V(0, 2.6, lerp(7.5, 5.4, k)), V(0, 2.3, 0), 40);
     const hc = K.scr(V(0, 2.95, 0));
     ov.flash(1 - inv(OUTRO, OUTRO + 0.35, t));
     const g = ov.g;
@@ -186,15 +189,16 @@ export function createEpisode({ fps = 30, duration, outro: OUTRO, captions, keyw
     g.shadowBlur = 40;
     g.lineWidth = 14;
     g.beginPath();
-    g.arc(W / 2, hc.y, 420 * (0.85 + 0.15 * easeOut(ra)), 0, Math.PI * 2);
+    g.arc(hc.x, hc.y, (LANDSCAPE ? 330 : 420) * (0.85 + 0.15 * easeOut(ra)), 0, Math.PI * 2);
     g.stroke();
     g.restore();
-    ov.sparkles(t, { n: 30, seed: 41, y: 260, h: 1150, a: ra });
-    const ic = pop(t, OUTRO + 0.6, 99);
-    ov.html('oBulb', ICONS.bulb(), { x: 175, y: 470 + Math.sin(t * 2) * 8, o: ic.o, s: ic.s * 0.55, r: -10 });
-    ov.html('oQ1', ICONS.qmark('#ffcf33'), { x: 880, y: 420 + Math.sin(t * 2 + 1) * 8, o: ic.o, s: ic.s * 0.9, r: 12 });
-    ov.html('oQ2', ICONS.qmark('#2f6fff'), { x: 220, y: 720 + Math.sin(t * 2 + 2) * 8, o: ic.o, s: ic.s * 0.6, r: -12 });
-    drawLogo(ov, { k: [pop(t, OUTRO + 0.3, 99), pop(t, OUTRO + 0.5, 99), pop(t, OUTRO + 0.7, 99)], star: pop(t, OUTRO + 0.9, 99) });
+    ov.sparkles(t, LANDSCAPE ? { n: 34, seed: 41, y: 60, h: 960, a: ra } : { n: 30, seed: 41, y: 260, h: 1150, a: ra });
+    const ic = pop(t, OUTRO + 0.6, Infinity);
+    const [bx, by, q1x, q1y, q2x, q2y] = LANDSCAPE ? [hc.x - 420, hc.y - 120, hc.x + 360, hc.y - 230, hc.x - 380, hc.y + 230] : [175, 470, 880, 420, 220, 720];
+    ov.html('oBulb', ICONS.bulb(), { x: bx, y: by + Math.sin(t * 2) * 8, o: ic.o, s: ic.s * 0.55, r: -10 });
+    ov.html('oQ1', ICONS.qmark('#ffcf33'), { x: q1x, y: q1y + Math.sin(t * 2 + 1) * 8, o: ic.o, s: ic.s * 0.9, r: 12 });
+    ov.html('oQ2', ICONS.qmark('#2f6fff'), { x: q2x, y: q2y + Math.sin(t * 2 + 2) * 8, o: ic.o, s: ic.s * 0.6, r: -12 });
+    drawLogo(ov, { ...(LANDSCAPE ? { cx: 1340, y: 470, scale: 0.9 } : {}), k: [pop(t, OUTRO + 0.3, Infinity), pop(t, OUTRO + 0.5, Infinity), pop(t, OUTRO + 0.7, Infinity)], star: pop(t, OUTRO + 0.9, Infinity) });
     return outroW;
   }];
   const SHOTS = [...shots(K), outroShot];
@@ -223,12 +227,22 @@ export function createEpisode({ fps = 30, duration, outro: OUTRO, captions, keyw
     const r = thumbnail(K);
     render(r.world);
     ov.vignette(0.3);
-    const y = r.y ?? 300;
-    ov.tag('thBadge', r.badge, { x: W / 2, y }, { bg: '#2f7bff', small: true });
-    ov.bubble('thTitle', r.title, { x: W / 2, y: y + 140, r: -3 }, { size: r.size1 ?? 110 });
-    ov.bubble('thTitle2', r.title2, { x: W / 2, y: y + 285, r: 2 }, { size: r.size2 ?? 130, ...(r.style2 || {}) });
-    if (r.after) r.after(K);
-    drawLogo(ov, { y: r.logoY ?? 1440, scale: 0.55 });
+    if (LANDSCAPE) {
+      // 16:9: big title stacked on the left, the picture on the right
+      const x = r.x ?? 560, y = r.y ?? 150;
+      if (r.badge) ov.tag('thBadge', r.badge, { x, y }, { bg: '#2f7bff', small: true });
+      ov.bubble('thTitle', r.title, { x, y: y + (r.dy1 ?? 190), r: -3 }, { size: r.size1 ?? 150, width: 1100 });
+      ov.bubble('thTitle2', r.title2, { x, y: y + (r.dy2 ?? 430), r: 2 }, { size: r.size2 ?? 170, width: 1100, ...(r.style2 || {}) });
+      if (r.after) r.after(K);
+      if (r.logo !== false) drawLogo(ov, { cx: r.logoX ?? x, y: r.logoY ?? 960, scale: 0.42 });
+    } else {
+      const y = r.y ?? 300;
+      ov.tag('thBadge', r.badge, { x: W / 2, y }, { bg: '#2f7bff', small: true });
+      ov.bubble('thTitle', r.title, { x: W / 2, y: y + 140, r: -3 }, { size: r.size1 ?? 110 });
+      ov.bubble('thTitle2', r.title2, { x: W / 2, y: y + 285, r: 2 }, { size: r.size2 ?? 130, ...(r.style2 || {}) });
+      if (r.after) r.after(K);
+      drawLogo(ov, { y: r.logoY ?? 1440, scale: 0.55 });
+    }
     ov.end();
   }
   window.EP = {

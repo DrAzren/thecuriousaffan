@@ -1,9 +1,11 @@
 // 2D motion-graphics layer drawn over the 3D canvas: synced captions, bubble
 // titles, DEKAT/JAUH labels, arrows, icons and a canvas for sparkles/flashes.
 // Everything is set per frame from t, so it renders deterministically.
-import { clamp, backOut, easeOut, inv, rng, W, H } from './core.js';
+import { clamp, backOut, easeOut, inv, rng, W, H, LANDSCAPE } from './core.js';
 
-export const SAFE = { top: 250, bottom: 1560, left: 70, right: 930 }; // keeps clear of TikTok/Reels/Shorts UI
+export const SAFE = LANDSCAPE ? { top: 70, bottom: 1010, left: 90, right: 1830 } : { top: 250, bottom: 1560, left: 70, right: 930 }; // keeps clear of TikTok/Reels/Shorts UI
+// caption pill: centred near the bottom of the frame
+const CAP = LANDSCAPE ? { top: 900, width: 1560, size: 58 } : { top: 1430, width: 900, size: 64 };
 
 const css = `
 @font-face { font-family: 'Baloo 2'; font-weight: 800; src: url(/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2) format('woff2'); }
@@ -15,10 +17,10 @@ html, body { margin: 0; width: ${W}px; height: ${H}px; overflow: hidden; backgro
 #stage canvas { position: absolute; left: 0; top: 0; width: ${W}px; height: ${H}px; }
 #ui { position: absolute; inset: 0; pointer-events: none; font-family: 'Fredoka', sans-serif; }
 .o { position: absolute; left: 0; top: 0; will-change: transform, opacity; transform-origin: 50% 50%; }
-.cap { left: ${W / 2}px; top: 1430px; width: 900px; margin-left: -450px; text-align: center; }
+.cap { left: ${W / 2}px; top: ${CAP.top}px; width: ${CAP.width}px; margin-left: -${CAP.width / 2}px; text-align: center; }
 .cap .pill { display: inline-block; padding: 14px 34px 18px; border-radius: 40px; background: rgba(14, 20, 58, 0.78);
   box-shadow: 0 10px 30px rgba(0,0,0,0.35), inset 0 0 0 4px rgba(255,255,255,0.12); }
-.cap .w { display: inline-block; font-weight: 700; font-size: 64px; line-height: 1.15; color: #fff; margin: 0 9px;
+.cap .w { display: inline-block; font-weight: 700; font-size: ${CAP.size}px; line-height: 1.15; color: #fff; margin: 0 9px;
   text-shadow: 0 4px 0 rgba(10,14,40,0.6); transform-origin: 50% 70%; }
 .tag { padding: 10px 26px 14px; border-radius: 999px; font-family: 'Baloo 2'; font-weight: 800; font-size: 54px; color: #fff; line-height: 1;
   letter-spacing: 2px; white-space: nowrap; box-shadow: 0 8px 0 rgba(0,0,0,0.22), 0 0 0 6px #fff; }

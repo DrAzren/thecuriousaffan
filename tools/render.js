@@ -63,6 +63,9 @@ function serve() {
   page.on('pageerror', (e) => console.error('[page error]', e.message));
   const url = `http://127.0.0.1:${port}/${ep.replace(/\/$/, '')}/index.html`;
   await page.goto(url);
+  // 16:9 episodes set window.TCA_FRAME = [1920, 1080]; size the viewport to match
+  const frame = await page.evaluate(() => window.TCA_FRAME || null);
+  if (frame) await page.setViewportSize({ width: frame[0], height: frame[1] });
   await page.waitForFunction(() => window.EP && window.EP.ready);
   await page.evaluate(() => window.EP.ready);
   await page.evaluate(() => document.fonts.ready);

@@ -2,8 +2,13 @@
 // easing, seeded randomness, narration envelope and screen projection.
 import * as THREE from 'three';
 
-export const W = 1080;
-export const H = 1920;
+// Frame size. Shorts are 1080x1920 (9:16). A page can ask for another frame
+// (the 16:9 YouTube episodes use 1920x1080) by setting
+// window.TCA_FRAME = [w, h] in a classic <script> before the episode module.
+const FRAME = (typeof window !== 'undefined' && window.TCA_FRAME) || [1080, 1920];
+export const W = FRAME[0];
+export const H = FRAME[1];
+export const LANDSCAPE = W > H;
 
 export const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 export const lerp = (a, b, k) => a + (b - a) * k;
@@ -74,7 +79,7 @@ export async function loadEnvelope(url, fps) {
 }
 
 const _v = new THREE.Vector3();
-// World position -> CSS pixel position in the 1080x1920 frame (viewport-relative).
+// World position -> CSS pixel position in the W x H frame (viewport-relative).
 export function toScreen(pos, camera, vp = { x: 0, y: 0, w: W, h: H }) {
   _v.copy(pos).project(camera);
   return {

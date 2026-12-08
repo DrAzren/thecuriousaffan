@@ -15,7 +15,9 @@ const ROOT = path.resolve(__dirname, '..');
 function description(epDir) {
   const meta = JSON.parse(fs.readFileSync(path.join(epDir, 'meta.json'), 'utf8'));
   const series = JSON.parse(fs.readFileSync(path.join(ROOT, 'series.json'), 'utf8'));
-  const tags = [...new Set([...series.hashtags.slice(0, 1), ...meta.hashtags, ...series.hashtags.slice(1)])];
+  // an episode can bring its own series hashtags (e.g. the English YouTube long-form episodes)
+  const sh = meta.seriesHashtags || series.hashtags;
+  const tags = [...new Set([...sh.slice(0, 1), ...meta.hashtags, ...sh.slice(1)])];
   const lines = [meta.title, meta.teaser, ''];
   if (series.tagline) lines.push(series.tagline, '');
   lines.push(tags.join(' '));
