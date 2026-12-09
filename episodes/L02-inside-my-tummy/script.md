@@ -1,6 +1,6 @@
 # L02 — What Happens to the Food You Eat? (YouTube 16:9, English)
 
-Status: DRAFT script — narration not recorded yet.
+Status: narration recorded (one take, 5:10); 3D film produced.
 Narration: ElevenLabs, voice "Affan Clone", model `eleven_v4`, one take (target about 5:10).
 Format: 1920×1080. Sets: Atuk's kampung kitchen (breakfast table), studio, inside the mouth, food pipe slide, stomach cave, small intestine tunnel, large intestine, body map, kitchen experiment table.
 YouTube title: WHAT HAPPENS TO THE FOOD YOU EAT? | THE CURIOUS AFFAN
