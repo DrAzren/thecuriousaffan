@@ -1,6 +1,6 @@
 # L03 — What Makes Thunder and Lightning? (YouTube 16:9, English)
 
-Status: narration recorded (one take, 5:05); video not produced yet.
+Status: narration recorded (one take, 5:05); 3D film produced.
 Narration: ElevenLabs, voice "Affan Clone", model `eleven_v4`, one take (target about 5:10).
 Format: 1920×1080. Sets: Atuk's kampung veranda under storm clouds, studio, inside the thundercloud (rising air, ice crystals and soft hailstones), cloud "battery" diagram, lightning bolt over the kampung, flash-and-boom race diagram, window counting scene, kitchen experiment table, safety scenes (house, car, tree, open field, swimming pool).
 YouTube title: WHAT MAKES THUNDER AND LIGHTNING? | THE CURIOUS AFFAN
