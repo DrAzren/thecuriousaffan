@@ -60,10 +60,9 @@ export function makeAtuk() {
   const velvet = std(ATUK.songkok, 0.9, { emissive: 0x0a0a12, emissiveIntensity: 0.3 });
   add(head, new THREE.CylinderGeometry(0.8, 0.84, 0.52, 40), velvet, [0, 0.68, -0.02], [-0.06, 0, 0], [1, 1, 0.97]);
   add(head, new THREE.CylinderGeometry(0.845, 0.845, 0.05, 40, 1, true), std(0x34343e, 0.7), [0, 0.45, -0.02], [-0.06, 0, 0], [1, 1, 0.97]);
-  // white moustache and a short white beard line on the chin
+  // white moustache
   const tash = std(ATUK.tash, 0.8, { emissive: 0x303030, emissiveIntensity: 0.3 });
   for (const s of [-1, 1]) add(head, new THREE.SphereGeometry(1, 20, 14), tash, [0.13 * s, -0.28, 0.79], [0, 0.25 * s, -0.32 * s], [0.17, 0.065, 0.08]);
-  add(head, new THREE.SphereGeometry(1, 20, 14), tash, [0, -0.62, 0.6], [0.5, 0, 0], [0.2, 0.09, 0.1]);
   // smile lines (soft wrinkles) at the eye corners and on the forehead
   const lineM = std(0xc07a58, 0.7);
   for (const s of [-1, 1]) for (const d of [-0.05, 0.05]) add(head, new THREE.CapsuleGeometry(0.012, 0.07, 3, 6), lineM, [0.53 * s, -0.04 + d, 0.6], [0, 0.6 * s, 0.5 * s + d * 6 * s], [1, 1, 1], false);
@@ -103,6 +102,7 @@ export const ATUK_SCALE = 0.92;
 export const A_ATUK = A_PK.clone().add(V(-1.15, 0, -0.35));
 export function buildPark118() {
   const w = park();
+  w.bush.position.set(A_PK.x - 2.9, 0, A_PK.z - 1.3);
   const atuk = makeAtuk();
   atuk.root.scale.setScalar(ATUK_SCALE);
   atuk.root.position.copy(A_ATUK);
@@ -303,7 +303,8 @@ export function buildRuler() {
   const tip = add(scene, new THREE.SphereGeometry(0.07, 10, 8), hairM, [0, 0.5, 0.05]);
   // desk calendar
   const cal = new THREE.Group();
-  cal.position.set(-1.7, 0, 0.6);
+  cal.position.set(-1.3, 0, 0.7);
+  cal.scale.setScalar(0.85);
   cal.rotation.y = 0.35;
   scene.add(cal);
   add(cal, new RoundedBoxGeometry(1.5, 1.5, 0.12, 2, 0.04), std(0x2f9bff, 0.5), [0, 0.8, -0.1], [-0.15, 0, 0]);
@@ -327,7 +328,8 @@ export function buildRuler() {
     p.position.set(0, 1.5, -0.02 + i * 0.02);
     p.rotation.x = -0.15;
     cal.add(p);
-    add(p, new THREE.PlaneGeometry(1.3, 1.3), new THREE.MeshStandardMaterial({ map: pageTex(n, col), roughness: 0.8, side: THREE.DoubleSide }), [0, -0.68, 0], [0, 0, 0], [1, 1, 1], false);
+    add(p, new THREE.PlaneGeometry(1.3, 1.3), new THREE.MeshStandardMaterial({ map: pageTex(n, col), roughness: 0.8 }), [0, -0.68, 0], [0, 0, 0], [1, 1, 1], false);
+    add(p, new THREE.PlaneGeometry(1.3, 1.3), std(0xf4f4f4, 0.8), [0, -0.68, -0.005], [0, Math.PI, 0], [1, 1, 1], false);
     return p;
   });
   for (const x of [-0.4, 0, 0.4]) add(cal, new THREE.TorusGeometry(0.06, 0.02, 6, 12), std(0xc0c4cc, 0.3, { metalness: 0.6 }), [x, 1.52, 0.0], [0, Math.PI / 2, 0]);
@@ -338,6 +340,7 @@ export function buildRuler() {
     tip.position.y = 0.5 + L;
     hair.rotation.z = 0.02 * Math.sin(t * 1.3);
     pages[1].rotation.x = -0.15 - Math.PI * 0.92 * flip;
+    pages[1].visible = flip < 0.5;
   };
   set(0);
   return { ...st, set, tipAt: (h) => V(0, 0.5 + h * CM, 0.05) };

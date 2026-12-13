@@ -1,0 +1,46 @@
+// Caption chunks for Episode 132, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.20, ["Affan", 0.00], ["selalu", 0.56], ["tanya", 1.18], ["papa.", 1.46]],
+  [3.36, ["Papa!", 2.26]],
+  [5.88, ["Wau", 3.42], ["Affan", 3.90], ["terbang", 4.38], ["tinggi!", 4.70]],
+  [7.56, ["Kenapa", 5.94], ["angin", 6.42], ["bertiup?", 6.70]],
+  [9.58, ["Jom", 7.62], ["ikut", 7.90], ["Affan", 8.10], ["cari", 8.36], ["jawapan!", 8.60]],
+  [11.58, ["Matahari", 9.64], ["memanaskan", 10.24], ["tanah,", 10.94]],
+  [14.00, ["dan", 11.64], ["tanah", 11.92], ["memanaskan", 12.42], ["udara.", 13.10]],
+  [15.66, ["Udara", 14.06], ["panas", 14.42], ["jadi", 14.86], ["ringan,", 15.14]],
+  [17.50, ["dan", 15.72], ["naik", 16.04], ["ke", 16.52], ["atas!", 16.72]],
+  [19.64, ["Udara", 17.56], ["sejuk", 17.92], ["pula", 18.36], ["bergerak", 18.72], ["masuk,", 19.16]],
+  [21.38, ["mengambil", 19.70], ["tempatnya.", 20.30]],
+  [23.60, ["Gerakan", 21.44], ["udara", 21.84], ["itulah", 22.26], ["angin!", 22.82]],
+  [24.62, ["Tahu", 23.66], ["tak?", 24.02]],
+  [26.46, ["Waktu", 24.68], ["siang", 25.02], ["di", 25.38], ["pantai,", 25.56]],
+  [27.46, ["angin", 26.52], ["bertiup", 26.72], ["dari", 27.22]],
+  [28.78, ["laut", 27.52], ["ke", 27.84], ["darat!", 28.12]],
+  [29.88, ["Waaah,", 28.84]],
+  [31.32, ["rupanya", 29.94], ["angin", 30.54], ["ialah", 31.06]],
+  [33.16, ["udara", 31.38], ["yang", 31.82], ["bergerak!", 31.98]],
+  [33.86, ["Main", 33.22], ["wau", 33.40], ["di", 33.70]],
+  [35.60, ["padang", 33.92], ["yang", 34.28], ["lapang,", 34.46], ["ya.", 34.92]],
+  [36.48, ["Apa", 35.66], ["lagi", 35.82], ["kita", 36.12], ["nak", 36.36]],
+  [37.76, ["belajar", 36.54], ["lepas", 36.88], ["ni?", 37.30]],
+];
+
+export const KEYWORDS = {
+  angin: '#6fd0ff',
+  wau: '#ffcf33',
+  matahari: '#ffcf33',
+  tanah: '#ff8a3d',
+  panas: '#ff8a3d',
+  ringan: '#ff8a3d',
+  naik: '#ff8a3d',
+  sejuk: '#6fd0ff',
+  udara: '#9a7cff',
+  bergerak: '#6fd0ff',
+  laut: '#6fd0ff',
+  darat: '#5fe08a',
+  pantai: '#ffcf33',
+  lapang: '#5fe08a',
+  papa: '#6cc6ff',
+};

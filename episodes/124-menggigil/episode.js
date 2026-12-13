@@ -23,9 +23,9 @@ const HUG = {
 function frost(K, k) {
   if (k <= 0.01) return;
   const g = K.ov.g;
-  const gr = g.createRadialGradient(K.W / 2, K.H / 2, K.H * 0.28, K.W / 2, K.H / 2, K.H * 0.62);
+  const gr = g.createRadialGradient(K.W / 2, K.H / 2, K.H * 0.2, K.W / 2, K.H / 2, K.H * 0.55);
   gr.addColorStop(0, 'rgba(160,215,255,0)');
-  gr.addColorStop(1, `rgba(150,210,255,${0.6 * k})`);
+  gr.addColorStop(1, `rgba(140,205,255,${0.8 * k})`);
   g.save();
   g.fillStyle = gr;
   g.fillRect(0, 0, K.W, K.H);
@@ -96,7 +96,7 @@ createEpisode({
       return w;
     };
     // body camera: whole figure
-    const bodyCam = (t, a, b) => camMove(t, a, b, [0.3, 3.4, 12.4], [0, 2.9, 0], [0.2, 3.6, 10.8], [0, 3.0, 0], 50);
+    const bodyCam = (t, a, b) => camMove(t, a, b, [0.3, 3.7, 11.0], [0, 3.15, 0], [0.2, 3.8, 9.9], [0, 3.25, 0], 50);
     return [
       ...intro.slice(0, 2).map(asShot),
       // hook — "Lepas mandi, badan Affan terketar-ketar!"
@@ -108,7 +108,7 @@ createEpisode({
         shiver(t, sh);
         const h = kit.head();
         const k = easeInOut(inv(T.hook[0], T.q[0], t));
-        lookCam(h.clone().add(V(0.25, 0.0 - 0.2 * k, 5.0 - 1.0 * k)), h.clone().add(V(0, -0.9, 0)), 48);
+        lookCam(h.clone().add(V(0.25, 0.0 - 0.2 * k, 6.0 - 0.8 * k)), h.clone().add(V(0, -1.0, 0)), 48);
         K.flash(1 - inv(T.hook[0] - 0.04, T.hook[0] + 0.2, t));
         frost(K, 0.45 + 0.4 * inv(T.terketar - 0.4, T.terketar, t));
         K.topTag('mandi', 'LEPAS MANDI 🛁', t, T.hook[0] + 0.1, T.terketar - 0.06, COL.BLUE);
@@ -129,7 +129,7 @@ createEpisode({
         bodyCam(t, T.s1[0], T.s2[0]);
         K.flash(1 - inv(T.s1[0] - 0.04, T.s1[0] + 0.22, t));
         K.topTag('sejuk', 'BADAN SEJUK ❄️', t, T.s1[0] + 0.1, T.mesej - 0.06, COL.BLUE);
-        K.pinTag('otak', 'OTAK 🧠', scr(bd.brain().add(V(0, 1.0, 0))), t, T.otak - 0.1, T.s2[0] - 0.06, { bg: COL.PINK }, -30);
+        K.pinTag('otak', 'OTAK 🧠', scr(bd.brain().add(V(1.75, 0.35, 0))), t, T.otak - 0.1, T.s2[0] - 0.06, { bg: COL.PINK }, 0);
         K.topTag('mesej', 'OTAK ➜ OTOT ⚡', t, T.mesej, T.s2[0] - 0.06, COL.ORANGE);
         K.pinTag('otot', 'OTOT 💪', scr(bd.arm().add(V(-0.9, -0.3, 0))), t, T.otot - 0.1, T.s2[0] - 0.06, { bg: COL.RED }, 60);
         return bd;
@@ -143,21 +143,22 @@ createEpisode({
         const fast = t >= T.laju - 0.1;
         mu.set(t, { c, msg: 1, shake: fast ? 1 : 0 });
         const k = easeInOut(inv(T.s2[0], T.s3[0], t));
-        lookCam(V(0.2, 0.6, 9.6 - 1.0 * k), V(0, 0.5, 0), 50);
+        lookCam(V(0.2, 0.7, 10.6 - 0.8 * k), V(0, 0.35, 0), 50);
         K.flash(1 - inv(T.s2[0] - 0.04, T.s2[0] + 0.22, t));
         const top = scr(mu.top());
-        const L = scr(mu.arm.localToWorld(V(-2.0, 0.25, 0.1))), Rr = scr(mu.arm.localToWorld(V(2.0, 0.25, 0.1)));
+        const L = scr(mu.arm.localToWorld(V(-1.45, 0.25, 0.1))), Rr = scr(mu.arm.localToWorld(V(1.45, 0.25, 0.1)));
         const mid = { x: (L.x + Rr.x) / 2, y: (L.y + Rr.y) / 2 };
+        const dl = Math.hypot(Rr.x - L.x, Rr.y - L.y), dx = (Rr.x - L.x) / dl, dy = (Rr.y - L.y) / dl;
+        const at = (p, d) => ({ x: p.x + dx * d, y: p.y + dy * d });
         if (!fast) {
           const kec = t < T.kendur - 0.05;
           const a = kec ? easeOut(inv(T.kecut - 0.1, T.kecut + 0.3, t)) : easeOut(inv(T.kendur - 0.05, T.kendur + 0.25, t));
-          const off = 150;
           if (kec) {
-            K.arrow({ x: L.x - off, y: L.y + 120 }, { x: L.x + 40, y: L.y + 100 }, a, COL.ORANGE);
-            K.arrow({ x: Rr.x + off, y: Rr.y + 120 }, { x: Rr.x - 40, y: Rr.y + 100 }, a, COL.ORANGE);
+            K.arrow(at(L, -250), at(L, -30), a, COL.ORANGE);
+            K.arrow(at(Rr, 250), at(Rr, 30), a, COL.ORANGE);
           } else {
-            K.arrow({ x: mid.x - 120, y: mid.y + 260 }, { x: mid.x - 330, y: mid.y + 300 }, a, COL.TEAL);
-            K.arrow({ x: mid.x + 120, y: mid.y + 220 }, { x: mid.x + 330, y: mid.y + 180 }, a, COL.TEAL);
+            K.arrow(at(L, -10), at(L, -230), a, COL.TEAL);
+            K.arrow(at(Rr, 10), at(Rr, 230), a, COL.TEAL);
           }
         }
         shakeLines(K, { x: mid.x, y: mid.y + 20 }, fast ? 1 : 0, t, 330, 160);
@@ -181,7 +182,7 @@ createEpisode({
           thermo: 1,
           temp: 0.08 + 0.84 * easeInOut(inv(T.haba - 0.4, T.s3[1], t)),
         });
-        camMove(t, T.s3[0], T.tahu[0], [1.1, 3.4, 12.2], [0.6, 2.9, 0], [1.0, 3.4, 11.4], [0.6, 2.9, 0], 50);
+        camMove(t, T.s3[0], T.tahu[0], [1.1, 3.6, 12.0], [0.75, 3.05, 0], [1.0, 3.6, 11.2], [0.75, 3.05, 0], 50);
         K.flash(1 - inv(T.s3[0] - 0.04, T.s3[0] + 0.22, t));
         K.topTag('gerak', 'GERAKAN LAJU 💨', t, T.s3[0] + 0.1, T.haba - 0.06, COL.PURPLE);
         K.topTag('haba', 'HASILKAN HABA 🔥', t, T.haba, T.panaskan - 0.06, COL.ORANGE);
@@ -195,14 +196,14 @@ createEpisode({
         const warmK = easeInOut(inv(T.perangkap - 0.2, T.udara + 0.3, t));
         sk.set(t, { up, warmK, cold: 1 });
         const k = easeInOut(inv(T.tahu[0], T.waah, t));
-        lookCam(V(0.3, 2.9 - 0.3 * k, 6.6 - 0.6 * k), V(0, 0.35, 0), 50);
+        lookCam(V(0.3, 2.6 - 0.2 * k, 5.6 - 0.4 * k), V(0, 0.55, 0), 50);
         K.flash(1 - inv(T.tahu[0] - 0.04, T.tahu[0] + 0.22, t));
         K.topTag('tahu', 'TAHU TAK?', t, T.tahu[0], T.bulu - 0.06, COL.ORANGE);
         K.topTag('bulu', 'BULU ROMA', t, T.bulu, T.berdiri - 0.06, COL.PURPLE);
         K.topTag('berdiri', 'BULU ROMA BERDIRI! ⬆️', t, T.berdiri, T.perangkap - 0.06, COL.PURPLE);
         K.topTag('perangkap', 'PERANGKAP UDARA PANAS 🔥', t, T.perangkap, T.waah - 0.06, COL.ORANGE);
-        K.pinTag('sejukA', 'UDARA SEJUK ❄️', scr(V(-0.6, 2.6, 0)), t, T.tahu[0] + 0.6, T.waah - 0.06, { bg: COL.BLUE }, 0);
-        K.pinTag('panasA', 'UDARA PANAS', scr(V(0.2, 0.3, 1.6)), t, T.udara, T.waah - 0.06, { bg: COL.ORANGE }, 110);
+        K.pinTag('sejukA', 'UDARA SEJUK ❄️', scr(V(-0.5, 2.0, 0)), t, T.tahu[0] + 0.6, T.waah - 0.06, { bg: COL.BLUE }, 0);
+        K.pinTag('panasA', 'UDARA PANAS', scr(V(0.2, 0.45, 1.2)), t, T.udara, T.waah - 0.06, { bg: COL.ORANGE }, 0);
         return sk;
       }],
       ...outroShots(K, o, {
@@ -218,10 +219,9 @@ createEpisode({
     room.set(1.2, { towelK: 1, wet: 1 });
     kit.set(1.2, { ...HUG, brow: -0.4, smile: 0.1, talk: 0.3 });
     const h = kit.head();
-    K.lookCam(h.clone().add(V(0.25, -0.3, 4.6)), h.clone().add(V(0, -1.05, 0)), 50);
+    K.lookCam(h.clone().add(V(0.3, -0.1, 7.0)), h.clone().add(V(0, -0.3, 0)), 50);
     return {
       world: room, badge: 'EPISOD 124', title: 'KENAPA KITA', title2: 'MENGGIGIL BILA SEJUK?', style2: COLD, size1: 100, size2: 84, y: 250,
-      after: (K2) => frost(K2, 0.7),
     };
   },
 });

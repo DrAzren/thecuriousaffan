@@ -35,18 +35,25 @@ createEpisode({
       setAtuk(t);
       kit.set(t, rest);
       if (hug > 0) {
+        // side hug: Affan at Atuk's left, his right arm round Atuk's waist, Atuk's hand on his shoulder
         const aff = pk.aff;
-        aff.root.position.copy(A).add(V(-0.42 * hug, 0, -0.08 * hug));
-        aff.pose({ yaw: -0.55 * hug + 0.2 * (1 - hug), blink: blinkAt(t, 1), smile: 1, brow: 0.4, headRoll: -0.15 * hug, headYaw: 0.35 * hug });
-        aff.root.updateMatrixWorld(true);
         const c = at.root.position;
-        const reachL = aff.toTorso(c.clone().add(V(0.3, 1.0, 0.5)));
-        const reachR = aff.toTorso(c.clone().add(V(0.25, 1.05, -0.35)));
-        aff.pose({ yaw: -0.55 * hug + 0.2 * (1 - hug), blink: blinkAt(t, 1), smile: 1, brow: 0.4, headRoll: -0.15 * hug, headYaw: 0.35 * hug, talk: rest.talk ?? K.talk(t), armL: { reach: reachL, pole: [1, -0.4, -0.4] }, armR: { reach: reachR, pole: [-1, -0.4, 0.2] } });
+        const P = { yaw: -0.35, blink: blinkAt(t, 1), smile: 1, brow: 0.4, headRoll: 0.2, headYaw: -0.1, lookX: -0.3, lookY: 0.3, talk: rest.talk ?? 0 };
+        aff.root.position.copy(c).add(V(0.78, 0, 0.3));
+        aff.pose(P);
         aff.root.updateMatrixWorld(true);
-        const back = at.toTorso(aff.root.position.clone().add(V(0.05, 1.15, -0.15)));
-        setAtuk(t, { yaw: 0.4 + 0.2 * hug, headRoll: 0.12 * hug, headPitch: 0.12 * hug, lookX: 0.4, armL: { reach: back, pole: [1, -0.6, -0.4] } });
+        const reachR = aff.toTorso(c.clone().add(V(0.28, 0.98, 0.05)));
+        aff.pose({ ...P, armR: { reach: reachR, pole: [-0.3, -0.6, 1] }, armL: { z: 0.15, el: -0.3 } });
+        aff.root.updateMatrixWorld(true);
+        setAtuk(t, { yaw: 0.25 });
+        const sh = at.toTorso(aff.root.position.clone().add(V(0.22, 1.12, 0.2)));
+        setAtuk(t, { yaw: 0.25, headRoll: -0.12, headPitch: 0.12, lookX: 0.4, lookY: -0.3, armL: { reach: sh, pole: [1, -0.5, -0.5] } });
       }
+    };
+    // a tag near a screen point, kept well inside the frame
+    const tagNear = (id, text, p, dy, t, a, b, bg) => {
+      if (!p.visible) return;
+      K.tagAt(id, text, Math.min(720, Math.max(360, p.x)), Math.min(1300, Math.max(300, p.y + dy)), t, a, b, bg);
     };
     const both = () => kit.head().add(pk.atukHead()).multiplyScalar(0.5);
     const o = {
@@ -68,10 +75,10 @@ createEpisode({
         const own = easeOut(inv(T.rambut2 - 0.2, T.rambut2 + 0.3, t));
         setBoth(t, { headYaw: -0.35 * (1 - own), headPitch: -0.2 * (1 - own), lookX: -0.7 * (1 - own), lookY: 0.4 * (1 - own), brow: 0.7, smile: 1, ...(own > 0.5 ? { armL: { reach: [0.4, 1.6, 0.45], pole: [1, -0.3, -0.4], point: 1 } } : { armR: { reach: [-0.6, 1.3, 0.55], pole: [-1, -0.5, -0.3], point: 1 } }) });
         const m = both();
-        camMove(t, T.hook[0], T.q[0], [m.x + 0.2, m.y + 0.0, m.z + 5.0], [m.x, m.y - 0.1, m.z], [m.x + 0.15, m.y + 0.0, m.z + 4.5], [m.x, m.y - 0.1, m.z], 46);
+        camMove(t, T.hook[0], T.q[0], [m.x + 0.2, m.y + 0.1, m.z + 6.2], [m.x, m.y + 0.05, m.z], [m.x + 0.15, m.y + 0.1, m.z + 5.6], [m.x, m.y + 0.05, m.z], 46);
         K.flash(1 - inv(T.hook[0] - 0.04, T.hook[0] + 0.2, t));
-        K.pinTag('atuk', 'RAMBUT ATUK PUTIH 👴', scr(pk.atukHead().add(V(0, 0.95, 0))), t, T.hook[0] + 0.1, T.q[0] - 0.06, { bg: COL.GREY }, -30);
-        K.pinTag('affan', 'RAMBUT AFFAN HITAM 👦', scr(kit.head().add(V(0, -0.9, 0))), t, T.rambut2, T.q[0] - 0.06, { bg: '#3a2a20' }, 60);
+        tagNear('atuk', 'RAMBUT ATUK PUTIH 👴', scr(pk.atukHead().add(V(0, 1.05, 0))), -40, t, T.hook[0] + 0.1, T.q[0] - 0.06, COL.GREY);
+        tagNear('affan', 'RAMBUT AFFAN HITAM 👦', scr(kit.head()), -250, t, T.rambut2, T.q[0] - 0.06, '#3a2a20');
         return pk;
       }],
       ...intro.slice(2).map(asShot),
@@ -127,20 +134,20 @@ createEpisode({
       [T.tahu[0] - 0.04, T.waah - 0.04, (t) => {
         const g = easeInOut(inv(T.tumbuh4, T.satu + 1.0, t));
         ru.set(t, { h: 1 + g, flip: easeInOut(inv(T.bulan - 0.3, T.bulan + 0.4, t)) });
-        camMove(t, T.tahu[0], T.waah, [-0.6, 2.9, 9.4], [-0.35, 2.5, 0], [-0.5, 2.9, 8.6], [-0.35, 2.5, 0], 46);
+        camMove(t, T.tahu[0], T.waah, [-0.4, 2.9, 9.4], [-0.15, 2.5, 0], [-0.3, 2.9, 8.6], [-0.15, 2.5, 0], 46);
         K.flash(1 - inv(T.tahu[0] - 0.04, T.tahu[0] + 0.22, t));
         K.topTag('tahu', 'TAHU TAK?', t, T.tahu[0], T.tumbuh4 - 0.3, COL.ORANGE);
-        K.topTag('tumbuh', 'RAMBUT TUMBUH 📏', t, T.tumbuh4 - 0.2, T.waah - 0.06, COL.BROWN);
+        K.topTag('tumbuh', 'RAMBUT TUMBUH 📏', t, T.tumbuh4 - 0.2, T.bulan - 0.16, COL.BROWN);
+        K.topTag('bulan', 'SETIAP BULAN 📅', t, T.bulan - 0.1, T.waah - 0.06, COL.RED);
         K.measure(scr(V(-0.45, 0.5 + CM, 0.05)), scr(V(-0.45, 0.5 + 2 * CM, 0.05)), '1 CM', inv(T.tumbuh4, T.satu + 1.0, t), COL.BLUE);
-        K.pinTag('bulan', 'SETIAP BULAN 📅', scr(V(-1.6, 2.6, 0.6)), t, T.bulan - 0.1, T.waah - 0.06, { bg: COL.RED }, -40);
         return ru;
       }],
       ...outroShots(K, o, {
         waah: [T.waah, T.sum, 'RAMBUT ATUK PUTIH SEBAB\nPIGMEN MAKIN KURANG!', 76],
         tip: [T.tip, 'SAYANGI ATUK DAN NENEK, YA! ❤️', { hug: 1 }, (t) => {
           const m = both();
-          lookCam(V(m.x + 0.35, m.y - 0.2, m.z + 5.2), V(m.x, m.y - 0.55, m.z), 46);
-          K.hearts(t, 540, 900, T.tip + 0.3, T.apa - 0.1, 6, 3);
+          lookCam(V(m.x + 0.3, m.y - 0.1, m.z + 5.8), V(m.x, m.y - 0.25, m.z), 46);
+          K.hearts(t, 560, 820, T.tip + 0.3, T.apa - 0.1, 6, 3);
         }],
         apa: T.apa, OUTRO,
       }),
@@ -155,7 +162,7 @@ createEpisode({
     pk.atuk.pose({ yaw: 0.4, smile: 1, brow: 0.4, lookX: 0.35, headYaw: 0.15, armL: { z: 0.2, el: -0.3 }, armR: { z: -0.2, el: -0.3 } });
     pk.atuk.root.updateMatrixWorld(true);
     const m = pk.aff.parts.head.getWorldPosition(V()).add(pk.atukHead()).multiplyScalar(0.5);
-    K.lookCam(V(m.x + 0.2, m.y + 0.5, m.z + 5.2), V(m.x, m.y + 0.7, m.z), 46);
-    return { world: pk, badge: 'EPISOD 118', title: 'KENAPA RAMBUT', title2: 'ATUK JADI PUTIH?', style2: SILVER, size1: 100, size2: 96, y: 250 };
+    K.lookCam(V(m.x + 0.25, m.y + 0.2, m.z + 6.6), V(m.x + 0.05, m.y + 0.42, m.z), 46);
+    return { world: pk, badge: 'EPISOD 118', title: 'KENAPA RAMBUT', title2: 'ATUK JADI PUTIH?', style2: SILVER, size1: 100, size2: 96, y: 250, logoY: 1660 };
   },
 });

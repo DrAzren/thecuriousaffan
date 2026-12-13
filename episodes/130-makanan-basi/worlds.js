@@ -24,7 +24,7 @@ const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
 
 export const A_K = V(1.05, 0, 0.15); // Affan, in front of the island
 export const BOWL_AT = V(0.05, ISLAND_TOP, -0.62);
-export const BIN_AT = V(-0.85, 0, 0.4);
+export const BIN_AT = V(-0.6, 0, 0.5);
 
 // ------------------------------------------------------------- stink line
 // a wavy green ribbon that rises and fades; set(u) with u = 0..1 its life
@@ -57,8 +57,8 @@ export function makeRiceBowl(r = 0.24, seed = 130) {
   const riceM = new THREE.MeshPhysicalMaterial({ color: fresh.clone(), roughness: 0.7, clearcoat: 0, clearcoatRoughness: 0.15 });
   add(rice, new THREE.SphereGeometry(r * 0.92, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), riceM, [0, r * 0.9, 0], [0, 0, 0], [1, 0.62, 1]);
   const R = rng(seed);
-  const grainG = new THREE.CapsuleGeometry(r * 0.045, r * 0.11, 4, 8);
-  for (let i = 0; i < 70; i++) {
+  const grainG = new THREE.CapsuleGeometry(r * 0.032, r * 0.075, 4, 8);
+  for (let i = 0; i < 150; i++) {
     const a = R() * Math.PI * 2, rr = Math.sqrt(R()) * r * 0.86;
     const h = Math.sqrt(Math.max(0, 1 - (rr / (r * 0.92)) ** 2)) * r * 0.92 * 0.62;
     add(rice, grainG, riceM, [Math.cos(a) * rr, r * 0.9 + h + r * 0.01, Math.sin(a) * rr], [R() * 3, R() * 3, R() * 3], [1, 1, 1], false);
@@ -85,8 +85,8 @@ export function makeRiceBowl(r = 0.24, seed = 130) {
     blobs.forEach((b) => (b.visible = slime > 0.02));
     stinks.forEach((s, i) => {
       const u = (t * 0.45 + s.mesh.userData.ph) % 1;
-      s.mesh.position.set(s.mesh.userData.x + 0.03 * Math.sin(t * 2 + i), r * 1.35 + u * r * 1.3, 0);
-      s.mesh.scale.setScalar((r / 0.24) * (0.8 + 0.4 * u));
+      s.mesh.position.set(s.mesh.userData.x + 0.03 * Math.sin(t * 2 + i), r * 1.3 + u * r * 0.9, 0);
+      s.mesh.scale.setScalar((r / 0.24) * 0.6 * (0.8 + 0.4 * u));
       s.m.opacity = 0.9 * stink * Math.sin(Math.PI * u);
       s.mesh.visible = stink > 0.01;
     });
@@ -121,7 +121,7 @@ export function makeBacterium(color = 0x7ad83a, s = 1) {
     const ball = add(e, new THREE.SphereGeometry(0.085, 14, 10), eyeW, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
     add(e, new THREE.SphereGeometry(0.045, 10, 8), eyeB, [0, -0.005, 0.06], [0, 0, 0], [1, 1, 1], false);
     add(e, new THREE.SphereGeometry(0.016, 6, 4), new THREE.MeshBasicMaterial({ color: 0xffffff }), [0.018, 0.02, 0.1], [0, 0, 0], [1, 1, 1], false);
-    const lid = add(e, new THREE.SphereGeometry(0.092, 14, 10, 0, Math.PI * 2, 0, Math.PI / 2), lidM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
+    const lid = add(e, new THREE.SphereGeometry(0.125, 14, 10, 0, Math.PI * 2, 0, Math.PI / 2), lidM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
     return { e, ball, lid };
   });
   // mouth: a dark ellipse that opens (chomp) or a smile
@@ -169,16 +169,14 @@ export function buildKitchen130() {
   const binM = std(0x4abf6a, 0.4);
   add(bin, new THREE.CylinderGeometry(0.36, 0.32, 0.9, 32), binM, [0, 0.45, 0]);
   add(bin, new THREE.CylinderGeometry(0.37, 0.37, 0.05, 32), std(0xe8f0e8, 0.4), [0, 0.88, 0]);
-  add(bin, new THREE.CircleGeometry(0.33, 28), std(0x1a2a1a, 0.9), [0, 0.905, 0], [-Math.PI / 2, 0, 0], [1, 1, 1], false);
+  add(bin, new THREE.CircleGeometry(0.33, 28), std(0x1a2a1a, 0.9), [0, 0.914, 0], [-Math.PI / 2, 0, 0], [1, 1, 1], false);
   add(bin, new THREE.BoxGeometry(0.2, 0.04, 0.14), std(0x8a949e, 0.4), [0, 0.03, 0.38]);
   const lid = new THREE.Group();
-  lid.position.set(0, 0.91, -0.37);
+  lid.position.set(-0.37, 0.91, 0);
   bin.add(lid);
-  add(lid, new THREE.CylinderGeometry(0.38, 0.38, 0.05, 32), binM, [0, 0.025, 0.37]);
-  add(lid, new THREE.TorusGeometry(0.08, 0.02, 6, 16, Math.PI), std(0xffffff, 0.4), [0, 0.06, 0.37]);
-  // recycling-like leaf mark on the bin
-  add(bin, new THREE.CircleGeometry(0.12, 20), std(0xffffff, 0.5), [0, 0.5, 0.345], [0, 0, 0], [1, 1, 1], false);
-  add(bin, new THREE.CircleGeometry(0.07, 3), std(0x4abf6a, 0.5), [0, 0.5, 0.35], [0, 0, 0], [1, 1, 1], false);
+  add(lid, new THREE.CylinderGeometry(0.38, 0.38, 0.05, 32), binM, [0.37, 0.025, 0]);
+  add(lid, new THREE.TorusGeometry(0.08, 0.02, 6, 16, Math.PI), std(0xffffff, 0.4), [0.37, 0.06, 0]);
+  add(bin, new THREE.TorusGeometry(0.345, 0.02, 6, 40), std(0xe8f0e8, 0.4), [0, 0.62, 0], [Math.PI / 2, 0, 0], [1, 1, 1], false);
   // wall clock (hands spin to show time passing)
   const clock = new THREE.Group();
   clock.position.set(-0.7, 2.75, -4.12);
@@ -208,7 +206,7 @@ export function buildKitchen130() {
   const R = rng(1301);
   const speckM = new THREE.MeshBasicMaterial({ color: 0x8ae04a, transparent: true, opacity: 0 });
   const specks = Array.from({ length: 40 }, () => {
-    const m = add(s, new THREE.SphereGeometry(0.022, 8, 6), speckM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
+    const m = add(s, new THREE.SphereGeometry(0.035, 10, 8), speckM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
     m.userData = { p: V(0.5 + (R() - 0.5) * 3.2, 0.6 + R() * 1.8, -0.2 + (R() - 0.5) * 1.6), ph: R() * 6 };
     return m;
   });
@@ -217,7 +215,7 @@ export function buildKitchen130() {
   const set = (t, { stale = 0, slime = 0, stink = 0, slide = 0, tip = 0, throwK = 0, lidK = 0, magK = 0, speck = 0, clockT = 0 } = {}) => {
     minH.rotation.z = -clockT * Math.PI * 2 - 0.4;
     hourH.rotation.z = -clockT * Math.PI * 2 / 12 - 2.2;
-    const bx = BOWL_AT.x + (-0.55 - BOWL_AT.x) * slide;
+    const bx = BOWL_AT.x + (-0.45 - BOWL_AT.x) * slide;
     rb.bowl.position.set(bx, ISLAND_TOP + 0.02, BOWL_AT.z);
     rb.bowl.rotation.set(1.1 * tip, 0, 0);
     rb.set(t, { stale, slime, stink: stink * (1 - throwK) });
@@ -236,7 +234,7 @@ export function buildKitchen130() {
       rb.rice.scale.setScalar(Math.max(0.01, 1 - 0.35 * u));
       rb.rice.visible = throwK < 0.97;
     }
-    lid.rotation.x = -1.6 * lidK;
+    lid.rotation.z = 1.75 * lidK;
     mag.visible = magK > 0.01;
     mag.position.set(BOWL_AT.x + 0.9 * (1 - magK), ISLAND_TOP + 0.55, BOWL_AT.z + 0.45);
     mag.rotation.set(-0.25, 0.1, 0.1);
@@ -265,7 +263,7 @@ export function buildMicro130() {
   const bgDots = Array.from({ length: 30 }, (_, i) => add(s, new THREE.SphereGeometry(0.15 + R() * 0.35, 16, 12), new THREE.MeshBasicMaterial({ color: [0xffe0b0, 0xfff8e8, 0xf8d8a8][i % 3], transparent: true, opacity: 0.55 }), [(R() - 0.5) * 16, -2 + R() * 9, -5 - R() * 4], [0, 0, 0], [1, 1, 1], false));
   void bgDots;
   // giant rice grains
-  const fresh = new THREE.Color(0xfffcf2), staleC = new THREE.Color(0xd8c880);
+  const fresh = new THREE.Color(0xfff8e6), staleC = new THREE.Color(0xd8c880);
   const grainM = new THREE.MeshPhysicalMaterial({ color: fresh.clone(), roughness: 0.55, clearcoat: 0.3, sheen: 0.5 });
   const grainG = new THREE.CapsuleGeometry(0.55, 1.5, 10, 28);
   const grains = [
@@ -283,7 +281,7 @@ export function buildMicro130() {
   // the eight that come from one
   const ring = Array.from({ length: 8 }, (_, i) => {
     const a = (i / 8) * Math.PI * 2 + Math.PI / 8;
-    return MC.clone().add(V(Math.cos(a) * 2.5, Math.sin(a) * 1.75, 0.25 * Math.sin(a * 2)));
+    return MC.clone().add(V(Math.cos(a) * 1.75, Math.sin(a) * 1.7, 0.25 * Math.sin(a * 2)));
   });
   const node = (i, L) => {
     // ancestor of leaf i at level L (0 = root, 3 = leaf)

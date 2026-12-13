@@ -33,20 +33,20 @@ createEpisode({
       const arms = p.armL || p.armR ? {} : sit > 0.5 ? KNEES : {};
       // a wobbly stand-up on tingly feet
       const wob = t > STAND0 && t < T.q[0] ? Math.sin(Math.PI * inv(STAND0, T.q[0] - 0.1, t)) : 0;
-      const wiggle = p.wiggle ? { legL: { x: -0.32 + 0.12 * Math.sin(t * 4.5), knee: 0.35 + 0.15 * Math.sin(t * 4.5 + 1) } } : {};
+      const wiggle = p.wiggle ? { legL: { x: -0.42 + 0.16 * Math.sin(t * 4.5), knee: 0.5 + 0.25 * Math.sin(t * 4.5 + 1) }, headPitch: 0.3, lookY: -0.5 } : {};
       kit.set(t, { ...arms, ...(wob > 0.01 ? { tilt: 0.09 * wob * Math.sin(t * 9), lean: 0.05 * wob * Math.sin(t * 6), armL: { z: 0.12 + 1.0 * wob, el: -0.3 }, armR: { z: -0.12 - 1.0 * wob, el: -0.3 } } : {}), ...wiggle, ...p });
       crossLegs(aff, sit);
       aff.root.updateMatrixWorld(true);
       room.ants.forEach((a) => (a.visible = false));
     };
     const o = {
-      num: 121, world: room, style: GOLD, head: kit.head, d: 3.6,
+      num: 121, world: room, style: GOLD, head: kit.head, d: 4.4,
       set: setAff,
-      close: (d = 3.6) => {
+      close: (d = 4.4) => {
         const h = kit.head();
         lookCam(h.clone().add(V(0.35, 0.15, d)), h.clone().add(V(0, -0.4, 0)), 46);
       },
-      wide: (t, a, b) => window.DBGCAM ? lookCam(V(A.x + window.DBGCAM[0], window.DBGCAM[1], A.z + window.DBGCAM[2]), V(A.x, 0.8, A.z), 40) : camMove(t, a, b, [A.x + 0.9, 2.9, A.z + 7.4], [A.x - 0.1, 1.4, A.z], [A.x + 0.7, 2.7, A.z + 6.4], [A.x - 0.1, 1.4, A.z], 50),
+      wide: (t, a, b) => camMove(t, a, b, [A.x + 0.9, 2.9, A.z + 7.4], [A.x - 0.1, 1.4, A.z], [A.x + 0.7, 2.7, A.z + 6.4], [A.x - 0.1, 1.4, A.z], 50),
     };
     const intro = introShots(K, o, {
       papa: T.papa, hookAt: T.hook[0] - 0.04,
@@ -62,7 +62,7 @@ createEpisode({
           const ph = t * (7 + i) + i * 2.1 + j;
           const r = 50 + 40 * ((i * 37) % 7) / 7;
           const ang = i * 2.4 + t * 2 * (i % 2 ? 1 : -1);
-          K.ov.star(f.x + Math.cos(ang) * r, f.y - 20 + Math.sin(ang) * r * 0.6, 22 * (0.6 + 0.4 * Math.sin(ph)), fade * (0.6 + 0.4 * Math.sin(ph * 1.3)), ['#fff6c8', '#ffd84a', '#ff9ec4'][i % 3], ph);
+          K.ov.star(f.x + Math.cos(ang) * r, f.y - 20 + Math.sin(ang) * r * 0.6, 32 * (0.6 + 0.4 * Math.sin(ph)), fade * (0.6 + 0.4 * Math.sin(ph * 1.3)), ['#fff6c8', '#ffd84a', '#ff9ec4'][i % 3], ph);
         }
       });
     };
@@ -73,7 +73,7 @@ createEpisode({
         const up = easeInOut(inv(STAND0, STAND1, t));
         setAff(t, { brow: 0.4 + 0.4 * up, smile: 1 - 0.7 * up, wow: 0.6 * up * (t < T.hook[1] ? 1 : 0.4) });
         const h = A.clone();
-        lookCam(h.clone().add(V(0.7, lerp(2.2, 2.6, up), lerp(5.0, 6.4, up))), h.clone().add(V(-0.05, lerp(1.1, 1.75, up), 0)), 50);
+        lookCam(h.clone().add(V(0.7, lerp(2.2, 2.4, up), lerp(5.0, 7.4, up))), h.clone().add(V(-0.05, lerp(1.1, 1.4, up), 0)), 50);
         K.flash(1 - inv(T.hook[0] - 0.04, T.hook[0] + 0.2, t));
         K.topTag('sila', 'DUDUK BERSILA 🧘', t, T.hook[0] + 0.1, STAND0 - 0.06, COL.GREEN);
         tingles(t, STAND0 + 0.3, T.q[0] - 0.04);
@@ -85,7 +85,7 @@ createEpisode({
       [T.s1[0] - 0.04, T.s2[0] - 0.04, (t) => {
         const pk = easeInOut(inv(T.bersila - 0.4, T.bersila + 0.6, t));
         leg.set(t, { press: pk });
-        camMove(t, T.s1[0], T.s2[0], [-0.6, 4.4, 16.2], [-0.4, 2.1, 0], [-0.2, 3.8, 14.4], [-0.2, 2.0, 0], 50);
+        camMove(t, T.s1[0], T.s2[0], [-0.9, 9.4, 13.4], [-0.6, 1.7, 0], [-0.6, 9.0, 12.6], [-0.5, 1.7, 0], 50);
         K.flash(1 - inv(T.s1[0] - 0.04, T.s1[0] + 0.22, t));
         K.topTag('lama', 'DUDUK BERSILA LAMA ⏰', t, T.s1[0] + 0.1, T.saraf - 0.06, COL.GREEN);
         K.pinTag('saraf', 'SARAF', scr(leg.at(0.08).add(V(0.3, 0.2, 0))), t, T.saraf, T.s2[0] - 0.06, { bg: COL.GOLD }, -110);
@@ -96,10 +96,10 @@ createEpisode({
       [T.s2[0] - 0.04, T.s3[0] - 0.04, (t) => {
         const numb = easeInOut(inv(T.kebas - 0.5, T.kebas + 0.3, t));
         leg.set(t, { press: 1, mode: 'stuck', since: T.mesej - 0.2, n: 9, numb });
-        camMove(t, T.s2[0], T.s3[0], [0.6, 4.2, 15.0], [-0.3, 2.1, 0], [0.9, 4.0, 14.2], [-0.2, 2.0, 0], 50);
+        camMove(t, T.s2[0], T.s3[0], [-0.1, 9.2, 13.0], [-0.5, 1.7, 0], [0.2, 9.0, 12.6], [-0.4, 1.7, 0], 50);
         K.flash(1 - inv(T.s2[0] - 0.04, T.s2[0] + 0.22, t));
         K.topTag('mesej', 'MESEJ DARI KAKI KE OTAK 💬', t, T.mesej + 0.05, T.tersekat - 0.06, COL.BLUE);
-        K.pinTag('otak', 'OTAK 🧠', scr(leg.brain.g.position.clone().add(V(1.6, 0.4, 0))), t, T.otak, T.s3[0] - 0.06, { bg: COL.PINK }, 0);
+        K.pinTag('otak', 'OTAK 🧠', scr(leg.brainAt().add(V(1.5, 0.3, 0))), t, T.otak, T.kebas - 0.06, { bg: COL.PINK }, 0);
         K.topTag('sekat', 'MESEJ TERSEKAT! 🚧', t, T.tersekat, T.kebas - 0.06, COL.RED);
         K.bubble('kebas', 'KEBAS!', t, T.kebas, T.s3[0] - 0.06, 470, 130, { top: '#f0f6ff', bot: '#7aa8ff' });
         return leg;
@@ -110,7 +110,7 @@ createEpisode({
         const numb = 1 - easeInOut(inv(T.hidup - 0.2, T.hidup + 0.6, t));
         const rush = t > T.banyak - 0.45;
         leg.set(t, rush ? { press: 1 - lift, numb, mode: 'rush', since: T.banyak - 0.45, n: 40, brainK: easeOut(inv(T.banyak + 0.2, T.banyak + 0.8, t)) } : { press: 1 - lift, numb, mode: 'stuck', since: T.s3[0] - 6, n: 9 });
-        camMove(t, T.s3[0], T.rasa, [-0.2, 4.6, 15.6], [-0.4, 2.2, 0], [-0.6, 4.4, 14.8], [-0.4, 2.2, 0], 50);
+        camMove(t, T.s3[0], T.rasa, [-0.7, 9.4, 13.2], [-0.6, 1.7, 0], [-1.0, 9.2, 12.8], [-0.6, 1.7, 0], 50);
         K.flash(1 - inv(T.s3[0] - 0.04, T.s3[0] + 0.22, t));
         K.topTag('bangun', 'BANGUN! ⬆️', t, T.bangun - 0.2, T.hidup - 0.06, COL.GREEN);
         K.topTag('hidup', 'SARAF HIDUP SEMULA ✨', t, T.hidup, T.banyak - 0.06, COL.GOLD);
@@ -133,7 +133,7 @@ createEpisode({
           a.userData.update(t * 14 + i, t, { seed: i });
         });
         const f = footAt('L').lerp(footAt('R'), 0.5);
-        lookCam(f.clone().add(V(0.5, 1.5, 3.0)), f.clone().add(V(0, 0.55, 0)), 50);
+        lookCam(f.clone().add(V(0.6, 1.7, 3.9)), f.clone().add(V(0, 0.75, 0)), 50);
         K.flash(1 - inv(T.rasa - 0.04, T.rasa + 0.2, t));
         tingles(t, T.rasa, T.tahu[0] - 0.04, 1, 8);
         K.bubble('gigit', 'RASA MACAM\nSEMUT MENGGIGIT! 🐜', t, T.semut - 0.1, T.tahu[0] - 0.06, 470, 84, GOLD);
@@ -142,19 +142,18 @@ createEpisode({
       // "Tahu tak? Saraf ialah wayar halus yang membawa mesej antara badan dan otak!"
       [T.tahu[0] - 0.04, T.waah - 0.04, (t) => {
         bod.set(t, { draw: easeInOut(inv(T.saraf2 - 0.2, T.wayar + 0.6, t)), flow: easeOut(inv(T.membawa - 0.2, T.membawa + 0.4, t)), brainK: easeOut(inv(T.otak2 - 0.2, T.otak2 + 0.3, t)) });
-        camMove(t, T.tahu[0], T.waah, [0.0, 3.0, 17.6], [0, 2.0, 0], [0.4, 2.8, 16.2], [0, 2.1, 0], 50);
+        camMove(t, T.tahu[0], T.waah, [0.0, 3.6, 19.8], [0, 2.5, 0], [0.4, 3.4, 18.6], [0, 2.5, 0], 50);
         K.flash(1 - inv(T.tahu[0] - 0.04, T.tahu[0] + 0.22, t));
         K.topTag('tahu', 'TAHU TAK?', t, T.tahu[0], T.saraf2 + 0.4, COL.ORANGE);
         K.topTag('wayar', 'SARAF = WAYAR HALUS 〰️', t, T.wayar - 0.2, T.waah - 0.06, COL.GOLD);
-        K.pinTag('badan', 'BADAN', scr(V(1.8, 0.6, 0)), t, T.badan, T.waah - 0.06, { bg: COL.BLUE }, 0);
-        K.pinTag('otak2', 'OTAK 🧠', scr(V(1.8, 6.6, 0)), t, T.otak2, T.waah - 0.06, { bg: COL.PINK }, 0);
+        K.pinTag('badan', 'BADAN', scr(V(2.0, 2.2, 0)), t, T.badan, T.waah - 0.06, { bg: COL.BLUE }, 0);
+        K.pinTag('otak2', 'OTAK 🧠', scr(V(-2.1, 6.0, 0)), t, T.otak2, T.waah - 0.06, { bg: COL.PINK }, 0);
         return bod;
       }],
       ...outroShots(K, o, {
         waah: [T.waah, T.sum, 'KAKI SEMUT-SEMUT\nSEBAB SARAF TERTEKAN!', 80],
         tip: [T.tip, 'GERAKKAN KAKI PERLAHAN-LAHAN!', { wiggle: 1 }, (t) => {
-          const h = kit.head();
-          lookCam(h.clone().add(V(0.6, -0.6, 6.4)), h.clone().add(V(0, -1.55, 0)), 50);
+          lookCam(A.clone().add(V(3.0, 4.2, 7.6)), A.clone().add(V(0, 1.65, 0)), 50);
         }],
         apa: T.apa, OUTRO,
       }),
@@ -175,9 +174,9 @@ createEpisode({
       a.rotation.set(0, -ang, 0);
       a.userData.update(i, t, { seed: i });
     });
-    K.lookCam(A_LR.clone().add(V(0.4, 2.0, 7.2)), A_LR.clone().add(V(0, 1.05, 0)), 50);
+    K.lookCam(A_LR.clone().add(V(0.4, 2.6, 8.6)), A_LR.clone().add(V(0, 2.2, 0)), 50);
     return {
-      world: room, badge: 'EPISOD 121', title: 'KENAPA KAKI RASA', title2: 'SEMUT-SEMUT?', style2: GOLD, size1: 96, size2: 120, y: 250,
+      world: room, badge: 'EPISOD 121', title: 'KENAPA KAKI RASA', title2: 'SEMUT-SEMUT?', style2: GOLD, size1: 96, size2: 120, y: 250, logoY: 1585,
       after: (K2) => {
         ['L', 'R'].forEach((s, j) => {
           const f = K2.scr(foot(s));

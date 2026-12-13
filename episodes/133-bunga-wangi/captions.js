@@ -29,15 +29,13 @@ export const CAPTIONS = [
 
 export const KEYWORDS = {
   wangi: '#ff8ac0',
-  "wangi?": '#ff8ac0',
   lebah: '#ffcf33',
-  "lebah!": '#ffcf33',
-  "rama-rama,": '#ff9a4a',
+  'rama-rama': '#ff9a4a',
   debunga: '#ffd84a',
   nektar: '#ff8a3d',
-  "jemputan:": '#9a7cff',
-  "Rafflesia": '#ff6b6b',
-  "busuk,": '#7fdc5a',
-  "lalat!": '#b0b8c8',
+  jemputan: '#c39bff',
+  rafflesia: '#ff6b6b',
+  busuk: '#7fdc5a',
+  lalat: '#b0c4de',
   papa: '#6cc6ff',
 };

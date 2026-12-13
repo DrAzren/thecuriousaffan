@@ -1,0 +1,48 @@
+// Caption chunks for Episode 119, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.02, ["Affan", 0.0], ["selalu", 0.56], ["tanya", 1.1], ["papa.", 1.38]],
+  [3.04, ["Papa!", 2.08]],
+  [4.02, ["Burung", 3.1], ["kakak", 3.38], ["tua", 3.68]],
+  [5.30, ["ni", 3.86], ["cakap", 4.08], ["helo!", 4.34]],
+  [6.56, ["Kenapa", 5.36], ["burung", 5.78], ["kakak", 6.08], ["tua", 6.42]],
+  [7.72, ["boleh", 6.62], ["bercakap?", 6.84]],
+  [9.76, ["Jom", 7.78], ["ikut", 8.06], ["Affan", 8.28], ["cari", 8.56], ["jawapan!", 8.78]],
+  [11.56, ["Kakak", 9.82], ["tua", 10.08], ["hidup", 10.4], ["berkumpulan,", 10.8]],
+  [14.42, ["dan", 11.62], ["suka", 12.12], ["meniru", 12.58], ["bunyi", 13.04], ["kawan-kawannya.", 13.32]],
+  [16.16, ["Bila", 14.48], ["tinggal", 14.68], ["dengan", 15.0], ["manusia,", 15.24]],
+  [17.44, ["ia", 16.22], ["tiru", 16.36], ["suara", 16.82], ["kita,", 17.12]],
+  [20.12, ["supaya", 17.5], ["rasa", 18.12], ["macam", 18.44], ["satu", 18.78], ["keluarga!", 19.28]],
+  [22.26, ["Lidahnya", 20.18], ["tebal", 20.68], ["dan", 21.16], ["bulat,", 21.44]],
+  [23.52, ["jadi", 22.32], ["ia", 22.66], ["boleh", 22.94], ["bentuk", 23.2]],
+  [25.00, ["bunyi", 23.58], ["macam", 23.92], ["perkataan!", 24.2]],
+  [26.28, ["Tahu", 25.06], ["tak?", 25.56]],
+  [28.08, ["Seekor", 26.34], ["kakak", 26.9], ["tua", 27.12], ["kelabu", 27.26]],
+  [28.60, ["bernama", 27.8], ["Alex", 28.14]],
+  [31.38, ["tahu", 28.66], ["lebih", 29.14], ["seratus", 29.5], ["perkataan!", 30.14]],
+  [32.22, ["Waaah,", 31.44]],
+  [33.78, ["rupanya", 32.28], ["kakak", 32.8], ["tua", 33.18]],
+  [35.70, ["meniru", 33.32], ["bunyi", 33.84], ["untuk", 34.22], ["berkawan!", 34.44]],
+  [37.86, ["Sayangi", 35.76], ["haiwan", 36.04], ["peliharaan", 36.38], ["kita,", 36.98], ["ya.", 37.34]],
+  [39.94, ["Apa", 37.92], ["lagi", 38.08], ["kita", 38.38], ["nak", 38.62], ["belajar", 38.8], ["lepas", 39.08], ["ni?", 39.44]],
+];
+
+export const KEYWORDS = {
+  kakak: '#5fe08a',
+  tua: '#5fe08a',
+  helo: '#ffcf33',
+  berkumpulan: '#6fd0ff',
+  meniru: '#ff8ab8',
+  tiru: '#ff8ab8',
+  keluarga: '#ff6b6b',
+  lidahnya: '#ff8ab8',
+  tebal: '#e0954f',
+  bulat: '#e0954f',
+  perkataan: '#ffcf33',
+  alex: '#b8c4d0',
+  kelabu: '#b8c4d0',
+  seratus: '#6fd0ff',
+  berkawan: '#5fe08a',
+  papa: '#6cc6ff',
+};

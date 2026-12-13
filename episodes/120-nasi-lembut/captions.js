@@ -1,0 +1,47 @@
+// Caption chunks for Episode 120, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.08, ["Affan", 0.0], ["selalu", 0.56], ["tanya", 1.1], ["papa.", 1.4]],
+  [3.06, ["Papa!", 2.14]],
+  [4.16, ["Beras", 3.12], ["keras,", 3.38]],
+  [5.78, ["tapi", 4.22], ["nasi", 4.46], ["lembut!", 4.76]],
+  [6.92, ["Macam", 5.84], ["mana", 6.18], ["nasi", 6.36], ["jadi", 6.72]],
+  [8.48, ["lembut", 6.98], ["bila", 7.36], ["dimasak?", 7.6]],
+  [10.50, ["Jom", 8.54], ["ikut", 8.82], ["Affan", 9.06], ["cari", 9.36], ["jawapan!", 9.58]],
+  [12.54, ["Butir", 10.56], ["beras", 10.9], ["penuh", 11.4], ["dengan", 11.9], ["kanji", 12.22]],
+  [13.96, ["yang", 12.6], ["tersusun", 12.82], ["rapat,", 13.22]],
+  [15.74, ["sebab", 14.02], ["itu", 14.34], ["ia", 14.72], ["keras.", 14.92]],
+  [17.64, ["Bila", 15.8], ["dimasak", 16.04], ["dengan", 16.5], ["air", 16.76], ["panas,", 16.92]],
+  [20.34, ["kanji", 17.7], ["menyerap", 18.14], ["air", 18.66], ["dan", 19.02], ["mengembang!", 19.26]],
+  [22.68, ["Butir", 20.4], ["nasi", 20.7], ["jadi", 21.12], ["lebih", 21.36], ["besar,", 21.7]],
+  [24.26, ["lembut", 22.74], ["dan", 23.1], ["gebu!", 23.36]],
+  [25.38, ["Tahu", 24.32], ["tak?", 24.66]],
+  [26.84, ["Secawan", 25.44], ["beras", 25.84], ["boleh", 26.3], ["jadi", 26.6]],
+  [28.86, ["hampir", 26.9], ["tiga", 27.36], ["cawan", 27.82], ["nasi!", 28.18]],
+  [29.98, ["Waaah,", 28.92]],
+  [31.44, ["rupanya", 30.04], ["nasi", 30.64], ["lembut", 31.04]],
+  [33.64, ["sebab", 31.5], ["kanji", 31.88], ["menyerap", 32.32], ["air!", 32.68]],
+  [34.80, ["Habiskan", 33.7], ["nasi,", 34.08]],
+  [36.20, ["jangan", 34.86], ["membazir,", 35.04], ["ya.", 35.7]],
+  [38.26, ["Apa", 36.26], ["lagi", 36.4], ["kita", 36.7], ["nak", 36.94], ["belajar", 37.1], ["lepas", 37.42], ["ni?", 37.76]],
+];
+
+export const KEYWORDS = {
+  beras: '#ffe08a',
+  keras: '#ff8a3d',
+  nasi: '#ffffff',
+  lembut: '#6fd0ff',
+  kanji: '#ffcf33',
+  tersusun: '#ff8ab8',
+  rapat: '#ff8ab8',
+  panas: '#ff6b6b',
+  air: '#6fd0ff',
+  menyerap: '#6fd0ff',
+  mengembang: '#5fe08a',
+  besar: '#5fe08a',
+  gebu: '#5fe08a',
+  tiga: '#ffcf33',
+  membazir: '#ff6b6b',
+  papa: '#6cc6ff',
+};

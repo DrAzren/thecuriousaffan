@@ -1,0 +1,45 @@
+// Caption chunks for Episode 134, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.04, ["Affan", 0.0], ["selalu", 0.5], ["tanya", 1.06], ["papa.", 1.34]],
+  [2.98, ["Papa!", 2.1]],
+  [3.94, ["Tekan", 3.04], ["butang,", 3.36]],
+  [5.62, ["lif", 4.0], ["bawa", 4.24], ["kita", 4.54], ["naik!", 4.78]],
+  [6.74, ["Macam", 5.68], ["mana", 5.94], ["lif", 6.24], ["boleh", 6.5]],
+  [7.98, ["naik", 6.8], ["dan", 7.12], ["turun?", 7.32]],
+  [9.98, ["Jom", 8.04], ["ikut", 8.34], ["Affan", 8.58], ["cari", 8.88], ["jawapan!", 9.12]],
+  [11.06, ["Lif", 10.04], ["tergantung", 10.32], ["pada", 10.88]],
+  [13.34, ["kabel", 11.12], ["besi", 11.46], ["yang", 11.9], ["sangat", 12.24], ["kuat.", 12.74]],
+  [14.32, ["Kabel", 13.4], ["melalui", 13.82]],
+  [15.68, ["roda", 14.38], ["besar", 14.68], ["di", 15.0], ["atas,", 15.24]],
+  [17.20, ["dan", 15.74], ["hujung", 16.14], ["satu", 16.58], ["lagi", 16.88]],
+  [18.92, ["diikat", 17.26], ["pada", 17.86], ["pemberat.", 18.12]],
+  [20.86, ["Motor", 18.98], ["memusingkan", 19.42], ["roda.", 20.12]],
+  [22.90, ["Pemberat", 20.92], ["turun,", 21.36], ["lif", 22.08], ["naik!", 22.28]],
+  [23.96, ["Tahu", 22.96], ["tak?", 23.3]],
+  [25.52, ["Lif", 24.02], ["ada", 24.26], ["brek", 24.58], ["keselamatan", 24.82]],
+  [26.64, ["yang", 25.58], ["mencengkam", 25.82], ["rel,", 26.38]],
+  [28.24, ["kalau", 26.7], ["ada", 27.18], ["masalah!", 27.44]],
+  [29.26, ["Waaah,", 28.3]],
+  [31.52, ["rupanya", 29.32], ["lif", 29.76], ["naik", 29.96], ["dengan", 30.3], ["kabel,", 30.6]],
+  [33.08, ["roda", 31.58], ["dan", 31.82], ["pemberat!", 31.98]],
+  [34.88, ["Jangan", 33.14], ["main", 33.34], ["butang", 33.58], ["lif,", 33.96], ["ya.", 34.2]],
+  [35.74, ["Apa", 34.94], ["lagi", 35.1], ["kita", 35.4], ["nak", 35.64]],
+  [36.92, ["belajar", 35.8], ["lepas", 36.1], ["ni?", 36.44]],
+];
+
+export const KEYWORDS = {
+  kabel: '#ffcf33',
+  besi: '#b8c4d4',
+  roda: '#ff8a3d',
+  pemberat: '#c39bff',
+  motor: '#5fe08a',
+  brek: '#ff6b6b',
+  keselamatan: '#ff6b6b',
+  rel: '#6fd0ff',
+  lif: '#6fd0ff',
+  naik: '#5fe08a',
+  turun: '#ff8a3d',
+  papa: '#6cc6ff',
+};

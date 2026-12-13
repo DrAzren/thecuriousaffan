@@ -205,17 +205,17 @@ export function buildBody115() {
   const R = rng(1151);
   const items = [];
   const mk = (kind, at, from) => {
-    const o = kind === 'food' ? makeBit(items.length, 1.0) : kind === 'drink' ? makeBubble(0x3a9aff, 0.12, 0.9) : makeBubble(0xdff6ff, 0.16, 0.7);
+    const o = kind === 'food' ? makeBit(items.length, 1.25) : kind === 'drink' ? makeBubble(0x3a9aff, 0.14, 0.9) : makeBubble(0xdff6ff, 0.2, 0.75);
     scene.add(o);
     const home = STOMACH.clone().add(V((R() - 0.5) * 1.1, (R() - 0.5) * 0.6, 0.15 + (R() - 0.5) * 0.2));
     if (kind === 'air') home.y += 0.25;
     const pts = [from.clone(), MOUTH.clone().add(V(0, 0, 0.3)), ...pipeCurve.points.slice(1), home];
     items.push({ o, kind, at, curve: new THREE.CatmullRomCurve3(pts), ph: R() * 6 });
   };
-  const BURGER = V(-1.9, 6.4, 1.6), GLASS = V(1.95, 6.4, 1.6);
+  const BURGER = V(-1.45, 5.5, 2.1), GLASS = V(1.5, 5.5, 2.1);
   for (let i = 0; i < 7; i++) mk('food', 0.25 * i, BURGER);
   for (let i = 0; i < 6; i++) mk('drink', 0.25 * i, GLASS);
-  for (let i = 0; i < 7; i++) mk('air', 0.3 * i, V((R() - 0.5) * 2.2, 7.2 + R() * 0.6, 2.0));
+  for (let i = 0; i < 7; i++) mk('air', 0.16 * i, V((R() - 0.5) * 2.4, 5.6 + R() * 1.0, 2.4));
 
   // gas bubbles in the gut
   const gas = [];
@@ -226,8 +226,8 @@ export function buildBody115() {
   }
   // the puff out of the bottom
   const puff = makePuff({ n: 12, seed: 1152 });
-  puff.g.position.copy(EXIT).add(V(-0.3, -0.7, -1.4));
-  puff.g.scale.setScalar(2.2);
+  puff.g.position.copy(EXIT).add(V(1.3, -0.2, -2.6));
+  puff.g.scale.setScalar(1.9);
   scene.add(puff.g);
   const push = makeArrowPath(scene, colonCurve);
 
@@ -323,7 +323,7 @@ function makeArrowPath(scene, curve) {
 // ------------------------------------------------------------- inside the gut
 export function buildGut() {
   const scene = new THREE.Scene();
-  scene.add(gradientSky(0xffd0dc, 0xff8aa8, -0.5, 0.6, 300));
+  scene.add(gradientSky(0x9a6ae0, 0xffc8dc, -0.5, 0.6, 300));
   scene.add(new THREE.HemisphereLight(0xfff4f6, 0xc05a78, 1.5));
   const key = new THREE.DirectionalLight(0xffffff, 1.5);
   key.position.set(2, 8, 6);
@@ -335,12 +335,11 @@ export function buildGut() {
   // rim along both lips and rings along the tube
   const rimM = std(0xe8607a, 0.5);
   for (const z of [-RAD, RAD]) add(scene, new THREE.CylinderGeometry(0.1, 0.1, LEN, 12), rimM, [0, 0, z], [0, 0, Math.PI / 2], [1, 1, 1], false);
-  for (let x = -LEN / 2 + 1; x <= LEN / 2 - 1; x += 2.2) add(scene, new THREE.TorusGeometry(RAD - 0.05, 0.08, 8, 40, Math.PI), std(0xf06a88, 0.5), [x, 0, 0], [0, Math.PI / 2, Math.PI], [1, 1, 1], false);
   // soft villi on the inner wall
   const R = rng(1153);
-  const villM = std(0xff9ab0, 0.5, { emissive: 0x5a1028, emissiveIntensity: 0.1 });
-  const villGeo = new THREE.CapsuleGeometry(0.07, 0.22, 4, 8);
-  for (let i = 0; i < 260; i++) {
+  const villM = std(0xff7690, 0.5, { emissive: 0x5a1028, emissiveIntensity: 0.1 });
+  const villGeo = new THREE.CapsuleGeometry(0.11, 0.3, 4, 10);
+  for (let i = 0; i < 200; i++) {
     const x = (R() - 0.5) * (LEN - 0.6);
     const a = Math.PI * (1.08 + R() * 0.84); // around the bottom half
     const p = V(x, Math.sin(a) * (RAD - 0.12), Math.cos(a) * (RAD - 0.12));
@@ -376,7 +375,7 @@ export function buildGut() {
   const set = (t, { flow = 1, munch = 0, eatK = 0, gasK = 0 } = {}) => {
     germs.forEach((g, i) => {
       g.g.position.copy(g.base).add(V(0, 0.06 * Math.sin(t * 3 + g.ph), 0));
-      g.g.rotation.set(-0.35, 0.25 * Math.sin(t * 1.3 + g.ph), 0.12 * Math.sin(t * 2 + g.ph));
+      g.g.rotation.set(-0.75, 0.25 * Math.sin(t * 1.3 + g.ph), 0.12 * Math.sin(t * 2 + g.ph));
       g.set(t + i * 0.3, { munch });
     });
     bits.forEach((b, i) => {
@@ -394,8 +393,8 @@ export function buildGut() {
       const u = (t * 0.45 + g.off) % 1;
       const k = gasK > 0 ? clamp01(gasK * 1.5 - g.off * 0.4) : 0;
       g.b.visible = k > 0.02;
-      g.b.position.copy(g.gm.g.position).add(V(0.15 * Math.sin(u * 6 + g.off * 9), 0.35 + u * 2.6, 0.1));
-      g.b.scale.setScalar(Math.max(0.01, k * (0.5 + 0.9 * u)));
+      g.b.position.copy(g.gm.g.position).add(V(0.15 * Math.sin(u * 6 + g.off * 9), 0.35 + u * 2.0, 0.1 - u * 1.3));
+      g.b.scale.setScalar(Math.max(0.01, k * (0.5 + 0.6 * u)));
     });
   };
   set(0);
@@ -404,21 +403,33 @@ export function buildGut() {
 
 // ------------------------------------------------------------- the puff counter
 export function buildCounter() {
-  const st = makeStage({ top: 0x7ac8ff, bot: 0xf4fff0, floor: 0xbfe8c8, radius: 9 });
+  const st = makeStage({ top: 0x4aa8ff, bot: 0xe8fbff, floor: 0x8ad87a, radius: 9 });
   const puffs = Array.from({ length: 15 }, (_, i) => {
     const p = makePuff({ face: true, n: 8, seed: 1160 + i, color: [0xc8ea5a, 0xa8e070, 0xd8f080][i % 3] });
     st.scene.add(p.g);
     const r = Math.floor(i / 5), c = i % 5;
-    p.home = V((c - 2) * 1.25, 4.4 - r * 1.25, 0);
+    p.home = V((c - 2) * 1.05, 3.6 - r * 1.0, 0);
     return p;
   });
-  const set = (t, { n = 0 } = {}) => {
+  // a smiling sun crossing the sky: one whole day
+  const sun = new THREE.Group();
+  st.scene.add(sun);
+  add(sun, new THREE.SphereGeometry(0.55, 28, 20), std(0xffd23a, 0.4, { emissive: 0xffb000, emissiveIntensity: 0.6 }), [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
+  sun.add(glow(0xffe680, 3.2, 0.7));
+  for (let k = 0; k < 10; k++) add(sun, new THREE.ConeGeometry(0.1, 0.3, 8), std(0xffc21a, 0.4, { emissive: 0xffa000, emissiveIntensity: 0.5 }), [Math.cos(k * 0.628) * 0.78, Math.sin(k * 0.628) * 0.78, -0.05], [0, 0, k * 0.628 - Math.PI / 2], [1, 1, 1], false);
+  const dk = new THREE.MeshBasicMaterial({ color: 0x5a3a10 });
+  for (const sx of [-1, 1]) add(sun, new THREE.SphereGeometry(0.06, 10, 8), dk, [sx * 0.18, 0.1, 0.52], [0, 0, 0], [1, 1, 0.5], false);
+  add(sun, new THREE.TorusGeometry(0.15, 0.03, 8, 16, Math.PI), dk, [0, -0.08, 0.52], [0, 0, Math.PI], [1, 1, 1], false);
+  const set = (t, { n = 0, day = 0 } = {}) => {
+    const a = Math.PI * (0.92 - 0.84 * day);
+    sun.position.set(Math.cos(a) * 3.0, 3.7 + Math.sin(a) * 1.0, -2.5);
+    sun.rotation.z = 0.1 * Math.sin(t * 2);
     puffs.forEach((p, i) => {
       const k = clamp01((n - i) * 1.4);
       p.set(sstep(0, 1, k) * (1 + 0.25 * Math.sin(Math.PI * clamp01(k))), t + i, 1);
       p.g.position.copy(p.home).add(V(0, 0.07 * Math.sin(t * 2.2 + i), 0));
       p.g.rotation.set(0, 0.2 * Math.sin(t + i), 0.08 * Math.sin(t * 1.4 + i));
-      p.g.scale.setScalar(0.85);
+      p.g.scale.setScalar(0.45);
     });
   };
   set(0);

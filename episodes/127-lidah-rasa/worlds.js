@@ -88,8 +88,11 @@ export function buildKitchen127() {
   // tissue held to the nose
   const tissue = new THREE.Group();
   s.add(tissue);
-  add(tissue, new THREE.SphereGeometry(0.075, 14, 10), std(0xffffff, 0.9), [0, 0, 0], [0, 0, 0], [1.2, 0.9, 0.55], false);
-  for (let i = 0; i < 3; i++) add(tissue, new THREE.ConeGeometry(0.04, 0.07, 6), std(0xffffff, 0.9), [(i - 1) * 0.05, -0.07, 0], [Math.PI, 0, (i - 1) * 0.4], [1, 1, 0.5], false);
+  const tisGeo = new THREE.PlaneGeometry(0.2, 0.17, 6, 6);
+  const tp = tisGeo.attributes.position;
+  for (let i = 0; i < tp.count; i++) tp.setZ(i, 0.025 * Math.sin(tp.getX(i) * 40) * Math.cos(tp.getY(i) * 30) + 0.03 * (1 - (tp.getX(i) / 0.1) ** 2));
+  tisGeo.computeVertexNormals();
+  add(tissue, tisGeo, std(0xffffff, 0.95, { side: THREE.DoubleSide, emissive: 0xffffff, emissiveIntensity: 0.15 }), [0, 0, 0], [0, 0, 0.15], [1, 1, 1], false);
   // a tissue box on the counter
   const box = new THREE.Group();
   box.position.set(0.55, ISLAND_TOP, -0.6);
@@ -97,7 +100,12 @@ export function buildKitchen127() {
   add(box, new RoundedBoxGeometry(0.32, 0.16, 0.2, 2, 0.02), std(0x7a5cf0, 0.5), [0, 0.08, 0]);
   add(box, new THREE.ConeGeometry(0.05, 0.1, 6), std(0xffffff, 0.9), [0, 0.19, 0], [0, 0, 0], [1.4, 1, 0.6], false);
 
-  const set = (t, { smellK = 0, nose = V(0, -9, 0), blocked = 0, tissueK = 0, tissueAt = null, soupK = 0, sugarLess = 0 } = {}) => {
+  // a red, blocked nose (a cold)
+  const red = add(s, new THREE.SphereGeometry(0.042, 16, 12), std(0xff5a5a, 0.4, { emissive: 0xc02020, emissiveIntensity: 0.3 }), [0, 0, 0], [0, 0, 0], [1.15, 0.85, 0.9], false);
+  const set = (t, { smellK = 0, nose = V(0, -9, 0), blocked = 0, tissueK = 0, tissueAt = null, soupK = 0, sugarLess = 0, redNose = 0, noseAt = null } = {}) => {
+    red.visible = redNose > 0.01 && !!noseAt;
+    if (noseAt) red.position.copy(noseAt);
+    red.scale.set(1.15 * redNose, 0.85 * redNose, 0.9 * redNose);
     soup.visible = soupK > 0;
     const top = SOUP_AT.clone().add(V(0, 0.14, 0));
     wisps.forEach((m, i) => {
@@ -121,7 +129,7 @@ export function buildKitchen127() {
     tissue.visible = tissueK > 0.01;
     if (tissueAt) tissue.position.copy(tissueAt);
     tissue.scale.setScalar(Math.max(0.01, tissueK));
-    tissue.lookAt(V(tissue.position.x, tissue.position.y, tissue.position.z + 5));
+    tissue.lookAt(V(tissue.position.x - 1.5, tissue.position.y + 1, tissue.position.z + 5));
     // less sugar and salt: the piles shrink a little
     const p = 1 - 0.55 * sugarLess;
     sugar.pile.scale.set(p, 0.32 * p, p);
@@ -356,7 +364,20 @@ export function buildSignal() {
     s.add(b);
   }
   // a small tongue at the bottom, tip towards the camera
-  const tongue = add(s, tongueGeo(), std(0xf27a8e, 0.5), [0, -0.9, -0.6], [0.75, 0, 0], [0.55, 0.55, 0.55]);
+  const tongue = new THREE.Group();
+  tongue.position.set(0, -1.0, -0.6);
+  tongue.rotation.set(1.1, 0, 0);
+  tongue.scale.setScalar(0.55);
+  s.add(tongue);
+  add(tongue, tongueGeo(), std(0xf27a8e, 0.5), [0, 0, 0]);
+  const dotM = std(0xffa6b6, 0.45);
+  for (let i = 0, n = 0; i < 900 && n < 160; i++) {
+    const x = (R() - 0.5) * 4.2, z = (R() - 0.5) * 6.2;
+    const y = tongueTop(x, z);
+    if (y === null || y < 0.12) continue;
+    add(tongue, new THREE.SphereGeometry(0.06 + R() * 0.04, 8, 6), dotM, [x, y + 0.02, z], [0, 0, 0], [1, 1, 1], false);
+    n++;
+  }
   const bud = add(s, new THREE.SphereGeometry(0.16, 20, 14), std(0xffd23a, 0.35, { emissive: 0xffa000, emissiveIntensity: 0.6 }), [0, 0, 0], [0, 0, 0], [1, 0.7, 1], false);
   tongue.updateMatrixWorld(true);
   bud.position.copy(tongue.localToWorld(V(0.6, tongueTop(0.6, 1.0) + 0.05, 1.0)));

@@ -70,23 +70,23 @@ export function buildRoom124() {
   const towel = new THREE.Group();
   torso.add(towel);
   const tm = std(0xffffff, 0.95, { map: towelTex, side: THREE.DoubleSide });
-  const gap = 0.55;
-  add(towel, new THREE.CylinderGeometry(0.66, 0.78, 0.85, 36, 1, true, gap, Math.PI * 2 - gap * 2), tm, [0, 0.58, 0]);
-  add(towel, new THREE.SphereGeometry(0.66, 36, 12, Math.PI / 2 + gap, Math.PI * 2 - gap * 2, 0, Math.PI / 2), tm, [0, 1.0, 0], [0, 0, 0], [1.22, 0.55, 1.0]);
-  add(towel, new THREE.TorusGeometry(0.36, 0.1, 10, 28), std(0x7fd0ff, 0.95), [0, 1.08, -0.02], [Math.PI / 2 + 0.25, 0, 0]);
+  const gap = 0.8;
+  add(towel, new THREE.CylinderGeometry(0.6, 0.63, 0.66, 36, 1, true, gap, Math.PI * 2 - gap * 2), tm, [0, 0.7, 0]);
+  add(towel, new THREE.SphereGeometry(0.6, 36, 12, Math.PI / 2 + gap, Math.PI * 2 - gap * 2, 0, Math.PI / 2), tm, [0, 1.02, 0], [0, 0, 0], [1.2, 0.5, 0.98]);
+  add(towel, new THREE.TorusGeometry(0.33, 0.08, 10, 28), std(0x7fd0ff, 0.95), [0, 1.1, -0.04], [Math.PI / 2 + 0.25, 0, 0]);
   const towelSh = [];
   for (const s of [-1, 1]) {
-    add(towel, new THREE.BoxGeometry(0.26, 0.85, 0.08), tm, [s * 0.36, 0.62, 0.62], [0.12, 0, s * 0.08]);
-    towelSh.push(add(arms[s < 0 ? 'R' : 'L'].shoulder, new THREE.SphereGeometry(0.22, 16, 12), tm, [0, 0.02, 0], [0, 0, 0], [1.05, 0.9, 1.05]));
+    add(towel, new THREE.BoxGeometry(0.22, 0.8, 0.07), tm, [s * 0.3, 0.68, 0.5], [0.22, 0, s * 0.06]);
+    towelSh.push(add(arms[s < 0 ? 'R' : 'L'].shoulder, new THREE.SphereGeometry(0.2, 16, 12), tm, [0, 0.03, 0], [0, 0, 0], [1.0, 0.85, 1.0]));
   }
   // water drops sitting in the hair, and drips falling
-  const dropM = new THREE.MeshPhysicalMaterial({ color: 0x9fe0ff, roughness: 0.05, transparent: true, opacity: 0.85, clearcoat: 1, emissive: 0x1a6aa0, emissiveIntensity: 0.3 });
+  const dropM = new THREE.MeshPhysicalMaterial({ color: 0xd8f4ff, roughness: 0.02, transparent: true, opacity: 0.7, clearcoat: 1, emissive: 0x3a8ac0, emissiveIntensity: 0.35 });
   const hairDrops = [];
   const R = rng(124);
-  for (let i = 0; i < 9; i++) {
-    const a = -1.2 + (i / 8) * 2.4, el = 0.55 + R() * 0.35;
+  for (let i = 0; i < 6; i++) {
+    const a = -1.1 + (i / 5) * 2.2, el = 0.5 + R() * 0.35;
     const p = V(Math.sin(a) * Math.cos(el) * 0.92, Math.sin(el) * 0.92 + 0.05, Math.cos(a) * Math.cos(el) * 0.88);
-    hairDrops.push(add(head, new THREE.SphereGeometry(0.05 + R() * 0.03, 12, 10), dropM, p.toArray(), [0, 0, 0], [1, 1.25, 1], false));
+    hairDrops.push(add(head, new THREE.SphereGeometry(0.035 + R() * 0.015, 12, 10), dropM, p.toArray(), [0, 0, 0], [1, 1.2, 1], false));
   }
   const drips = Array.from({ length: 4 }, () => add(w.scene, new THREE.SphereGeometry(0.035, 10, 8), dropM, [0, 0, 0], [0, 0, 0], [1, 1.4, 1], false));
   const dripFrom = [V(-0.75, 0.1, 0.35), V(0.8, 0.0, 0.3), V(-0.4, -0.55, 0.55), V(0.5, 0.45, 0.6)];
@@ -164,6 +164,18 @@ const flakeTex = canvasTex(128, 128, (g, w) => {
     g.stroke();
   }
 });
+// a yellow lightning bolt facing +z
+export function makeBolt() {
+  const sh = new THREE.Shape();
+  [[0.05, 0.6], [0.36, 0.6], [0.14, 0.12], [0.38, 0.12], [-0.2, -0.62], [-0.02, -0.06], [-0.26, -0.06]].forEach(([x, y], i) => (i ? sh.lineTo(x, y) : sh.moveTo(x, y)));
+  sh.closePath();
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: 0.06, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03, bevelSegments: 1 });
+  const g = new THREE.Group();
+  add(g, geo, new THREE.MeshBasicMaterial({ color: 0xffe14a }), [0, 0, 0.05], [0, 0, 0], [1, 1, 1], false);
+  add(g, geo, new THREE.MeshBasicMaterial({ color: 0xff7a1a }), [0, 0, 0], [0, 0, 0], [1.25, 1.18, 1], false);
+  g.renderOrder = 9;
+  return g;
+}
 // a capsule between two points
 function limb(parent, a, b, r, mat, shadow = false) {
   const len = a.distanceTo(b);
@@ -184,8 +196,6 @@ export function buildBody124() {
   const fill = new THREE.DirectionalLight(0xdcecff, 0.6);
   fill.position.set(-6, 2, 6);
   scene.add(fill);
-  // floor disc
-  add(scene, new THREE.CylinderGeometry(3.2, 3.3, 0.2, 48), std(0xffffff, 0.8, { transparent: true, opacity: 0.6 }), [0, -0.5, 0], [0, 0, 0], [1, 1, 1], false);
   // glassy body
   const skin = new THREE.MeshPhysicalMaterial({ color: 0xbfe6ff, roughness: 0.15, transparent: true, opacity: 0.3, depthWrite: false, clearcoat: 1, side: THREE.DoubleSide });
   const body = new THREE.Group();
@@ -227,7 +237,7 @@ export function buildBody124() {
     for (let i = 0; i < 3; i++) add(g, new THREE.TorusGeometry(r * 1.01, 0.012, 6, 24), stripeM, [0, (i - 1) * len * 0.3, 0], [Math.PI / 2, 0, 0], [1, 1, 1], false);
     const mid = g.position.clone();
     const curve = new THREE.CatmullRomCurve3([BRAIN.clone().add(V(0, -0.5, -0.2)), V(0, 4.3, -0.32), from, mid.clone().lerp(from, 0.35), mid]);
-    add(body, new THREE.TubeGeometry(curve, 60, 0.045, 6), nerveM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
+    add(body, new THREE.TubeGeometry(curve, 60, 0.06, 6), nerveM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
     muscles.push({ g, curve, mid, r });
   };
   for (const s of [-1, 1]) {
@@ -240,20 +250,17 @@ export function buildBody124() {
   }
   // lightning sparks
   const sparks = muscles.map(() => {
-    const g = new THREE.Group();
-    const a = glow(0xfff2a0, 0.9, 1);
-    const b = glow(0xffffff, 0.35, 1);
-    g.add(a, b);
+    const g = makeBolt();
     body.add(g);
     return g;
   });
   // heat waves rising from the muscles
   const waveM = new THREE.MeshBasicMaterial({ color: 0xff8a2a, transparent: true, opacity: 0, depthWrite: false });
   const wavePts = Array.from({ length: 30 }, (_, i) => V(0.16 * Math.sin((i / 29) * Math.PI * 4), (i / 29) * 1.1, 0));
-  const waveGeo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(wavePts), 40, 0.05, 6);
+  const waveGeo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(wavePts), 40, 0.065, 6);
   const waves = [];
   muscles.forEach((m, i) => {
-    for (let k = 0; k < 2; k++) {
+    for (let k = 0; k < 1; k++) {
       const w = add(body, waveGeo, waveM.clone(), [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
       w.renderOrder = 8;
       w.userData = { base: m.mid.clone().add(V(0, 0, 0.5)), ph: (i * 0.37 + k * 0.5) % 1 };
@@ -305,7 +312,8 @@ export function buildBody124() {
       const u = ((t * 0.9 + i * 0.137) % 1);
       s.visible = msg > 0.01;
       s.position.copy(muscles[i].curve.getPoint(u));
-      s.scale.setScalar(msg * (0.8 + 0.4 * Math.sin(t * 30 + i)));
+      s.scale.setScalar(0.8 * msg * (0.85 + 0.2 * Math.sin(t * 30 + i)));
+      s.rotation.z = 0.3 * Math.sin(t * 9 + i);
     });
     waves.forEach((w) => {
       const u = ((t * 0.55 + w.userData.ph) % 1);
@@ -343,7 +351,7 @@ export function buildMuscle124() {
   key.position.set(2, 6, 8);
   scene.add(key);
   const arm = new THREE.Group();
-  arm.rotation.z = 0.35;
+  arm.rotation.z = 0.18;
   scene.add(arm);
   // see-through skin
   const skin = new THREE.MeshPhysicalMaterial({ color: 0xffd8c0, roughness: 0.2, transparent: true, opacity: 0.25, depthWrite: false, clearcoat: 1, side: THREE.DoubleSide });
@@ -375,13 +383,12 @@ export function buildMuscle124() {
   const nerve = new THREE.CatmullRomCurve3([V(-0.6, 4.2, 0.3), V(-0.4, 2.6, 0.4), V(0.0, 1.3, 0.5), V(0.1, 0.85, 0.45)]);
   add(arm, new THREE.TubeGeometry(nerve, 40, 0.07, 8), nerveM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
   const sparks = [0, 1, 2].map(() => {
-    const g = new THREE.Group();
-    g.add(glow(0xfff2a0, 1.0, 1), glow(0xffffff, 0.4, 1));
+    const g = makeBolt();
     arm.add(g);
     return g;
   });
   const set = (t, { c = 0, msg = 0, shake = 0 } = {}) => {
-    const L = 1 - 0.24 * c, Rr = 1 + 0.32 * c;
+    const L = 1 - 0.3 * c, Rr = 1 + 0.42 * c;
     fibres.forEach(({ m, y, z }) => {
       m.scale.set(Rr, L, Rr);
       m.position.set(0, y * (1 + 0.25 * c), z * (1 + 0.25 * c));
@@ -398,8 +405,9 @@ export function buildMuscle124() {
     sparks.forEach((s, i) => {
       const u = ((t * 1.6 + i / 3) % 1);
       s.visible = msg > 0.01;
-      s.position.copy(nerve.getPoint(u));
-      s.scale.setScalar(msg);
+      s.position.copy(nerve.getPoint(u)).add(V(0, 0, 0.15));
+      s.scale.setScalar(0.7 * msg);
+      s.rotation.z = -0.35 + 0.25 * Math.sin(t * 9 + i);
     });
   };
   set(0);
@@ -422,7 +430,7 @@ export function buildSkin124() {
   add(scene, new THREE.BoxGeometry(WX, 1.4, WZ), std(0xf4a8a8, 0.7), [0, -1.0, 0], [0, 0, 0], [1, 1, 1], false);
   add(scene, new THREE.BoxGeometry(WX, 0.6, WZ), std(0xfff0c8, 0.8), [0, -2.0, 0], [0, 0, 0], [1, 1, 1], false);
   // hairs on little bumps
-  const hairM = std(0x3a2618, 0.6);
+  const hairM = std(0x5a3a24, 0.6);
   const bumpM = std(0xe39a70, 0.6, { emissive: 0x3a1608, emissiveIntensity: 0.15 });
   const hairs = [];
   const R = rng(1241);
@@ -436,7 +444,7 @@ export function buildSkin124() {
     const tilt = new THREE.Group();
     piv.add(tilt);
     const len = 0.85 + R() * 0.25;
-    add(tilt, new THREE.CylinderGeometry(0.022, 0.035, len, 8), hairM, [0, len / 2, 0], [0, 0, 0], [1, 1, 1], false);
+    add(tilt, new THREE.CylinderGeometry(0.028, 0.042, len, 8), hairM, [0, len / 2, 0], [0, 0, 0], [1, 1, 1], false);
     hairs.push({ bump, tilt, piv, len });
   }
   // the warm air layer held by the hairs
