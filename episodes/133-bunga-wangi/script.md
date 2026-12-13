@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (36.5 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E133_Kenapa_Bunga_Berbau_Wangi.mp4`
+Video: `output/TheCuriousAffan_E133_Kenapa_Bunga_Berbau_Wangi.mp4` (39.79 s, 1080×1920)
 Bina semula: `episodes/133-bunga-wangi/make.sh`
 
 Struktur: hook (bunga ni wangi sangat) → bunga perlukan lebah dan rama-rama untuk bawa debunga ke bunga lain → bau wangi macam jemputan: mari sini, ada nektar manis → lebah hinggap, debunga melekat di badannya dan dibawa ke bunga seterusnya → tahu tak: bunga Rafflesia berbau busuk untuk memanggil lalat → penutup (jangan petik bunga di taman).
