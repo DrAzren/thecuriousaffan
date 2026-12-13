@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (36.8 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E134_Macam_Mana_Lif_Boleh_Naik_dan_Turun.mp4`
+Video: `output/TheCuriousAffan_E134_Macam_Mana_Lif_Boleh_Naik_dan_Turun.mp4` (40.17 s, 1080×1920)
 Bina semula: `episodes/134-lif/make.sh`
 
 Struktur: hook (tekan butang, lif bawa kita naik) → lif tergantung pada kabel besi yang sangat kuat → kabel melalui roda besar di atas, hujung satu lagi diikat pada pemberat → motor memusingkan roda: pemberat turun, lif naik → tahu tak: brek keselamatan mencengkam rel kalau ada masalah → penutup (jangan main butang lif).
