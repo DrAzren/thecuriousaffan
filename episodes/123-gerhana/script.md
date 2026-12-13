@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (45.3 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!", "Siang-siang", "Tahu tak?" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E123_Apa_Itu_Gerhana_Matahari.mp4`
+Video: `output/TheCuriousAffan_E123_Apa_Itu_Gerhana_Matahari.mp4` (48.9 s, 1080×1920)
 Bina semula: `episodes/123-gerhana/make.sh`
 
 Struktur: hook (siang-siang di taman, langit tiba-tiba gelap) → soalan → bulan mengelilingi Bumi, Bumi mengelilingi matahari → bulan lalu betul-betul di antara matahari dan Bumi → bulan menutup matahari, bayang bulan jatuh ke Bumi, siang gelap seketika → Tahu tak: matahari 400 kali lebih besar tapi 400 kali lebih jauh → rumusan → tip keselamatan (cermin mata khas) → soalan penutup.
