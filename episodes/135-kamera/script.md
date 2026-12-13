@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (37.7 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!", "Klik!" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E135_Macam_Mana_Kamera_Ambil_Gambar.mp4`
+Video: `output/TheCuriousAffan_E135_Macam_Mana_Kamera_Ambil_Gambar.mp4` (40.99 s, 1080×1920)
 Bina semula: `episodes/135-kamera/make.sh`
 
 Struktur: hook (klik! gambar Affan masuk dalam kamera) → cahaya dari objek masuk melalui kanta kamera → kanta membengkokkan cahaya supaya gambar jatuh tepat di atas sensor → sensor ada jutaan titik kecil yang merekod warna dan cahaya, jadilah gambar → tahu tak: mata pun macam kamera, ada kanta dan retina → penutup (minta izin dulu sebelum ambil gambar orang).
