@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (36.7 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E131_Kenapa_Flamingo_Warna_Merah_Jambu.mp4`
+Video: `output/TheCuriousAffan_E131_Kenapa_Flamingo_Warna_Merah_Jambu.mp4` (40.03 s, 1080×1920)
 Bina semula: `episodes/131-flamingo/make.sh`
 
 Struktur: hook (burung flamingo warna merah jambu) → anak flamingo menetas dengan bulu kelabu → flamingo makan udang kecil dan alga yang ada pigmen oren dan merah → pigmen masuk ke dalam bulu, flamingo bertukar merah jambu → tahu tak: flamingo suka berdiri dengan satu kaki, walaupun ketika tidur → penutup (makan makanan berkhasiat).

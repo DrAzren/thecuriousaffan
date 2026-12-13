@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (36.2 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E116_Kenapa_Ketam_Berjalan_Mengiring.mp4`
+Video: `output/TheCuriousAffan_E116_Kenapa_Ketam_Berjalan_Mengiring.mp4` (39.50 s, 1080×1920)
 Bina semula: `episodes/116-ketam-mengiring/make.sh`
 
 Struktur: hook (ketam jalan mengiring di pantai) → sendi kaki ketam membengkok ke tepi, bukan ke depan macam kaki kita → jadi paling mudah dan paling laju bergerak ke sisi → badan leper dan lebar, senang menyelit di celah batu → tahu tak: ketam askar boleh berjalan ke depan, macam kita → penutup (jangan pegang ketam, nanti kena sepit).

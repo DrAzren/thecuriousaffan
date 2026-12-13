@@ -1,9 +1,9 @@
 # Episode 128: Kenapa lembu asyik mengunyah?
 
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
-Narasi: `audio/narration.mp3`
+Narasi: `audio/narration.mp3` (36.8 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit)
-Video: `output/TheCuriousAffan_E128_Kenapa_Lembu_Asyik_Mengunyah.mp4`
+Video: `output/TheCuriousAffan_E128_Kenapa_Lembu_Asyik_Mengunyah.mp4` (40.1 s, 1080×1920)
 Bina semula: `episodes/128-lembu-kunyah/make.sh`
 
 Struktur: hook (lembu asyik mengunyah, tak berhenti) → perut lembu ada empat bahagian → rumput ditelan dan dilembutkan dalam bahagian perut pertama → rumput dikeluarkan semula ke mulut dan dikunyah lagi: memamah biak → tahu tak: lembu boleh mengunyah sampai lapan jam sehari → penutup (kunyah makanan sampai lumat).

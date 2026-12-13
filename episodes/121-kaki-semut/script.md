@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (43.2 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" dan "Saraf" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E121_Kenapa_Kaki_Rasa_Semut_Semut.mp4`
+Video: `output/TheCuriousAffan_E121_Kenapa_Kaki_Rasa_Semut_Semut.mp4` (46.5 s, 1080×1920)
 Bina semula: `episodes/121-kaki-semut/make.sh`
 
 Struktur: hook (lepas duduk bersila, kaki Affan rasa semut-semut) → duduk bersila lama, saraf di kaki tertekan → mesej dari kaki ke otak tersekat, kaki rasa kebas → bila bangun, saraf hidup semula dan hantar banyak mesej sekali gus, rasa macam semut menggigit → tahu tak: saraf ialah wayar halus yang membawa mesej antara badan dan otak → penutup (kalau kaki kebas, gerakkan perlahan-lahan).
