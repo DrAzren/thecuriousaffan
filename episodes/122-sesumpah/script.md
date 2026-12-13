@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (38.8 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E122_Kenapa_Sesumpah_Boleh_Tukar_Warna.mp4`
+Video: `output/TheCuriousAffan_E122_Kenapa_Sesumpah_Boleh_Tukar_Warna.mp4` (42.1 s, 1080×1920)
 Bina semula: `episodes/122-sesumpah/make.sh`
 
 Struktur: hook (sesumpah ni tukar warna) → bawah kulit sesumpah ada sel yang penuh dengan kristal yang sangat kecil → bila tenang, kristal duduk rapat dan memantulkan warna hijau → bila teruja, kristal menjauh dan memantulkan warna kuning, oren dan merah → tahu tak: sesumpah tukar warna untuk berbual dengan sesumpah lain → penutup (tengok haiwan dari jauh, jangan tangkap).
