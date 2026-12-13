@@ -115,7 +115,7 @@ createEpisode({
         K.pinTag('roda', 'RODA BESAR', scr(WHEEL.clone().add(V(0, WR + 0.6, 0))), t, T.roda, T.hujung - 0.4, { bg: COL.RED }, 0);
         K.topTag('atas', 'DI ATAS ⬆️', t, T.atas - 0.1, T.hujung - 0.4, COL.BLUE);
         K.topTag('hujung', 'HUJUNG SATU LAGI... ⬇️', t, T.hujung, T.pemberat - 0.06, COL.PURPLE);
-        K.pinTag('pemberat', 'PEMBERAT 🏋️', scr(w.clone().add(V(-0.1, -1.2, 0.3))), t, T.pemberat, T.s3[0] - 0.06, { bg: COL.PURPLE }, 0);
+        K.pinTag('pemberat', 'PEMBERAT 🏋️', scr(w.clone().add(V(0, 1.5, 0.3))), t, T.pemberat, T.s3[0] - 0.06, { bg: COL.PURPLE }, 0);
         return sh;
       }],
       // "Motor memusingkan roda. Pemberat turun, lif naik!"
@@ -126,13 +126,14 @@ createEpisode({
         camMove(t, T.s3[0], T.tahu[0], [0.9, 9.6, 24.0], [-0.25, 9.3, 0], [0.8, 9.5, 22.8], [-0.25, 9.3, 0], 48);
         K.flash(1 - inv(T.s3[0] - 0.04, T.s3[0] + 0.22, t));
         K.pinTag('motor', 'MOTOR ⚙️', scr(WHEEL.clone().add(V(2.4, -0.6, 0))), t, T.s3[0] + 0.1, T.pemberat3 - 0.06, { bg: COL.GREEN }, 0);
-        K.topTag('pusing', 'MEMUSINGKAN RODA 🔄', t, T.memusingkan - 0.1, T.pemberat3 - 0.06, COL.GREEN);
+        K.topTag('pusing', 'MOTOR MEMUSINGKAN RODA 🔄', t, T.memusingkan - 0.1, T.tahu[0] - 0.06, COL.GREEN);
         const w = sh.cwAt(), c = sh.carAt();
         const ka = easeOut(inv(T.pemberat3 - 0.1, T.pemberat3 + 0.4, t));
         if (t > T.pemberat3 - 0.1) K.arrow(scr(w.clone().add(V(1.0, 0.8, 0))), scr(w.clone().add(V(1.0, -1.6, 0))), ka, COL.PURPLE);
         const kb = easeOut(inv(T.lif3 - 0.1, T.lif3 + 0.4, t));
         if (t > T.lif3 - 0.1) K.arrow(scr(c.clone().add(V(-1.6, -1.2, 0))), scr(c.clone().add(V(-1.6, 1.4, 0))), kb, COL.GREEN);
-        K.bubble('turun', 'PEMBERAT TURUN,\nLIF NAIK!', t, T.pemberat3, T.tahu[0] - 0.06, 430, 96, LIFT);
+        K.pinTag('turun', 'PEMBERAT TURUN ⬇️', scr(w.clone().add(V(0.6, 1.6, 0))), t, T.pemberat3, T.tahu[0] - 0.06, { bg: COL.PURPLE }, 0);
+        K.pinTag('naik3', 'LIF NAIK! ⬆️', scr(c.clone().add(V(-0.4, 2.2, 0))), t, T.lif3, T.tahu[0] - 0.06, { bg: COL.GREEN }, 0);
         return sh;
       }],
       // "Tahu tak? Lif ada brek keselamatan yang mencengkam rel, kalau ada masalah!"

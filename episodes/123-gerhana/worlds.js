@@ -73,7 +73,7 @@ export function buildPark123() {
   setEclipse(0, 0);
   // eclipse glasses on Affan's head
   const glasses = makeEclipseGlasses();
-  glasses.position.set(0, 0.0, 0.97);
+  glasses.position.set(0, -0.1, 0.95);
   glasses.visible = false;
   w.aff.parts.head.add(glasses);
   return { ...w, moonDisk: moon, setEclipse, glasses };
@@ -112,7 +112,7 @@ export function buildSpace123() {
   // the moon's shadow: a dark cone to the earth and a dark spot on it
   const beamM = new THREE.MeshBasicMaterial({ color: 0xffe08a, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending });
   const beam = add(scene, new THREE.CylinderGeometry(1, 1, 1, 32, 1, true), beamM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
-  const coneM = new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0, depthWrite: false });
+  const coneM = new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide });
   const cone = add(scene, new THREE.ConeGeometry(1, 1, 32, 1, true), coneM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
   cone.renderOrder = 3;
   const spotM = new THREE.MeshBasicMaterial({ color: 0x000008, transparent: true, opacity: 0, depthWrite: false });
@@ -156,15 +156,15 @@ export function buildSpace123() {
     beam.scale.set(EARTH_R * 0.95, eL - SUN_R, EARTH_R * 0.95);
     beamM.opacity = 0.16 * beamK;
     beam.visible = beamK > 0.01;
-    coneM.opacity = 0.55 * shadow;
+    coneM.opacity = 0.62 * shadow;
     cone.visible = shadow > 0.01;
     const n = M.clone().sub(E).normalize();
     spot.position.copy(E);
     spot.quaternion.setFromUnitVectors(V(0, 1, 0), n);
     spotHalo.position.copy(E);
     spotHalo.quaternion.setFromUnitVectors(V(0, 1, 0), n);
-    spotM.opacity = 0.85 * shadow;
-    spotHalo.material.opacity = 0.35 * shadow;
+    spotM.opacity = 0.92 * shadow;
+    spotHalo.material.opacity = 0.45 * shadow;
     spot.visible = spotHalo.visible = shadow > 0.01;
     [stars, stars2].forEach((s) => s.userData.update(t));
   };
@@ -175,7 +175,7 @@ export function buildSpace123() {
 // ------------------------------------------------------------- size schematic
 // Earth at the bottom, a small Moon near it and a big Sun far above, both
 // filling the same angle seen from the Earth (not to scale).
-export const SC = { E: V(0, -5.0, 0), M: V(0, -3.4, 0), S: V(0, 8.1, 0), mR: 0.22, sR: 1.8 };
+export const SC = { E: V(0, -7.87, 0), M: V(0, -3.13, 0), S: V(0, 3.6, 0), mR: 0.62, sR: 1.5 };
 export function buildScale() {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x0a1030);
@@ -194,16 +194,20 @@ export function buildScale() {
   moon.position.copy(SC.M);
   scene.add(moon);
   // the earth, seen as a big curve at the bottom, with an eye looking up
-  const earth = add(scene, new THREE.SphereGeometry(4, 64, 40), new THREE.MeshStandardMaterial({ map: earthTex(), roughness: 0.8, emissive: 0x0a1a3a, emissiveIntensity: 0.5 }), [0, SC.E.y - 4.05, 0], [0.3, 2.2, 0], [1, 1, 1], false);
+  const earth = add(scene, new THREE.SphereGeometry(4, 64, 40), new THREE.MeshStandardMaterial({ map: earthTex(), roughness: 0.8, emissive: 0x0a1a3a, emissiveIntensity: 0.5 }), [0, SC.E.y - 4.1, 0], [0.3, 2.2, 0], [1, 1, 1], false);
   const eye = new THREE.Group();
-  eye.position.copy(SC.E).add(V(0, 0.05, 0.3));
+  eye.position.copy(SC.E).add(V(0, 0.05, 1.2));
   scene.add(eye);
-  add(eye, new THREE.SphereGeometry(0.2, 24, 16), std(0xffffff, 0.3), [0, 0, 0], [0, 0, 0], [1, 1, 1], false);
-  add(eye, new THREE.SphereGeometry(0.11, 20, 12), std(0x3a2414, 0.3), [0, 0.1, 0.08], [0, 0, 0], [1, 1, 1], false);
+  const flat = (c) => new THREE.MeshBasicMaterial({ color: c });
+  add(eye, new THREE.CircleGeometry(1, 40), flat(0x1a1a2a), [0, 0, 0], [0, 0, 0], [0.42, 0.27, 1], false);
+  add(eye, new THREE.CircleGeometry(1, 40), flat(0xffffff), [0, 0, 0.01], [0, 0, 0], [0.37, 0.22, 1], false);
+  add(eye, new THREE.CircleGeometry(1, 32), flat(0x5a3a1a), [0, 0.06, 0.02], [0, 0, 0], [0.15, 0.15, 1], false);
+  add(eye, new THREE.CircleGeometry(1, 32), flat(0x000000), [0, 0.08, 0.03], [0, 0, 0], [0.07, 0.07, 1], false);
+  add(eye, new THREE.CircleGeometry(1, 20), flat(0xffffff), [0.04, 0.12, 0.04], [0, 0, 0], [0.03, 0.03, 1], false);
   // sight lines from the eye past the moon's edges to the sun's edges
   const lineM = new THREE.MeshBasicMaterial({ color: 0xffe066, transparent: true, opacity: 0 });
   const lines = [-1, 1].map((sd) => {
-    const from = SC.E.clone().add(V(0, 0.15, 0.3));
+    const from = SC.E.clone().add(V(0, 0.12, 0.3));
     const to = SC.S.clone().add(V(sd * SC.sR * 0.98, 0, 0.3));
     const d = to.clone().sub(from);
     const m = add(scene, new THREE.CylinderGeometry(0.035, 0.035, 1, 8), lineM, from.clone().addScaledVector(d, 0.5).toArray(), [0, 0, 0], [1, d.length(), 1], false);
@@ -220,8 +224,8 @@ export function buildScale() {
     add(g, new THREE.ConeGeometry(0.18, 0.3, 12), m, [x, y0 + 0.15, 0.3], [Math.PI, 0, 0], [1, 1, 1], false);
     return g;
   };
-  const barMoon = bar(1.0, SC.E.y + 0.2, SC.M.y, barM[0]);
-  const barSun = bar(2.9, SC.E.y + 0.2, SC.S.y - 0.2, barM[1]);
+  const barMoon = bar(1.25, SC.E.y + 0.35, SC.M.y, barM[0]);
+  const barSun = bar(3.55, SC.E.y + 0.35, SC.S.y, barM[1]);
   const set = (t, { lineK = 0, moonBar = 0, sunBar = 0, grow = 1 } = {}) => {
     lineM.opacity = lineK;
     lines.forEach((l) => (l.visible = lineK > 0.01));
