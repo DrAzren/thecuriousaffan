@@ -1,9 +1,9 @@
 # Episode 118: Kenapa rambut Atuk jadi putih?
 
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
-Narasi: `audio/narration.mp3`
+Narasi: `audio/narration.mp3` (39.16 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit)
-Video: `output/TheCuriousAffan_E118_Kenapa_Rambut_Atuk_Jadi_Putih.mp4`
+Video: `output/TheCuriousAffan_E118_Kenapa_Rambut_Atuk_Jadi_Putih.mp4` (42.43 s, 1080×1920)
 Bina semula: `episodes/118-rambut-putih/make.sh`
 
 Struktur: hook (rambut Atuk putih, rambut Affan hitam) → rambut dapat warna daripada pigmen, namanya melanin → pigmen dibuat oleh sel-sel kecil di akar rambut → bila makin tua, sel makin kurang; rambut baru tumbuh tanpa warna, jadi nampak putih → tahu tak: rambut tumbuh lebih kurang satu sentimeter setiap bulan → penutup (sayangi Atuk dan Nenek).
