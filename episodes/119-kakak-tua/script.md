@@ -1,9 +1,9 @@
 # Episode 119: Kenapa burung kakak tua boleh bercakap?
 
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
-Narasi: `audio/narration.mp3`
+Narasi: `audio/narration.mp3` (39.89 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit)
-Video: `output/TheCuriousAffan_E119_Kenapa_Burung_Kakak_Tua_Boleh_Bercakap.mp4`
+Video: `output/TheCuriousAffan_E119_Kenapa_Burung_Kakak_Tua_Boleh_Bercakap.mp4` (43.19 s, 1080×1920)
 Bina semula: `episodes/119-kakak-tua/make.sh`
 
 Struktur: hook (burung kakak tua cakap helo) → kakak tua hidup berkumpulan dan suka meniru bunyi kawan-kawannya → bila tinggal dengan manusia, ia tiru suara kita supaya rasa macam satu keluarga → lidahnya tebal dan bulat, jadi boleh bentuk bunyi macam perkataan → tahu tak: kakak tua kelabu bernama Alex tahu lebih seratus perkataan → penutup (sayangi haiwan peliharaan).
