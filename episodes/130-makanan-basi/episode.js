@@ -156,8 +156,8 @@ createEpisode({
   },
   thumbnail: (K) => {
     const { V } = K;
-    micro.set(18.0, { gen: 2.0, roamK: 0 });
-    K.lookCam(V(MC.x + 0.3, MC.y + 0.2, MC.z + 7.2), V(MC.x, MC.y - 0.6, MC.z), 50);
+    micro.set(18.0, { gen: 3.0, roamK: 0 });
+    K.lookCam(V(MC.x + 0.3, MC.y + 0.1, MC.z + 9.0), V(MC.x, MC.y - 0.5, MC.z), 50);
     return { world: micro, badge: 'EPISOD 130', title: 'KENAPA MAKANAN', title2: 'BOLEH BASI?', style2: STALE, size1: 100, size2: 120, y: 250 };
   },
 });

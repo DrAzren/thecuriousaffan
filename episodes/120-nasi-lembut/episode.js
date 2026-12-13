@@ -69,7 +69,7 @@ createEpisode({
       [T.hook[0] - 0.04, T.q[0] - 0.04, (t) => {
         setKitchen(t, { yaw: -0.4, headYaw: -0.3, headPitch: 0.25, lookX: -0.5, lookY: -0.5, smile: 0.8 });
         kt.set(t, { tap: t < T.tapi - 0.1 ? 1 : 0, squish: t > T.tapi + 0.2 ? 1 : 0 });
-        camMove(t, T.hook[0], T.q[0], [bowlMid.x + 0.1, bowlMid.y + 1.75, bowlMid.z + 1.4], [bowlMid.x, bowlMid.y + 0.05, bowlMid.z], [bowlMid.x + 0.05, bowlMid.y + 1.6, bowlMid.z + 1.2], [bowlMid.x, bowlMid.y + 0.1, bowlMid.z], 46);
+        camMove(t, T.hook[0], T.q[0], [bowlMid.x + 0.1, bowlMid.y + 1.3, bowlMid.z + 2.7], [bowlMid.x, bowlMid.y + 0.35, bowlMid.z], [bowlMid.x + 0.05, bowlMid.y + 1.2, bowlMid.z + 2.35], [bowlMid.x, bowlMid.y + 0.35, bowlMid.z], 46);
         K.flash(1 - inv(T.hook[0] - 0.04, T.hook[0] + 0.2, t));
         K.pinTag('beras', 'BERAS: KERAS 🪨', scr(BOWL_RAW.clone().add(V(0, 0.35, 0))), t, T.hook[0] + 0.1, T.q[0] - 0.06, { bg: COL.BROWN }, -60);
         K.pinTag('nasi', 'NASI: LEMBUT ☁️', scr(BOWL_NASI.clone().add(V(0, 0.45, 0))), t, T.tapi, T.q[0] - 0.06, { bg: COL.BLUE }, -170);

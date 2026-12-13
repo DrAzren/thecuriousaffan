@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (38.6 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E130_Kenapa_Makanan_Boleh_Basi.mp4`
+Video: `output/TheCuriousAffan_E130_Kenapa_Makanan_Boleh_Basi.mp4` (41.97 s, 1080×1920)
 Bina semula: `episodes/130-makanan-basi/make.sh`
 
 Struktur: hook (nasi semalam berbau masam) → di sekeliling kita ada kuman yang sangat kecil, namanya bakteria → bila makanan dibiarkan lama, bakteria makan dan membiak dengan cepat → makanan jadi berbau, berlendir dan masam: itulah basi → tahu tak: peti sejuk melambatkan bakteria, jadi makanan tahan lebih lama → penutup (jangan makan makanan yang dah basi).

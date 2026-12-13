@@ -86,17 +86,17 @@ export function buildKitchen120() {
   b1.position.copy(BOWL_RAW);
   s.add(b1);
   const raw = grainMound(260, 0.25, 0.18, 0.028, rawM(), 120);
-  raw.position.set(0, 0.07, 0);
+  raw.position.set(0, 0.13, 0);
   b1.add(raw);
   const b2 = makeBowl(0.34, 0xff8a5a);
   b2.position.copy(BOWL_NASI);
   s.add(b2);
   const nasiG = new THREE.Group();
-  nasiG.position.set(0, 0.07, 0);
+  nasiG.position.set(0, 0.13, 0);
   b2.add(nasiG);
-  const nasi = grainMound(200, 0.27, 0.26, 0.042, cookedM(), 121);
+  const nasi = grainMound(200, 0.23, 0.22, 0.042, cookedM(), 121);
   nasiG.add(nasi);
-  add(nasiG, new THREE.SphereGeometry(0.27, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), std(0xfbfaf6, 0.85), [0, -0.02, 0], [0, 0, 0], [1, 0.75, 1]);
+  add(nasiG, new THREE.SphereGeometry(0.27, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), std(0xfbfaf6, 0.85), [0, -0.02, 0], [0, 0, 0], [0.92, 0.7, 0.92]);
   // steam over the nasi
   const steam = Array.from({ length: 7 }, (_, i) => {
     const g = glow(0xffffff, 0.35, 0);
