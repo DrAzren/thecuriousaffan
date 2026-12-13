@@ -332,8 +332,9 @@ export function buildFault129() {
     const m = add(s, new THREE.RingGeometry(0.9, 1.0, 64), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false }), [0, 0.06, 0.2], [-Math.PI / 2, 0, 0], [1, 1, 1], false);
     return m;
   });
+  const DUST_MAP = glow(0xffffff, 1, 1).material.map;
   const dust = Array.from({ length: 12 }, (_, i) => {
-    const g = new THREE.Sprite(new THREE.SpriteMaterial({ color: 0xd8b890, transparent: true, opacity: 0, depthWrite: false }));
+    const g = new THREE.Sprite(new THREE.SpriteMaterial({ map: DUST_MAP, color: 0xd8b890, transparent: true, opacity: 0, depthWrite: false }));
     g.userData = { z: -2.8 + (i / 11) * 5.6, ph: R() * 6 };
     s.add(g);
     return g;
@@ -374,7 +375,7 @@ export function buildFault129() {
     dust.forEach((g) => {
       const u = g.userData;
       g.position.set(0.2 * Math.sin(u.ph), 0.2 + 0.5 * quake * Math.abs(Math.sin(t * 2 + u.ph)), u.z);
-      g.scale.setScalar(0.6 + 0.4 * quake);
+      g.scale.setScalar(1.0 + 0.8 * quake);
       g.material.opacity = 0.5 * quake;
     });
   };

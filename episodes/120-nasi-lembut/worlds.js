@@ -294,38 +294,39 @@ export function buildCompare() {
   // a wooden board
   add(scene, new THREE.BoxGeometry(5.0, 0.2, 2.4), std(0xd8a46a, 0.7), [0, 0.1, 0]);
   const L = 0.32; // grain unit
+  const RX = -0.8, CX = 0.8;
   const mk = (mat) => {
     const g = new THREE.Group();
     const m = add(g, new THREE.SphereGeometry(L, 32, 20), mat, [0, 0, 0], [0, 0, 0], [2.3, 0.95, 0.95]);
     return { g, m };
   };
   const rawG = mk(rawM());
-  rawG.g.position.set(-1.3, 0.2 + L * 0.95, 0);
-  rawG.g.rotation.y = 0.3;
+  rawG.g.position.set(RX, 0.2 + L * 0.95, 0);
+  rawG.g.rotation.y = 1.3;
   scene.add(rawG.g);
   const cookM = new THREE.MeshPhysicalMaterial({ color: RAW, roughness: 0.3, transparent: true, opacity: 0.85, clearcoat: 0.5 });
   const ck = mk(cookM);
-  ck.g.rotation.y = -0.3;
+  ck.g.rotation.y = -1.3 + Math.PI;
   scene.add(ck.g);
   // ghost outline of the starting size
-  const ghost = add(scene, new THREE.SphereGeometry(L, 32, 20), new THREE.MeshBasicMaterial({ color: 0x2f9bff, wireframe: true, transparent: true, opacity: 0.35 }), [1.2, 0.2 + L * 0.95, 0], [0, -0.3, 0], [2.3, 0.95, 0.95], false);
+  const ghost = add(scene, new THREE.SphereGeometry(L, 32, 20), new THREE.MeshBasicMaterial({ color: 0x2f9bff, wireframe: true, transparent: true, opacity: 0.35 }), [CX, 0.2 + L * 0.95, 0], [0, -1.3 + Math.PI, 0], [2.3, 0.95, 0.95], false);
   // a finger-like spoon that presses the cooked grain
   const spoon = new THREE.Group();
-  add(spoon, new THREE.CylinderGeometry(0.04, 0.04, 1.4, 10), std(0xc8ccd4, 0.25, { metalness: 0.7 }), [0, 0.7, 0]);
+  add(spoon, new THREE.CylinderGeometry(0.04, 0.04, 0.7, 10), std(0xc8ccd4, 0.25, { metalness: 0.7 }), [0, 0.35, 0]);
   add(spoon, new THREE.SphereGeometry(0.2, 16, 10), std(0xc8ccd4, 0.25, { metalness: 0.7 }), [0, 0, 0], [0, 0, 0], [1, 0.3, 1.3]);
   scene.add(spoon);
   const RAWC = new THREE.Color(RAW), WHITE = new THREE.Color(0xffffff);
   const set = (t, { grow = 0, press = 0 } = {}) => {
-    const s = 1 + 0.65 * grow;
+    const s = 1 + 0.45 * grow;
     const p = press * Math.max(0, Math.sin(t * 6));
     ck.g.scale.set(s * (1 + 0.15 * p), s * (1 - 0.3 * p), s * (1 + 0.15 * p));
-    ck.g.position.set(1.2, 0.2 + L * 0.95 * s * (1 - 0.3 * p), 0);
+    ck.g.position.set(CX, 0.2 + L * 0.95 * s * (1 - 0.3 * p), 0);
     cookM.color.copy(RAWC).lerp(WHITE, grow);
     cookM.opacity = lerp(0.85, 1, grow);
     cookM.roughness = lerp(0.3, 0.8, grow);
     ghost.visible = grow > 0.05;
     spoon.visible = press > 0.01;
-    spoon.position.set(1.2, 0.2 + L * 0.95 * 2 * s * (1 - 0.3 * p) + 0.06 + 0.8 * (1 - press), 0.05);
+    spoon.position.set(CX, 0.2 + L * 0.95 * 2 * s * (1 - 0.3 * p) + 0.06 + 0.8 * (1 - press), 0.05);
   };
   set(0);
   return { ...st, set, rawAt: () => rawG.g.position.clone(), cookAt: () => ck.g.position.clone() };
@@ -364,9 +365,10 @@ export function buildCups() {
     add(rawCup.fill, grainGeo(0.035), rawM(), [Math.cos(a) * d, CH * 0.92 + 0.01, Math.sin(a) * d], [0, R() * 6, 0], [1, 1, 1], false);
   }
   const nasiM = std(0xffffff, 0.8, { emissive: 0xfff8f0, emissiveIntensity: 0.12 });
-  const cooked = [-1.2, 0, 1.2].map((x) => {
+  const cooked = [-1.25, 0, 1.25].map((x) => {
     const c = cup(0, 0xff8a5a);
     c.g.position.set(x, 0.2, 0.45);
+    c.g.rotation.y = Math.PI / 2; // handle to the back
     const col = add(c.fill, new THREE.CylinderGeometry(CR * 0.94, CR * 0.88, 1, 40), nasiM, [0, 0, 0]);
     const top = new THREE.Group();
     c.fill.add(top);

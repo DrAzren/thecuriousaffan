@@ -138,7 +138,7 @@ createEpisode({
       // "Tahu tak? Lif ada brek keselamatan yang mencengkam rel, kalau ada masalah!"
       [T.tahu[0] - 0.04, T.waah - 0.04, (t) => {
         const cl = easeOut(inv(T.mencengkam - 0.05, T.mencengkam + 0.25, t));
-        sh.set(t, { carTop: c2, wheelA: -(c2 - c1) / WR, clamp: cl, sparkK: inv(T.mencengkam - 0.05, T.mencengkam + 0.1, t) * (1 - inv(T.mencengkam + 0.5, T.mencengkam + 1.0, t)) });
+        sh.set(t, { hideLeft: true, carTop: c2, wheelA: -(c2 - c1) / WR, clamp: cl, sparkK: inv(T.mencengkam - 0.05, T.mencengkam + 0.1, t) * (1 - inv(T.mencengkam + 0.5, T.mencengkam + 1.0, t)) });
         const b = sh.brakeAt();
         camMove(t, T.tahu[0], T.waah, [b.x - 1.3, b.y + 1.0, b.z + 1.9], [b.x + 0.1, b.y + 0.1, b.z], [b.x - 1.05, b.y + 0.85, b.z + 1.5], [b.x + 0.08, b.y + 0.05, b.z], 46);
         K.flash(1 - inv(T.tahu[0] - 0.04, T.tahu[0] + 0.22, t));
@@ -165,10 +165,10 @@ createEpisode({
   },
   thumbnail: (K) => {
     const { V } = K;
-    const ct = carTopAt(1.6);
-    sh.set(2.0, { carTop: ct, cableGlow: 0.6, wheelA: -0.8, cwK: 0.4, riderPose: { wow: 0.7, brow: 0.9 } });
+    const ct = carTopAt(2.5);
+    sh.set(2.0, { carTop: ct, cableGlow: 0.3, wheelA: -0.8, riderPose: { wow: 0.7, brow: 0.9 } });
     const c = sh.carAt();
-    K.lookCam(V(c.x + 2.3, c.y + 3.5, 11.2), V(c.x + 0.9, c.y + 3.6, 0), 50);
+    K.lookCam(V(c.x + 2.2, c.y + 1.6, 12.0), V(c.x + 1.0, c.y + 1.0, 0), 50);
     return { world: sh, badge: 'EPISOD 134', title: 'MACAM MANA LIF', title2: 'NAIK DAN TURUN?', style2: LIFT, size1: 96, size2: 100, y: 250 };
   },
 });

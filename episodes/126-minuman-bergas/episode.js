@@ -80,7 +80,7 @@ createEpisode({
     const tipFn = outro[1][2];
     outro[1][2] = (t) => {
       const w = tipFn(t);
-      K.pinTag('gula', 'BANYAK GULA 🍬', scr(kitchen.sugar.localToWorld(V(0.07, 0.2, 0))), t, T.tip + 0.3, T.apa - 0.06, { bg: COL.PINK }, -20);
+      K.pinTag('gula', 'BANYAK GULA 🍬', scr(kitchen.sugar.localToWorld(V(0.07, 0.5, 0))), t, T.tip + 0.3, T.apa - 0.06, { bg: COL.PINK }, -20);
       return w;
     };
     return [
@@ -97,11 +97,11 @@ createEpisode({
         });
         const h = kit.head();
         const k = easeInOut(inv(T.hook[0], T.q[0], t));
-        lookCam(h.clone().add(V(0.25, -0.25 - 0.05 * k, 3.0 - 0.4 * k)), h.clone().add(V(0, -0.5, 0)), 46);
+        lookCam(h.clone().add(V(0.25, -0.3, 3.9 - 0.4 * k)), h.clone().add(V(0, -0.6, 0)), 46);
         K.flash(1 - inv(T.hook[0] - 0.04, T.hook[0] + 0.2, t));
         const top = scr(kitchen.canTop());
         K.topTag('buka', 'BUKA TIN 🥤', t, T.hook[0] + 0.1, T.buih0 - 0.06, COL.ORANGE);
-        K.pinTag('psh', 'PSSSH!', { x: top.x, y: top.y - 120 }, t, T.psh0 - 0.05, T.buih0 - 0.1, { bg: COL.BLUE }, 0);
+        K.pinTag('psh', 'PSSSH!', { x: top.x - 230, y: top.y - 30, visible: true }, t, T.psh0 - 0.05, T.buih0 - 0.1, { bg: COL.BLUE }, 0);
         K.topTag('buih', 'KELUAR BUIH! 😲', t, T.buih0 - 0.1, T.q[0] - 0.06, COL.PURPLE);
         return kitchen;
       }],
@@ -142,7 +142,7 @@ createEpisode({
         K.topTag('tekanan', 'TEKANAN TERLEPAS!', t, T.tekanan, T.s3[0] - 0.06, COL.RED);
         K.pinTag('gauge', 'TEKANAN', scr(fac.gauge().add(V(0, -0.62, 0))), t, T.s2[0] + 0.3, T.s3[0] - 0.06, { bg: COL.PURPLE }, 0);
         const top = scr(fac.bottleTop());
-        K.pinTag('psh2', 'PSSSH!', { x: top.x, y: top.y - 260 }, t, T.psh - 0.1, T.s3[0] - 0.06, { bg: COL.BLUE }, 0);
+        K.pinTag('psh2', 'PSSSH!', { x: top.x - 150, y: top.y - 60, visible: true }, t, T.psh - 0.1, T.s3[0] - 0.06, { bg: COL.BLUE }, 0);
         return fac;
       }],
       // "Gas yang terperangkap keluar, jadi buih-buih kecil yang naik ke atas!"
@@ -191,7 +191,7 @@ createEpisode({
     kit.set(1.2, { ...HOLD, wow: 0.8, brow: 1, smile: 1, talk: 0 });
     kitchen.set(1.2, { held: 'can', open: 1, psh: 0.35, foam: 1 });
     const h = kit.head();
-    K.lookCam(h.clone().add(V(0.3, -0.2, 3.6)), h.clone().add(V(0, -0.35, 0)), 46);
+    K.lookCam(h.clone().add(V(0.3, -0.3, 4.2)), h.clone().add(V(0, -0.55, 0)), 46);
     return {
       world: kitchen, badge: 'EPISOD 126', title: 'KENAPA MINUMAN', title2: 'BERGAS BERBUIH?', style2: FIZZ, size1: 92, size2: 92, y: 250,
     };

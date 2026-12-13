@@ -234,11 +234,13 @@ export function buildShaft() {
   add(scene, new THREE.CylinderGeometry(30, 30, 0.4, 48), std(0x8ad86a, 0.95), [0, -0.2, 0], [0, 0, 0], [1, 1, 1], false);
   const concrete = std(0xe9e4da, 0.9);
   const wallCol = [0xffd9a8, 0xbfe3f0];
+  const sides = [];
   for (const s of [-1, 1]) {
     const x0 = s > 0 ? 1.85 : -2.45;
     const g = new THREE.Group();
     g.position.set(x0 + s * 1.6, 0, 0);
     scene.add(g);
+    sides.push(g);
     for (let f = 0; f < 4; f++) {
       add(g, new THREE.BoxGeometry(3.2, FLOOR_H - 0.25, 2.4), std(wallCol[(f + (s > 0 ? 1 : 0)) % 2], 0.85), [0, f * FLOOR_H + (FLOOR_H - 0.25) / 2 + 0.25, -0.2], [0, 0, 0], [1, 1, 1], false);
       add(g, new THREE.BoxGeometry(3.3, 0.25, 2.5), concrete, [0, f * FLOOR_H + 0.125, -0.2], [0, 0, 0], [1, 1, 1], false);
@@ -359,7 +361,8 @@ export function buildShaft() {
   add(cw, new THREE.CylinderGeometry(0.07, 0.07, 0.2, 12), steel(), [0, 0.08, 0]);
   const cwGlow = glow(0xc39bff, 1.4, 0);
   scene.add(cwGlow);
-  const set = (t, { carTop = carTopAt(1), cableGlow = 0, motorK = 0, wheelA = 0, clamp: cl = 0, sparkK = 0, cwK = 0, riderPose = {} } = {}) => {
+  const set = (t, { carTop = carTopAt(1), cableGlow = 0, motorK = 0, wheelA = 0, clamp: cl = 0, sparkK = 0, cwK = 0, riderPose = {}, hideLeft = false } = {}) => {
+    sides[0].visible = !hideLeft;
     car.position.set(CAR_X, carTop - CAR_H - 0.3, 0);
     const cwTop = WHEEL.y * 2 - LEN - carTop;
     cw.position.set(CW_X, cwTop, 0);

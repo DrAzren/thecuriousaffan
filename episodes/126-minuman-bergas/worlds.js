@@ -222,33 +222,27 @@ export function buildKitchen126() {
   // held: 'can' | 'glass' | null; open 0..1 tab; psh 0..1 puff; foam 0..1;
   // shake 0..1 wobble; jet 0..1 fountain; tip: sugar cubes on show
   const set = (t, { held = null, open = 0, psh = 0, foam = 0, shake = 0, jet = 0, tip = 0 } = {}) => {
+    k.aff.root.updateMatrixWorld(true);
+    const hp = hand.getWorldPosition(V(0, 0, 0));
     if (held === 'can') {
-      if (C.can.parent !== hand) hand.add(C.can);
-      C.can.position.set(0, -0.12, 0.16);
-      C.can.rotation.set(0, 0, 0);
-      C.can.scale.setScalar(1.1 / AFF_SCALE);
+      // stands upright in the fist (kept in the scene so it never tilts)
+      C.can.position.set(hp.x, hp.y - 0.13, hp.z + 0.07);
+      C.can.rotation.set(0, 0.3, 0);
+      C.can.scale.setScalar(0.9);
     } else {
-      if (C.can.parent !== s) s.add(C.can);
       C.can.position.copy(CAN_AT);
       C.can.position.x += 0.012 * shake * Math.sin(t * 47);
       C.can.rotation.set(0.02 * shake * Math.sin(t * 39), 0.4, 0.12 * shake * Math.sin(t * 31));
       C.can.scale.setScalar(1);
     }
-    if (held === 'glass') {
-      if (glass.parent !== hand) hand.add(glass);
-      glass.position.set(0, -0.1, 0.16);
-      glass.rotation.set(0, 0, 0);
-      glass.scale.setScalar(1.2 / AFF_SCALE);
-      glass.visible = true;
-    } else {
-      glass.visible = false;
-    }
+    glass.visible = held === 'glass';
+    glass.position.set(hp.x, hp.y - 0.09, hp.z + 0.06);
     sugar.visible = tip > 0;
     C.setOpen(open);
     k.aff.root.updateMatrixWorld(true);
     C.can.updateMatrixWorld(true);
-    const sc = held === 'can' ? 1.1 : 1;
-    fizz.set(t, C.top(), C.can, { psh, foamK: foam, jet, scale: sc });
+    const sc = held === 'can' ? 0.9 : 1;
+    fizz.set(t, C.top(), C.can, { psh, foamK: foam, jet, jetH: 0.95, scale: sc });
   };
   set(0);
   return { ...k, can: C.can, canTop: C.top, sugar, glass, set };
@@ -296,7 +290,7 @@ export function buildFactory126() {
   // a bottle profile (lathe)
   const prof = [[0.001, 0], [0.5, 0], [0.56, 0.08], [0.56, 1.85], [0.5, 2.15], [0.3, 2.5], [0.19, 2.66], [0.19, NECK_Y]];
   const lathe = (sc, y0 = 0, ymax = 99) => new THREE.LatheGeometry(prof.filter((p) => p[1] <= ymax).map(([r, y]) => new THREE.Vector2(r * sc, y0 + y * sc)), 40);
-  const glassM = new THREE.MeshPhysicalMaterial({ color: 0xe8f6ff, roughness: 0.05, transparent: true, opacity: 0.32, side: THREE.DoubleSide, depthWrite: false, clearcoat: 1 });
+  const glassM = new THREE.MeshPhysicalMaterial({ color: 0xe8f6ff, roughness: 0.05, transparent: true, opacity: 0.16, side: THREE.DoubleSide, depthWrite: false, clearcoat: 1 });
   const makeBottle = (x, scale, withLiquid = true) => {
     const b = new THREE.Group();
     b.position.set(x, beltY, 0);
@@ -305,7 +299,7 @@ export function buildFactory126() {
     add(b, lathe(1), glassM, [0, 0, 0], [0, 0, 0], [1, 1, 1], false).renderOrder = 6;
     add(b, new THREE.TorusGeometry(0.2, 0.03, 8, 30), glassM, [0, NECK_Y - 0.02, 0], [Math.PI / 2, 0, 0], [1, 1, 1], false);
     if (withLiquid) {
-      const liq = add(b, new THREE.CylinderGeometry(0.53, 0.5, 1.95, 40), new THREE.MeshStandardMaterial({ color: 0xff9a1e, roughness: 0.15, transparent: true, opacity: 0.55, depthWrite: false }), [0, 0.06 + 0.975, 0], [0, 0, 0], [1, 1, 1], false);
+      const liq = add(b, new THREE.CylinderGeometry(0.53, 0.5, 1.95, 40), new THREE.MeshStandardMaterial({ color: 0xff8400, roughness: 0.15, transparent: true, opacity: 0.78, depthWrite: false }), [0, 0.06 + 0.975, 0], [0, 0, 0], [1, 1, 1], false);
       liq.renderOrder = 4;
       add(b, new THREE.CylinderGeometry(0.565, 0.565, 0.42, 40, 1, true), std(0xffffff, 0.4, { map: labelTex('SODA', '#ff4d5e', '#d8283a'), side: THREE.DoubleSide }), [0, 0.55, 0], [0, 0, 0], [1, 1, 1], false);
     }
@@ -470,10 +464,10 @@ export function buildFactory126() {
         const v = (t * 0.35 * d.sp + d.o) % 1;
         const y = d.y + (2.05 - d.y) * v * rise;
         sp.position.set(d.x * 1.0, beltY + Math.min(y, 2.0), d.z);
-        sp.scale.setScalar(0.035 + 0.07 * rise * (0.5 + 0.5 * v));
+        sp.scale.setScalar(0.06 + 0.07 * rise * (0.5 + 0.5 * v));
       } else {
         sp.position.set(d.x + 0.006 * Math.sin(t * 20 + i), beltY + d.y, d.z);
-        sp.scale.setScalar(0.04);
+        sp.scale.setScalar(0.065);
       }
     });
     const top = V(0, beltY + NECK_Y + 0.05, 0);
@@ -508,12 +502,12 @@ export function buildGlass126() {
   add(scene, new THREE.BoxGeometry(14.2, 0.06, 6.2), std(0xffffff, 0.35), [0, 0.02, 0]);
   const R = rng(1261);
   const H = 3.0, RT = 1.0, RB = 0.85, LH = 2.45;
-  const glassM = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.04, transparent: true, opacity: 0.22, side: THREE.DoubleSide, depthWrite: false, clearcoat: 1 });
+  const glassM = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.04, transparent: true, opacity: 0.12, side: THREE.DoubleSide, depthWrite: false, clearcoat: 1 });
   add(scene, new THREE.CylinderGeometry(RT, RB, H, 48, 1, true), glassM, [0, 0.05 + H / 2, 0], [0, 0, 0], [1, 1, 1], false).renderOrder = 9;
   add(scene, new THREE.CylinderGeometry(RB, RB, 0.1, 48), new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.05, transparent: true, opacity: 0.45 }), [0, 0.1, 0], [0, 0, 0], [1, 1, 1], false);
   add(scene, new THREE.TorusGeometry(RT, 0.03, 8, 48), new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.05, transparent: true, opacity: 0.6 }), [0, 0.05 + H, 0], [Math.PI / 2, 0, 0], [1, 1, 1], false);
   const rAt = (y) => RB + ((RT - RB) * (y - 0.05)) / H;
-  const liq = add(scene, new THREE.CylinderGeometry(rAt(0.15 + LH) - 0.03, RB - 0.03, LH, 48), new THREE.MeshStandardMaterial({ color: 0xff9a1e, roughness: 0.15, transparent: true, opacity: 0.62, depthWrite: false }), [0, 0.15 + LH / 2, 0], [0, 0, 0], [1, 1, 1], false);
+  const liq = add(scene, new THREE.CylinderGeometry(rAt(0.15 + LH) - 0.03, RB - 0.03, LH, 48), new THREE.MeshStandardMaterial({ color: 0xff8400, roughness: 0.15, transparent: true, opacity: 0.8, depthWrite: false }), [0, 0.15 + LH / 2, 0], [0, 0, 0], [1, 1, 1], false);
   liq.renderOrder = 4;
   const SURF = 0.15 + LH;
   add(scene, new THREE.CircleGeometry(rAt(SURF) - 0.03, 48), new THREE.MeshStandardMaterial({ color: 0xffc070, roughness: 0.1, transparent: true, opacity: 0.7, depthWrite: false }), [0, SURF, 0], [-Math.PI / 2, 0, 0], [1, 1, 1], false).renderOrder = 5;
@@ -562,7 +556,7 @@ export function buildGlass126() {
         // tiny trapped gas, scattered through the drink
         sp.visible = trapped > 0.01;
         sp.position.set(d.x + 0.01 * Math.sin(t * 13 + d.ph * 9), d.y, d.z);
-        sp.scale.setScalar(0.04);
+        sp.scale.setScalar(0.06);
         return;
       }
       sp.visible = true;

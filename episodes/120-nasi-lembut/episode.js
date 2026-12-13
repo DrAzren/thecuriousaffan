@@ -29,6 +29,7 @@ createEpisode({
     const setKitchen = (t, p = {}) => {
       const { eat = 0, ...rest } = p;
       kt.set(t, {});
+      mama.root.position.set(-0.1, 0, -1.98);
       mama.pose({ yaw: 0.35, blink: blinkAt(t, 4), smile: 1, lookX: 0.4, headYaw: 0.2, armL: { z: 0.25, el: -0.5 }, armR: { z: -0.25, el: -0.5 } });
       mama.root.updateMatrixWorld(true);
       kt.plate.visible = kt.spoon.visible = false;
@@ -68,7 +69,7 @@ createEpisode({
       [T.hook[0] - 0.04, T.q[0] - 0.04, (t) => {
         setKitchen(t, { yaw: -0.4, headYaw: -0.3, headPitch: 0.25, lookX: -0.5, lookY: -0.5, smile: 0.8 });
         kt.set(t, { tap: t < T.tapi - 0.1 ? 1 : 0, squish: t > T.tapi + 0.2 ? 1 : 0 });
-        camMove(t, T.hook[0], T.q[0], [bowlMid.x + 0.1, bowlMid.y + 0.95, bowlMid.z + 1.9], [bowlMid.x, bowlMid.y + 0.15, bowlMid.z], [bowlMid.x + 0.05, bowlMid.y + 0.8, bowlMid.z + 1.6], [bowlMid.x, bowlMid.y + 0.15, bowlMid.z], 46);
+        camMove(t, T.hook[0], T.q[0], [bowlMid.x + 0.1, bowlMid.y + 1.75, bowlMid.z + 1.4], [bowlMid.x, bowlMid.y + 0.05, bowlMid.z], [bowlMid.x + 0.05, bowlMid.y + 1.6, bowlMid.z + 1.2], [bowlMid.x, bowlMid.y + 0.1, bowlMid.z], 46);
         K.flash(1 - inv(T.hook[0] - 0.04, T.hook[0] + 0.2, t));
         K.pinTag('beras', 'BERAS: KERAS 🪨', scr(BOWL_RAW.clone().add(V(0, 0.35, 0))), t, T.hook[0] + 0.1, T.q[0] - 0.06, { bg: COL.BROWN }, -60);
         K.pinTag('nasi', 'NASI: LEMBUT ☁️', scr(BOWL_NASI.clone().add(V(0, 0.45, 0))), t, T.tapi, T.q[0] - 0.06, { bg: COL.BLUE }, -170);
@@ -106,7 +107,7 @@ createEpisode({
       // "Butir nasi jadi lebih besar, lembut dan gebu!"
       [T.s3[0] - 0.04, T.tahu[0] - 0.04, (t) => {
         cp.set(t, { grow: easeInOut(inv(T.s3[0] + 0.2, T.besar + 0.4, t)), press: easeOut(inv(T.lembut3 - 0.1, T.lembut3 + 0.3, t)) });
-        camMove(t, T.s3[0], T.tahu[0], [0.1, 2.2, 4.8], [0, 0.6, 0], [0.1, 2.0, 4.2], [0, 0.6, 0], 46);
+        camMove(t, T.s3[0], T.tahu[0], [0.1, 3.9, 6.4], [0, 0.4, 0], [0.1, 3.6, 5.8], [0, 0.4, 0], 46);
         K.flash(1 - inv(T.s3[0] - 0.04, T.s3[0] + 0.22, t));
         K.pinTag('pb', 'BERAS', scr(cp.rawAt().add(V(0, -0.55, 0.3))), t, T.s3[0] + 0.1, T.tahu[0] - 0.06, { bg: COL.BROWN }, 60);
         K.pinTag('pn', 'NASI', scr(cp.cookAt().add(V(0, -0.6, 0.3))), t, T.s3[0] + 0.3, T.tahu[0] - 0.06, { bg: COL.ORANGE }, 60);
@@ -118,7 +119,7 @@ createEpisode({
       [T.tahu[0] - 0.04, T.waah - 0.04, (t) => {
         const f = [0, 1, 2].map((i) => (i < 2 ? 1 : 0.88) * easeInOut(inv(T.hampir0 + i * 0.6, T.hampir0 + i * 0.6 + 0.6, t)));
         cu.set(t, { f, arrowK: easeOut(inv(T.secawan + 0.6, T.secawan + 1.0, t)) });
-        camMove(t, T.tahu[0], T.waah, [0.3, 3.9, 6.4], [0, 0.9, -0.3], [0.25, 3.6, 5.6], [0, 0.9, -0.3], 46);
+        camMove(t, T.tahu[0], T.waah, [0.2, 4.6, 8.4], [0, 0.8, -0.3], [0.15, 4.3, 7.8], [0, 0.8, -0.3], 50);
         K.flash(1 - inv(T.tahu[0] - 0.04, T.tahu[0] + 0.22, t));
         K.topTag('tahu', 'TAHU TAK?', t, T.tahu[0], T.secawan - 0.06, COL.ORANGE);
         K.pinTag('rawcup', 'SECAWAN BERAS', scr(cu.rawCupAt().add(V(0, 1.2, 0))), t, T.secawan, T.waah - 0.06, { bg: COL.BLUE }, -40);
