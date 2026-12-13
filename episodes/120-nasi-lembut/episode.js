@@ -124,7 +124,7 @@ createEpisode({
         K.topTag('tahu', 'TAHU TAK?', t, T.tahu[0], T.secawan - 0.06, COL.ORANGE);
         K.pinTag('rawcup', 'SECAWAN BERAS', scr(cu.rawCupAt().add(V(0, 1.2, 0))), t, T.secawan, T.waah - 0.06, { bg: COL.BLUE }, -40);
         [0, 1, 2].forEach((i) => K.pinTag('c' + i, String(i + 1), scr(cu.cupAt(i).add(V(0, -0.05, 0.6))), t, T.hampir0 + i * 0.6 + 0.4, T.waah - 0.06, { bg: COL.ORANGE }, 50));
-        K.bubble('tiga', 'HAMPIR 3 CAWAN NASI!', t, T.tiga, T.waah - 0.06, 1310, 90, RICE);
+        K.bubble('tiga', 'HAMPIR 3 CAWAN NASI!', t, T.tiga, T.waah - 0.06, 430, 90, RICE);
         return cu;
       }],
       ...outroShots(K, o, {
