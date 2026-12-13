@@ -1,6 +1,6 @@
 # L04 — Why Is the Sea Salty? (YouTube 16:9, English)
 
-Status: narration recorded (one take, 4:50); video not produced yet.
+Status: narration recorded (one take, 4:50); 3D film produced.
 Narration: ElevenLabs, voice "Affan Clone", model `eleven_v4`, one take (target about 5:10).
 Format: 1920×1080. Sets: sunny Malaysian beach (waves, sandcastle), studio, rainy mountain top with rocks, inside a raindrop, jungle stream and river past paddy fields and Atuk's kampung house, river mouth, under the sea (hot springs on the sea floor), sea surface with sun and rising vapour, water-cycle diagram, kitchen experiment table by a sunny window, beach safety scenes (water bottle, shallow water, life jacket, shower).
 YouTube title: WHY IS THE SEA SALTY? | THE CURIOUS AFFAN
