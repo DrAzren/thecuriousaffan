@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (39.7 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E117_Kenapa_Bumi_Bulat.mp4`
+Video: `output/TheCuriousAffan_E117_Kenapa_Bumi_Bulat.mp4` (42.99 s, 1080×1920)
 Bina semula: `episodes/117-bumi-bulat/make.sh`
 
 Struktur: hook (gambar Bumi dari angkasa, bulat macam bola) → Bumi sangat besar, jadi graviti Bumi sangat kuat → graviti menarik batu dan tanah ke tengah Bumi, sama kuat dari semua arah → semuanya ditarik ke tengah, jadi bentuknya bulat → tahu tak: Bumi sedikit kembung di bahagian tengah sebab ia berputar → penutup (jaga Bumi, buang sampah dalam tong).
