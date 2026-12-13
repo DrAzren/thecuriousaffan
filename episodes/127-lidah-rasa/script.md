@@ -1,9 +1,9 @@
 # Episode 127: Macam mana lidah rasa manis dan masin?
 
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
-Narasi: `audio/narration.mp3`
+Narasi: `audio/narration.mp3` (41.4 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit)
-Video: `output/TheCuriousAffan_E127_Macam_Mana_Lidah_Rasa_Manis_dan_Masin.mp4`
+Video: `output/TheCuriousAffan_E127_Macam_Mana_Lidah_Rasa_Manis_dan_Masin.mp4` (44.7 s, 1080×1920)
 Bina semula: `episodes/127-lidah-rasa/make.sh`
 
 Struktur: hook (Affan rasa gula yang manis dan garam yang masin) → lidah ada ribuan tunas rasa yang sangat kecil → makanan bercampur air liur, tunas rasa kenal manis, masin, masam dan pahit → saraf hantar mesej ke otak, otak kata manisnya → tahu tak: hidung pun bantu merasa, makanan rasa tawar bila hidung tersumbat → penutup (kurangkan gula dan garam).

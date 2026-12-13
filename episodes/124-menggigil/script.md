@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (38.2 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E124_Kenapa_Kita_Menggigil_bila_Sejuk.mp4`
+Video: `output/TheCuriousAffan_E124_Kenapa_Kita_Menggigil_bila_Sejuk.mp4` (41.5 s, 1080×1920)
 Bina semula: `episodes/124-menggigil/make.sh`
 
 Struktur: hook (lepas mandi, badan Affan terketar-ketar) → bila badan sejuk, otak hantar mesej kepada otot → otot mengecut dan mengendur dengan sangat laju, berulang-ulang → gerakan laju itu menghasilkan haba untuk memanaskan badan → tahu tak: bulu roma berdiri bila sejuk untuk perangkap udara panas → penutup (bila sejuk, pakai baju tebal).
