@@ -189,7 +189,7 @@ createEpisode({
     const { V } = K;
     const kit = affanKit(K, kitchen, AFF_POS, 0.15);
     kit.set(1.2, { ...HOLD, wow: 0.8, brow: 1, smile: 1, talk: 0 });
-    kitchen.set(1.2, { held: 'can', open: 1, psh: 0.35, foam: 1 });
+    kitchen.set(1.2, { held: 'can', open: 1, psh: 0, foam: 1 });
     const h = kit.head();
     K.lookCam(h.clone().add(V(0.3, -0.3, 4.2)), h.clone().add(V(0, -0.55, 0)), 46);
     return {

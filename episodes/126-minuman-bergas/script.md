@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (39.1 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit)
-Video: `output/TheCuriousAffan_E126_Kenapa_Minuman_Bergas_Berbuih.mp4`
+Video: `output/TheCuriousAffan_E126_Kenapa_Minuman_Bergas_Berbuih.mp4` (42.6 s, 1080×1920)
 Bina semula: `episodes/126-minuman-bergas/make.sh`
 
 Struktur: hook (Affan buka tin, bunyi psssh, keluar buih) → di kilang, gas karbon dioksida dipaksa masuk ke dalam minuman lalu ditutup rapat → bila dibuka, tekanan terlepas, psssh → gas yang terperangkap keluar jadi buih-buih kecil yang naik ke atas → tahu tak: tin yang digoncang boleh memancut keluar → penutup (minuman bergas banyak gula, minum sikit saja).
