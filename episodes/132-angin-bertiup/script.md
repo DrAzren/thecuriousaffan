@@ -3,7 +3,7 @@
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
 Narasi: `audio/narration.mp3` (37.7 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit; masa "Papa!" dan "Waaah" diperbetulkan dengan tenaga audio)
-Video: `output/TheCuriousAffan_E132_Kenapa_Angin_Bertiup.mp4`
+Video: `output/TheCuriousAffan_E132_Kenapa_Angin_Bertiup.mp4` (41.0 s, 1080×1920)
 Bina semula: `episodes/132-angin-bertiup/make.sh`
 
 Struktur: hook (wau Affan terbang tinggi) → matahari memanaskan tanah, tanah memanaskan udara → udara panas jadi ringan dan naik → udara sejuk bergerak masuk mengambil tempatnya; gerakan udara itulah angin → tahu tak: waktu siang di pantai, angin bertiup dari laut ke darat → penutup (main wau di padang yang lapang).

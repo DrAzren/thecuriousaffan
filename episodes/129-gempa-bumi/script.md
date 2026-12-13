@@ -1,9 +1,9 @@
 # Episode 129: Kenapa ada gempa bumi?
 
 Suara: **Affan Clone** (ElevenLabs, model `eleven_v4`), 1 take (jimat kredit).
-Narasi: `audio/narration.mp3`
+Narasi: `audio/narration.mp3` (40.1 s)
 Masa perkataan: `audio/narration_words.json` (faster-whisper, tempatan, tanpa kredit)
-Video: `output/TheCuriousAffan_E129_Kenapa_Ada_Gempa_Bumi.mp4`
+Video: `output/TheCuriousAffan_E129_Kenapa_Ada_Gempa_Bumi.mp4` (43.4 s, 1080×1920)
 Bina semula: `episodes/129-gempa-bumi/make.sh`
 
 Struktur: hook (berita di TV: tanah bergegar kuat) → kulit Bumi terdiri daripada kepingan besar, dipanggil plat → plat bergerak perlahan-lahan, bergesel dan tersangkut → plat tiba-tiba tersentak, tanah bergegar: gempa bumi → tahu tak: gempa bumi di Ranau, Sabah pada tahun 2015 menggegarkan Gunung Kinabalu → penutup (berlindung di bawah meja dan lindungi kepala).
