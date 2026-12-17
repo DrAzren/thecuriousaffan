@@ -1,6 +1,6 @@
 # L05 — How Do Mosquitoes Find Us? (YouTube 16:9, English)
 
-Status: narration recorded (one take, 4:48); video not produced yet.
+Status: narration recorded (one take, 4:48); 3D film in final render.
 Narration: ElevenLabs, voice "Affan Clone", model `eleven_v4`, one take (4:48).
 Format: 1920×1080. Sets: Affan's dark bedroom at Atuk's kampung house (moonlight, window), studio, night garden outside the house, invisible breath trail drifting through the air, friendly cartoon mosquito close-ups (feelers, tiny straw), flowers at night (daddy mosquito sipping), living-room sniffing game with a scarf and an orange slice, daytime garden clean-up (flowerpot trays, old tyre, bucket, covered water tub), bedtime with a mosquito net and fan.
 YouTube title: HOW DO MOSQUITOES FIND US? | THE CURIOUS AFFAN
