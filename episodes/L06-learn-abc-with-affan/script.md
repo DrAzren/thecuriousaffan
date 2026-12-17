@@ -1,9 +1,10 @@
 # L06 — Learn ABC with Affan (YouTube 16:9, English)
 
-Status: draft script; narration not recorded yet.
-Narration: ElevenLabs, voice "Affan Clone", model `eleven_v4`, one take (target about 5:00).
+Status: narration recorded (one take, 5:03); video not produced yet.
+Narration: ElevenLabs, voice "Affan Clone", model `eleven_v4`, one take (5:03).
 Format: 1920×1080. Sets: Atuk's kampung house veranda with a box of letter blocks, studio, and one short scene per letter (ant trail, banana tree, clouds, durian, elephant, flood, Affan's glasses, hibiscus, ice, jungle, wau kite, lightning, mosquito, nasi lemak, orangutan, paddy field, question mark, rainbow, sea, tummy, umbrella, volcano, whale, X-ray, yo-yo, zebra). Letters themselves are added as graphics in the edit, never baked into the pictures.
 YouTube title: LEARN ABC WITH AFFAN | THE CURIOUS AFFAN
+Song: the ABC song in `songs/abc-song/ABC_Song_original_ElevenLabs_voice.mp3` plays as a sing-along after the song line, before the closing.
 Letter order callbacks: F = flood (L01), T = tummy and N = nasi lemak (L02), L = lightning (L03), S = sea (L04), M = mosquito (L05).
 
 ## Script
@@ -33,5 +34,7 @@ Letter order callbacks: F = flood (L01), T = tummy and N = nasi lemak (L02), L =
 [excited] Quiz time! Question one. Which letter comes after B? [pause] Three… two… one… C! [excited] Question two. What letter does mosquito start with? [pause] Three… two… one… M! [excited] Question three. What is the very last letter of the alphabet? [pause] Three… two… one… Z! [laughs]
 
 [whispers] Did you know? The letter E is the busiest letter of all. It is used more than any other letter in English! [gasps] And with just twenty-six letters, we can write every word, every story and every question we can think of!
+
+[excited] And now, it's time for our ABC song! [happy] Clap your hands, and sing along!
 
 [excited] Waaah! Now you know your A, B, C! [warmly] Little questions… big discoveries! [mischievously] Next time, I'm going on a number adventure! [excited] Come and count from one to ten with me! [curious] What should we wonder about next?
