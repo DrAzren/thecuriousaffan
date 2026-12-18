@@ -1,6 +1,6 @@
 # L06 — Learn ABC with Affan (YouTube 16:9, English)
 
-Status: produced (3D, 5:59). Not published yet.
+Status: narration recorded (one take, 5:03); 3D film produced (5:59, with the ABC song).
 Narration: ElevenLabs, voice "Affan Clone", model `eleven_v4`, one take (5:03).
 Format: 1920×1080. Sets: Atuk's kampung house veranda with a box of letter blocks, studio, and one short scene per letter (ant trail, banana tree, clouds, durian, elephant, flood, Affan's glasses, hibiscus, ice, jungle, wau kite, lightning, mosquito, nasi lemak, orangutan, paddy field, question mark, rainbow, sea, tummy, umbrella, volcano, whale, X-ray, yo-yo, zebra). Letters themselves are added as graphics in the edit, never baked into the pictures.
 YouTube title: LEARN ABC WITH AFFAN | THE CURIOUS AFFAN
