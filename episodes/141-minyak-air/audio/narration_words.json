@@ -1,0 +1,472 @@
+[
+{
+"text": "Affan",
+"start": 0.08,
+"end": 0.48
+},
+{
+"text": "selalu",
+"start": 0.56,
+"end": 1.12
+},
+{
+"text": "tanya",
+"start": 1.2,
+"end": 1.44
+},
+{
+"text": "papa.",
+"start": 1.48,
+"end": 2.04
+},
+{
+"text": "Papa!",
+"start": 2.6,
+"end": 2.92
+},
+{
+"text": "Affan",
+"start": 3.12,
+"end": 3.44
+},
+{
+"text": "kacau",
+"start": 3.48,
+"end": 3.76
+},
+{
+"text": "minyak",
+"start": 3.84,
+"end": 4
+},
+{
+"text": "dan",
+"start": 4.08,
+"end": 4.16
+},
+{
+"text": "air,",
+"start": 4.24,
+"end": 4.8
+},
+{
+"text": "tapi",
+"start": 4.88,
+"end": 5.04
+},
+{
+"text": "tak",
+"start": 5.08,
+"end": 5.2
+},
+{
+"text": "bercampur!",
+"start": 5.28,
+"end": 6.08
+},
+{
+"text": "Kenapa",
+"start": 6.368,
+"end": 6.64
+},
+{
+"text": "minyak",
+"start": 6.72,
+"end": 6.96
+},
+{
+"text": "dan",
+"start": 7.04,
+"end": 7.12
+},
+{
+"text": "air",
+"start": 7.2,
+"end": 7.36
+},
+{
+"text": "tak",
+"start": 7.4,
+"end": 7.52
+},
+{
+"text": "bercampur?",
+"start": 7.6,
+"end": 8.16
+},
+{
+"text": "Jom",
+"start": 8.547,
+"end": 8.72
+},
+{
+"text": "ikut",
+"start": 8.84,
+"end": 8.96
+},
+{
+"text": "Affan",
+"start": 9.04,
+"end": 9.2
+},
+{
+"text": "cari",
+"start": 9.24,
+"end": 9.44
+},
+{
+"text": "jawapan!",
+"start": 9.52,
+"end": 10.16
+},
+{
+"text": "Air",
+"start": 10.4,
+"end": 10.72
+},
+{
+"text": "terdiri",
+"start": 10.8,
+"end": 11.2
+},
+{
+"text": "daripada",
+"start": 11.28,
+"end": 11.76
+},
+{
+"text": "zarah",
+"start": 11.8,
+"end": 12.08
+},
+{
+"text": "kecil",
+"start": 12.16,
+"end": 12.56
+},
+{
+"text": "yang",
+"start": 12.64,
+"end": 12.8
+},
+{
+"text": "suka",
+"start": 12.96,
+"end": 13.36
+},
+{
+"text": "berpegang",
+"start": 13.44,
+"end": 13.92
+},
+{
+"text": "sesama",
+"start": 14.04,
+"end": 14.32
+},
+{
+"text": "sendiri.",
+"start": 14.44,
+"end": 14.92
+},
+{
+"text": "Zarah",
+"start": 15.12,
+"end": 15.44
+},
+{
+"text": "minyak",
+"start": 15.52,
+"end": 15.84
+},
+{
+"text": "lain",
+"start": 15.92,
+"end": 16.16
+},
+{
+"text": "jenis,",
+"start": 16.24,
+"end": 16.96
+},
+{
+"text": "jadi",
+"start": 17.04,
+"end": 17.44
+},
+{
+"text": "zarah",
+"start": 17.6,
+"end": 17.92
+},
+{
+"text": "air",
+"start": 18,
+"end": 18.24
+},
+{
+"text": "berkumpul",
+"start": 18.32,
+"end": 18.96
+},
+{
+"text": "sesama",
+"start": 19.08,
+"end": 19.36
+},
+{
+"text": "air",
+"start": 19.44,
+"end": 19.76
+},
+{
+"text": "dan",
+"start": 19.84,
+"end": 19.92
+},
+{
+"text": "tolak",
+"start": 20,
+"end": 20.4
+},
+{
+"text": "minyak",
+"start": 20.48,
+"end": 20.64
+},
+{
+"text": "ke",
+"start": 20.72,
+"end": 20.8
+},
+{
+"text": "tepi!",
+"start": 20.88,
+"end": 21.32
+},
+{
+"text": "Minyak",
+"start": 21.52,
+"end": 21.84
+},
+{
+"text": "lebih",
+"start": 21.92,
+"end": 22.08
+},
+{
+"text": "ringan",
+"start": 22.16,
+"end": 22.48
+},
+{
+"text": "daripada",
+"start": 22.56,
+"end": 22.96
+},
+{
+"text": "air,",
+"start": 23.04,
+"end": 23.68
+},
+{
+"text": "jadi",
+"start": 23.88,
+"end": 24.08
+},
+{
+"text": "minyak",
+"start": 24.16,
+"end": 24.4
+},
+{
+"text": "terapung",
+"start": 24.48,
+"end": 25.04
+},
+{
+"text": "di",
+"start": 25.08,
+"end": 25.12
+},
+{
+"text": "atas!",
+"start": 25.2,
+"end": 25.88
+},
+{
+"text": "Tahu",
+"start": 26.067,
+"end": 26.24
+},
+{
+"text": "tak?",
+"start": 26.32,
+"end": 26.64
+},
+{
+"text": "Sebab",
+"start": 26.96,
+"end": 27.2
+},
+{
+"text": "itu",
+"start": 27.28,
+"end": 27.6
+},
+{
+"text": "kita",
+"start": 27.68,
+"end": 27.84
+},
+{
+"text": "guna",
+"start": 27.92,
+"end": 28.16
+},
+{
+"text": "sabun",
+"start": 28.2,
+"end": 28.64
+},
+{
+"text": "untuk",
+"start": 28.72,
+"end": 28.92
+},
+{
+"text": "cuci",
+"start": 28.96,
+"end": 29.2
+},
+{
+"text": "pinggan",
+"start": 29.28,
+"end": 29.6
+},
+{
+"text": "berminyak!",
+"start": 29.68,
+"end": 30.24
+},
+{
+"text": "Waaah,",
+"start": 30.56,
+"end": 31.28
+},
+{
+"text": "rupanya",
+"start": 31.44,
+"end": 31.92
+},
+{
+"text": "zarah",
+"start": 32,
+"end": 32.32
+},
+{
+"text": "air",
+"start": 32.4,
+"end": 32.72
+},
+{
+"text": "hanya",
+"start": 32.76,
+"end": 32.96
+},
+{
+"text": "suka",
+"start": 33.04,
+"end": 33.28
+},
+{
+"text": "berpegang",
+"start": 33.36,
+"end": 33.76
+},
+{
+"text": "dengan",
+"start": 33.84,
+"end": 34.08
+},
+{
+"text": "air!",
+"start": 34.16,
+"end": 34.72
+},
+{
+"text": "Jangan",
+"start": 35.027,
+"end": 35.28
+},
+{
+"text": "buang",
+"start": 35.36,
+"end": 35.6
+},
+{
+"text": "minyak",
+"start": 35.68,
+"end": 35.84
+},
+{
+"text": "masak",
+"start": 35.92,
+"end": 36.24
+},
+{
+"text": "ke",
+"start": 36.32,
+"end": 36.4
+},
+{
+"text": "dalam",
+"start": 36.48,
+"end": 36.64
+},
+{
+"text": "sinki,",
+"start": 36.72,
+"end": 37.16
+},
+{
+"text": "ya.",
+"start": 37.2,
+"end": 37.52
+},
+{
+"text": "Apa",
+"start": 37.808,
+"end": 37.92
+},
+{
+"text": "lagi",
+"start": 38,
+"end": 38.24
+},
+{
+"text": "kita",
+"start": 38.28,
+"end": 38.48
+},
+{
+"text": "nak",
+"start": 38.56,
+"end": 38.64
+},
+{
+"text": "belajar",
+"start": 38.68,
+"end": 38.96
+},
+{
+"text": "lepas",
+"start": 39.04,
+"end": 39.28
+},
+{
+"text": "ni?",
+"start": 39.4,
+"end": 39.84
+}
+]

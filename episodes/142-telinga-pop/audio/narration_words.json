@@ -1,0 +1,502 @@
+[
+{
+"text": "Affan",
+"start": 0.2,
+"end": 0.4
+},
+{
+"text": "selalu",
+"start": 0.48,
+"end": 0.88
+},
+{
+"text": "tanya",
+"start": 0.96,
+"end": 1.2
+},
+{
+"text": "papa.",
+"start": 1.28,
+"end": 1.84
+},
+{
+"text": "Papa!",
+"start": 2.069,
+"end": 2.76
+},
+{
+"text": "Dalam",
+"start": 2.96,
+"end": 3.2
+},
+{
+"text": "kapal",
+"start": 3.28,
+"end": 3.52
+},
+{
+"text": "terbang,",
+"start": 3.64,
+"end": 4.16
+},
+{
+"text": "telinga",
+"start": 4.24,
+"end": 4.48
+},
+{
+"text": "Affan",
+"start": 4.6,
+"end": 4.8
+},
+{
+"text": "rasa",
+"start": 4.92,
+"end": 5.12
+},
+{
+"text": "pop!",
+"start": 5.28,
+"end": 5.68
+},
+{
+"text": "Kenapa",
+"start": 6.112,
+"end": 6.4
+},
+{
+"text": "telinga",
+"start": 6.48,
+"end": 6.8
+},
+{
+"text": "rasa",
+"start": 6.92,
+"end": 7.12
+},
+{
+"text": "pop",
+"start": 7.28,
+"end": 7.52
+},
+{
+"text": "dalam",
+"start": 7.56,
+"end": 7.76
+},
+{
+"text": "kapal",
+"start": 7.84,
+"end": 8
+},
+{
+"text": "terbang?",
+"start": 8.12,
+"end": 8.56
+},
+{
+"text": "Jom",
+"start": 9.024,
+"end": 9.12
+},
+{
+"text": "ikut",
+"start": 9.2,
+"end": 9.44
+},
+{
+"text": "Affan",
+"start": 9.52,
+"end": 9.68
+},
+{
+"text": "cari",
+"start": 9.72,
+"end": 9.92
+},
+{
+"text": "jawapan!",
+"start": 10,
+"end": 10.48
+},
+{
+"text": "Dalam",
+"start": 10.944,
+"end": 11.2
+},
+{
+"text": "telinga",
+"start": 11.28,
+"end": 11.84
+},
+{
+"text": "ada",
+"start": 11.92,
+"end": 12.16
+},
+{
+"text": "gegendang",
+"start": 12.24,
+"end": 12.64
+},
+{
+"text": "telinga,",
+"start": 12.72,
+"end": 13.52
+},
+{
+"text": "dan",
+"start": 13.64,
+"end": 13.76
+},
+{
+"text": "ruang",
+"start": 13.84,
+"end": 14.08
+},
+{
+"text": "kecil",
+"start": 14.16,
+"end": 14.56
+},
+{
+"text": "berisi",
+"start": 14.64,
+"end": 15.04
+},
+{
+"text": "udara",
+"start": 15.12,
+"end": 15.6
+},
+{
+"text": "di",
+"start": 15.64,
+"end": 15.68
+},
+{
+"text": "belakangnya.",
+"start": 15.76,
+"end": 16.4
+},
+{
+"text": "Bila",
+"start": 16.8,
+"end": 17.04
+},
+{
+"text": "kapal",
+"start": 17.12,
+"end": 17.28
+},
+{
+"text": "terbang",
+"start": 17.36,
+"end": 17.76
+},
+{
+"text": "naik",
+"start": 17.88,
+"end": 18.16
+},
+{
+"text": "atau",
+"start": 18.28,
+"end": 18.44
+},
+{
+"text": "turun,",
+"start": 18.48,
+"end": 19.2
+},
+{
+"text": "tekanan",
+"start": 19.28,
+"end": 19.6
+},
+{
+"text": "udara",
+"start": 19.68,
+"end": 20
+},
+{
+"text": "di",
+"start": 20.08,
+"end": 20.16
+},
+{
+"text": "luar",
+"start": 20.24,
+"end": 20.48
+},
+{
+"text": "berubah,",
+"start": 20.56,
+"end": 21.44
+},
+{
+"text": "tapi",
+"start": 21.48,
+"end": 21.92
+},
+{
+"text": "udara",
+"start": 22.08,
+"end": 22.4
+},
+{
+"text": "dalam",
+"start": 22.48,
+"end": 22.72
+},
+{
+"text": "telinga",
+"start": 22.76,
+"end": 23.2
+},
+{
+"text": "belum",
+"start": 23.28,
+"end": 23.6
+},
+{
+"text": "berubah!",
+"start": 23.68,
+"end": 24.32
+},
+{
+"text": "Bila",
+"start": 24.731,
+"end": 24.8
+},
+{
+"text": "kita",
+"start": 24.84,
+"end": 25.04
+},
+{
+"text": "menelan,",
+"start": 25.12,
+"end": 25.84
+},
+{
+"text": "saluran",
+"start": 25.96,
+"end": 26.32
+},
+{
+"text": "kecil",
+"start": 26.4,
+"end": 26.72
+},
+{
+"text": "terbuka,",
+"start": 26.8,
+"end": 27.68
+},
+{
+"text": "udara",
+"start": 27.76,
+"end": 28.16
+},
+{
+"text": "jadi",
+"start": 28.24,
+"end": 28.4
+},
+{
+"text": "seimbang,",
+"start": 28.48,
+"end": 29.28
+},
+{
+"text": "dan",
+"start": 29.4,
+"end": 29.52
+},
+{
+"text": "pop!",
+"start": 29.76,
+"end": 30.16
+},
+{
+"text": "Tahu",
+"start": 30.48,
+"end": 30.72
+},
+{
+"text": "tak?",
+"start": 30.8,
+"end": 31.12
+},
+{
+"text": "Saluran",
+"start": 31.44,
+"end": 31.84
+},
+{
+"text": "kecil",
+"start": 31.92,
+"end": 32.16
+},
+{
+"text": "itu",
+"start": 32.24,
+"end": 32.56
+},
+{
+"text": "menyambungkan",
+"start": 32.64,
+"end": 33.28
+},
+{
+"text": "telinga",
+"start": 33.36,
+"end": 33.92
+},
+{
+"text": "dengan",
+"start": 34,
+"end": 34.24
+},
+{
+"text": "belakang",
+"start": 34.28,
+"end": 34.56
+},
+{
+"text": "hidung!",
+"start": 34.64,
+"end": 35.2
+},
+{
+"text": "Waaah,",
+"start": 35.6,
+"end": 36.32
+},
+{
+"text": "rupanya",
+"start": 36.4,
+"end": 36.96
+},
+{
+"text": "pop",
+"start": 37.12,
+"end": 37.36
+},
+{
+"text": "itu",
+"start": 37.56,
+"end": 37.76
+},
+{
+"text": "tanda",
+"start": 37.84,
+"end": 38.08
+},
+{
+"text": "udara",
+"start": 38.16,
+"end": 38.48
+},
+{
+"text": "dalam",
+"start": 38.56,
+"end": 38.8
+},
+{
+"text": "telinga",
+"start": 38.88,
+"end": 39.28
+},
+{
+"text": "sudah",
+"start": 39.36,
+"end": 39.6
+},
+{
+"text": "seimbang!",
+"start": 39.68,
+"end": 40.48
+},
+{
+"text": "Kunyah",
+"start": 40.867,
+"end": 41.36
+},
+{
+"text": "atau",
+"start": 41.44,
+"end": 41.64
+},
+{
+"text": "minum",
+"start": 41.68,
+"end": 41.92
+},
+{
+"text": "air",
+"start": 42,
+"end": 42.4
+},
+{
+"text": "bila",
+"start": 42.48,
+"end": 42.64
+},
+{
+"text": "kapal",
+"start": 42.72,
+"end": 42.96
+},
+{
+"text": "terbang",
+"start": 43.04,
+"end": 43.28
+},
+{
+"text": "turun,",
+"start": 43.36,
+"end": 43.84
+},
+{
+"text": "ya.",
+"start": 43.92,
+"end": 44.16
+},
+{
+"text": "Apa",
+"start": 44.4,
+"end": 44.56
+},
+{
+"text": "lagi",
+"start": 44.64,
+"end": 44.88
+},
+{
+"text": "kita",
+"start": 44.92,
+"end": 45.12
+},
+{
+"text": "nak",
+"start": 45.2,
+"end": 45.28
+},
+{
+"text": "belajar",
+"start": 45.32,
+"end": 45.6
+},
+{
+"text": "lepas",
+"start": 45.68,
+"end": 45.92
+},
+{
+"text": "ni?",
+"start": 46,
+"end": 46.48
+}
+]
