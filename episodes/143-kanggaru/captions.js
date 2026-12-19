@@ -1,0 +1,48 @@
+// Caption chunks for Episode 143, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.09, ["Affan", 0.08], ["selalu", 0.6], ["tanya", 1.08], ["papa.", 1.49]],
+  [2.90, ["Papa!", 2.15]],
+  [4.47, ["Ada", 2.96], ["anak", 3.24], ["kanggaru", 3.49], ["mengintai", 3.92]],
+  [6.05, ["dari", 4.53], ["kantung", 4.72], ["ibunya!", 5.04]],
+  [8.02, ["Kenapa", 6.11], ["kanggaru", 6.48], ["ada", 7], ["kantung?", 7.16]],
+  [9.78, ["Jom", 8.08], ["ikut", 8.36], ["Affan", 8.56], ["cari", 8.76], ["jawapan!", 8.96]],
+  [12.50, ["Anak", 9.84], ["kanggaru", 10.16], ["lahir", 10.8], ["sangat", 11.28], ["kecil,", 11.84]],
+  [14.10, ["sebesar", 12.56], ["biji", 12.92], ["kacang!", 13.2]],
+  [15.38, ["Ia", 14.16], ["merangkak", 14.4], ["masuk", 14.96]],
+  [16.74, ["ke", 15.44], ["dalam", 15.52], ["kantung", 15.8], ["ibu,", 16.16]],
+  [18.18, ["lalu", 16.8], ["minum", 17.12], ["susu", 17.52], ["dan", 18.08]],
+  [19.61, ["membesar", 18.24], ["di", 18.8], ["situ!", 18.96]],
+  [20.98, ["Kantung", 19.67], ["itu", 20], ["macam", 20.4], ["rumah", 20.72]],
+  [22.82, ["yang", 21.04], ["hangat", 21.28], ["dan", 21.84], ["selamat,", 22]],
+  [24.50, ["selama", 22.88], ["beberapa", 23.28], ["bulan!", 23.76]],
+  [25.38, ["Tahu", 24.56], ["tak?", 24.88]],
+  [27.70, ["Anak", 25.44], ["kanggaru", 25.76], ["dipanggil", 26.28], ["joey!", 26.88]],
+  [28.50, ["Waaah,", 27.76]],
+  [30.42, ["rupanya", 28.56], ["kantung", 29.2], ["ialah", 29.84], ["rumah", 30.16]],
+  [32.42, ["selamat", 30.48], ["untuk", 31.12], ["anak", 31.36], ["kanggaru!", 31.6]],
+  [34.26, ["Peluk", 32.48], ["ibu", 32.8], ["hari", 33.16], ["ini,", 33.36], ["ya.", 33.68]],
+  [35.22, ["Apa", 34.32], ["lagi", 34.56], ["kita", 34.84], ["nak", 35.12]],
+  [36.70, ["belajar", 35.28], ["lepas", 35.68], ["ni?", 36]],
+];
+
+export const KEYWORDS = {
+  "kanggaru": '#ff9a4a',
+  "kanggaru?": '#ff9a4a',
+  "kanggaru!": '#ff9a4a',
+  "kantung": '#ffcf33',
+  "kantung?": '#ffcf33',
+  "kecil,": '#ff8ab8',
+  "kacang!": '#c98a4a',
+  "merangkak": '#5fe08a',
+  "susu": '#cfe8ff',
+  "membesar": '#5fe08a',
+  "hangat": '#ff8a3d',
+  "selamat,": '#6fd0ff',
+  "selamat": '#6fd0ff',
+  "bulan!": '#ffcf33',
+  "joey!": '#ff6b6b',
+  "Peluk": '#ff8ab8',
+  papa: '#6cc6ff',
+};

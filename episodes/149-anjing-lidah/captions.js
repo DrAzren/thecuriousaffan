@@ -1,0 +1,46 @@
+// Caption chunks for Episode 149, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.17, ["Affan", 0.08], ["selalu", 0.6], ["tanya", 1.12], ["papa.", 1.4]],
+  [3.06, ["Papa!", 2.23]],
+  [4.58, ["Anjing", 3.12], ["ni", 3.6], ["menjelir", 3.8], ["lidah", 4.28]],
+  [6.02, ["dan", 4.64], ["termengah-mengah!", 4.84]],
+  [8.10, ["Kenapa", 6.08], ["anjing", 6.68], ["menjelir", 6.96], ["lidah?", 7.48]],
+  [10.02, ["Jom", 8.16], ["ikut", 8.4], ["Affan", 8.72], ["cari", 8.96], ["jawapan!", 9.2]],
+  [12.54, ["Kita", 10.08], ["berpeluh", 10.4], ["untuk", 11.04], ["sejukkan", 11.28], ["badan,", 11.76]],
+  [14.02, ["tapi", 12.6], ["anjing", 13.2], ["tak", 13.6], ["boleh", 13.76]],
+  [15.46, ["berpeluh", 14.08], ["macam", 14.48], ["kita.", 14.72]],
+  [17.70, ["Jadi", 15.52], ["anjing", 16.08], ["termengah-mengah.", 16.48]],
+  [18.58, ["Air", 17.76], ["di", 18.08], ["lidah", 18.28]],
+  [20.10, ["dan", 18.64], ["mulutnya", 18.8], ["menyejat,", 19.24]],
+  [21.91, ["dan", 20.16], ["bawa", 20.32], ["pergi", 20.64], ["haba!", 20.88]],
+  [23.82, ["Anjing", 21.97], ["juga", 22.24], ["berpeluh", 22.6], ["sedikit,", 22.96]],
+  [26.09, ["tapi", 23.88], ["hanya", 24.4], ["di", 24.68], ["tapak", 24.8], ["kakinya!", 25.12]],
+  [26.98, ["Tahu", 26.15], ["tak?", 26.4]],
+  [28.66, ["Hidung", 27.04], ["anjing", 27.44], ["boleh", 28], ["bau", 28.32]],
+  [30.18, ["beribu", 28.72], ["kali", 29.28], ["lebih", 29.68], ["baik", 29.92]],
+  [31.46, ["daripada", 30.24], ["kita!", 30.64]],
+  [32.26, ["Waaah,", 31.52]],
+  [34.26, ["rupanya", 32.32], ["anjing", 33.04], ["menjelir", 33.44], ["lidah", 33.92]],
+  [36.01, ["untuk", 34.32], ["sejukkan", 34.56], ["badan!", 35.04]],
+  [37.38, ["Beri", 36.07], ["haiwan", 36.4], ["peliharaan", 36.72]],
+  [39.06, ["air", 37.44], ["minum", 37.6], ["yang", 37.92], ["cukup,", 38.08], ["ya.", 38.56]],
+  [39.98, ["Apa", 39.12], ["lagi", 39.36], ["kita", 39.68], ["nak", 39.92]],
+  [41.42, ["belajar", 40.04], ["lepas", 40.4], ["ni?", 40.72]],
+];
+
+export const KEYWORDS = {
+  "anjing": '#ffb04a',
+  "lidah": '#ff7a9a',
+  "termengah-mengah": '#ff8a3d',
+  "berpeluh": '#6fd0ff',
+  "sejukkan": '#6fd0ff',
+  "menyejat": '#9adfff',
+  "haba": '#ff6b6b',
+  "tapak": '#5fe08a',
+  "kakinya": '#5fe08a',
+  "hidung": '#c39bff',
+  "beribu": '#ffcf33',
+  papa: '#6cc6ff',
+};

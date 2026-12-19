@@ -1,0 +1,45 @@
+// Caption chunks for Episode 148, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.46, ["Affan", 0.08], ["selalu", 0.56], ["tanya", 1.12], ["papa.", 1.4]],
+  [3.06, ["Papa!", 2.52]],
+  [4.42, ["Affan", 3.12], ["berpeluh,", 3.56]],
+  [6.45, ["tapi", 4.48], ["peluh", 4.72], ["tak", 5], ["masuk", 5.2], ["mata!", 5.4]],
+  [8.10, ["Kenapa", 6.51], ["kita", 6.88], ["ada", 7.12], ["kening?", 7.52]],
+  [9.94, ["Jom", 8.16], ["ikut", 8.4], ["Affan", 8.72], ["cari", 8.92], ["jawapan!", 9.12]],
+  [11.54, ["Kening", 10], ["tumbuh", 10.48], ["melengkung", 10.92]],
+  [12.97, ["di", 11.6], ["atas", 11.8], ["mata", 12], ["kita.", 12.28]],
+  [15.26, ["Bila", 13.03], ["berpeluh", 13.32], ["atau", 13.96], ["kena", 14.16], ["hujan,", 14.4]],
+  [17.06, ["kening", 15.32], ["alirkan", 15.6], ["air", 16.08], ["ke", 16.28], ["tepi,", 16.4]],
+  [18.58, ["jauh", 17.12], ["dari", 17.6], ["mata!", 17.84]],
+  [20.02, ["Kening", 18.64], ["juga", 19.04], ["bantu", 19.44], ["kita", 19.8]],
+  [21.38, ["tunjuk", 20.08], ["perasaan:", 20.4]],
+  [24.25, ["terkejut,", 21.44], ["marah,", 22.48], ["atau", 23.08], ["gembira!", 23.28]],
+  [25.14, ["Tahu", 24.31], ["tak?", 24.56]],
+  [26.78, ["Bulu", 25.2], ["mata", 25.48], ["pula", 25.84], ["bantu", 26.4]],
+  [28.90, ["halang", 26.84], ["habuk", 27.12], ["masuk", 27.64], ["ke", 27.92], ["mata!", 28.04]],
+  [29.90, ["Waaah,", 28.96]],
+  [31.42, ["rupanya", 29.96], ["kening", 30.64], ["ialah", 31.16]],
+  [33.53, ["payung", 31.48], ["kecil", 31.76], ["untuk", 32.24], ["mata", 32.44], ["kita!", 32.72]],
+  [34.54, ["Jangan", 33.59], ["gosok", 33.92], ["mata", 34.24]],
+  [36.26, ["dengan", 34.6], ["tangan", 34.88], ["kotor,", 35.2], ["ya.", 35.8]],
+  [37.18, ["Apa", 36.32], ["lagi", 36.56], ["kita", 36.84], ["nak", 37.12]],
+  [38.70, ["belajar", 37.24], ["lepas", 37.6], ["ni?", 37.96]],
+];
+
+export const KEYWORDS = {
+  "kening": '#ffcf33',
+  "berpeluh": '#6fd0ff',
+  "peluh": '#6fd0ff',
+  "hujan": '#6fd0ff',
+  "melengkung": '#ff8a3d',
+  "tepi": '#5fe08a',
+  "terkejut": '#9a7cff',
+  "marah": '#ff6b6b',
+  "gembira": '#5fe08a',
+  "bulu": '#ff8a3d',
+  "habuk": '#c8a070',
+  "payung": '#ffcf33',
+  papa: '#6cc6ff',
+};

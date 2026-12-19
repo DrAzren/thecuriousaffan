@@ -1,0 +1,48 @@
+// Caption chunks for Episode 136, written with the script's spelling and timed
+// to the narration (word start times from audio/narration_words.json).
+// Each chunk: [endTime, [word, start], ...]. Keyword colours: see KEYWORDS.
+export const CAPTIONS = [
+  [2.09, ["Affan", 0.08], ["selalu", 0.6], ["tanya", 1.08], ["papa.", 1.49]],
+  [2.98, ["Papa!", 2.15]],
+  [4.26, ["Atuk", 3.04], ["tidur,", 3.44]],
+  [6.61, ["bunyi", 4.32], ["krrrok", 4.72], ["kuat", 5.28], ["sangat!", 5.68]],
+  [8.26, ["Kenapa", 6.67], ["kita", 7.04], ["berdengkur?", 7.28]],
+  [10.02, ["Jom", 8.32], ["ikut", 8.6], ["Affan", 8.8], ["cari", 9], ["jawapan!", 9.28]],
+  [11.42, ["Bila", 10.08], ["kita", 10.4], ["tidur,", 10.64]],
+  [12.66, ["otot", 11.48], ["di", 11.76], ["tekak", 12], ["menjadi", 12.32]],
+  [14.18, ["lembut", 12.72], ["dan", 13.36], ["kendur.", 13.52]],
+  [16.26, ["Saluran", 14.24], ["udara", 14.72], ["jadi", 15.24], ["sempit,", 15.44]],
+  [17.74, ["dan", 16.32], ["udara", 16.48], ["yang", 16.88], ["lalu", 17.08], ["buat", 17.52]],
+  [20.23, ["tisu", 17.8], ["lembut", 18.16], ["di", 18.68], ["tekak", 18.8], ["bergetar!", 19.2]],
+  [22.18, ["Getaran", 20.29], ["itu", 20.64], ["berbunyi", 20.96], ["kuat.", 21.44]],
+  [23.77, ["Itulah", 22.24], ["dengkur!", 22.8]],
+  [24.66, ["Tahu", 23.83], ["tak?", 24.08]],
+  [27.46, ["Tidur", 24.72], ["mengiring", 25.12], ["boleh", 25.76], ["kurangkan", 26.12], ["dengkur!", 26.6]],
+  [28.42, ["Waaah,", 27.52]],
+  [30.10, ["rupanya", 28.48], ["dengkur", 29.04], ["ialah", 29.52], ["bunyi", 29.84]],
+  [31.77, ["tekak", 30.16], ["yang", 30.56], ["bergetar!", 30.72]],
+  [33.78, ["Tidur", 31.83], ["awal", 32.16], ["setiap", 32.48], ["malam,", 32.8], ["ya.", 33.28]],
+  [34.66, ["Apa", 33.84], ["lagi", 34.08], ["kita", 34.32], ["nak", 34.56]],
+  [36.22, ["belajar", 34.72], ["lepas", 35.12], ["ni?", 35.44]],
+];
+
+export const KEYWORDS = {
+  "berdengkur?": '#9a7cff',
+  "dengkur!": '#9a7cff',
+  "dengkur": '#9a7cff',
+  "krrrok": '#ff8a3d',
+  "otot": '#ff6b6b',
+  "tekak": '#ff6b6b',
+  "tekak.": '#ff6b6b',
+  "kendur.": '#6fd0ff',
+  "lembut": '#6fd0ff',
+  "sempit,": '#ffcf33',
+  "Saluran": '#6fd0ff',
+  "udara": '#6fd0ff',
+  "bergetar!": '#ff8a3d',
+  "Getaran": '#ff8a3d',
+  "kuat.": '#ffcf33',
+  "mengiring": '#5fe08a',
+  "Atuk": '#ff9ec4',
+  papa: '#6cc6ff',
+};
